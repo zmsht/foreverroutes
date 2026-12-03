@@ -1435,6 +1435,831 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Great fast skill-up route to 175 before Scarlet Monastery & Durnholde Keep (Hillsbrad 75.0, 45.0)."
       }
     ]
+  },
+  {
+    "slug": "attunement-molten-core",
+    "title": "Molten Core Attunement Route (Lvl 55–60)",
+    "description": "Fast Molten Core attunement checklist from Lothos Riftwaker inside Blackrock Mountain into Blackrock Depths to loot the Core Fragment and unlock direct raid teleportation.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "55–60",
+    "zones": [
+      "Searing Gorge",
+      "Burning Steppes"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~30 mins (with BRD group)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Both",
+      "startingNpc": "Lothos Riftwaker (Blackrock Mountain Hallway)",
+      "location": "Blackrock Mountain — Searing Gorge (35.0, 84.5)",
+      "keyRewards": [
+        "Permanent Molten Core Teleport Access",
+        "Direct Entry Without Running BRD"
+      ]
+    },
+    "addonDownloadUrl": "/addons/attunement-molten-core.zip",
+    "addonFileName": "attunement-molten-core.zip",
+    "addonFolderName": "ForeverRoutes_attunement_molten_core",
+    "tomtomWaypoints": "/way Searing Gorge 35.0 84.5 Accept Attunement to the Core (Lothos Riftwaker)\n/way Searing Gorge 35.0 84.5 Loot Core Fragment beside the Molten Core Portal\n/way Searing Gorge 35.0 84.5 Turn in Attunement to the Core (Unlocks Direct Teleport) (Lothos Riftwaker)",
+    "waypointCount": 3,
+    "steps": [
+      {
+        "id": "mc-1-accept",
+        "summary": "Accept Attunement to the Core from Lothos Riftwaker in Blackrock Mountain Hallway, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Lothos stands just outside the Blackrock Depths entrance portal inside the lower chain room."
+      },
+      {
+        "id": "mc-2-core-fragment",
+        "summary": "Loot Core Fragment beside the Molten Core Portal from Core Fragment in Blackrock Depths (Molten Bridge), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Take a BRD lava jump shortcut (past Lord Incendius) or clear through the Grim Guzzler to reach the glowing crystal right next to the MC portal."
+      },
+      {
+        "id": "mc-3-turnin",
+        "summary": "Turn in Attunement to the Core (Unlocks Direct Teleport) to Lothos Riftwaker in Blackrock Mountain Hallway, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Talk to Lothos anytime afterward to teleport straight into Molten Core."
+      }
+    ]
+  },
+  {
+    "slug": "attunement-onyxia-alliance",
+    "title": "Onyxia's Lair Attunement Route (Lvl 55–60)",
+    "description": "Complete Alliance Onyxia attunement chain from Morgan's Vigil and BRD's Jail Break! through Stormwind's Great Masquerade and UBRS General Drakkisath to earn your Drakefire Amulet.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Alliance",
+    "levelRange": "55–60",
+    "zones": [
+      "Burning Steppes",
+      "Redridge Mountains",
+      "Stormwind City",
+      "Searing Gorge",
+      "Winterspring"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~3.5 hours (incl. BRD & UBRS)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Alliance",
+      "startingNpc": "Helendis Riverhorn (Morgan's Vigil)",
+      "location": "Burning Steppes — Morgan's Vigil (85.8, 69.0)",
+      "keyRewards": [
+        "Drakefire Amulet (Onyxia's Lair Entry Key)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/attunement-onyxia-alliance.zip",
+    "addonFileName": "attunement-onyxia-alliance.zip",
+    "addonFolderName": "ForeverRoutes_attunement_onyxia_alliance",
+    "tomtomWaypoints": "/way Burning Steppes 85.8 69.0 Accept Dragonkin Menace (Helendis Riverhorn)\n/way Burning Steppes 88.0 48.0 Kill 15 Broodlings, 10 Dragonspawn, 10 Wyrmkin & 4 Drakes (Black Drake)\n/way Redridge Mountains 29.9 44.3 Turn in The True Masters / Accept The True Masters (Magistrate Solomon)\n/way Stormwind City 78.2 18.2 Turn in The True Masters (Speak to Lady Prestor & Bolvar) / Accept The True Masters (Highlord Bolvar Fordragon)\n/way Burning Steppes 84.8 69.0 Accept Marshal Windsor (Marshal Maxwell)\n/way Searing Gorge 35.0 84.5 Complete Marshal Windsor, Crumpled Up Note & A Shred of Hope\n/way Searing Gorge 35.0 84.5 Complete Jail Break! (Escort Marshal Windsor out of BRD)\n/way Stormwind City 71.0 89.0 Turn in Stormwind Rendezvous (Squire Rowe)\n/way Stormwind City 78.2 18.2 Complete The Great Masquerade (Escort Windsor to Stormwind Keep) (Highlord Bolvar Fordragon)\n/way Winterspring 54.5 51.2 Turn in The Dragon's Eye / Accept Drakefire Amulet (Haleh)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Winterspring 54.5 51.2 Turn in Drakefire Amulet (Onyxia's Lair Attuned!) (Haleh)",
+    "waypointCount": 12,
+    "steps": [
+      {
+        "id": "onya-1-dragonkin-menace",
+        "summary": "Accept Dragonkin Menace from Helendis Riverhorn in Morgan's Vigil, Burning Steppes (85.8, 69.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "85.8, 69.0"
+      },
+      {
+        "id": "onya-2-kill-dragonkin",
+        "summary": "Kill 15 Broodlings, 10 Dragonspawn, 10 Wyrmkin & 4 Drakes in Dreadmaul Rock / Pillar of Ash, Burning Steppes (88.0, 48.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "88.0, 48.0",
+        "tip": "Return to Helendis (85.8, 69.0) to accept The True Masters (4183)."
+      },
+      {
+        "id": "onya-3-solomon-1",
+        "summary": "Turn in The True Masters & Accept The True Masters at Magistrate Solomon in Lakeshire Town Hall, Redridge Mountains (29.9, 44.3)",
+        "zone": "Redridge Mountains",
+        "coordinates": "29.9, 44.3"
+      },
+      {
+        "id": "onya-4-bolvar",
+        "summary": "Turn in The True Masters (Speak to Lady Prestor & Bolvar) & Accept The True Masters at Highlord Bolvar Fordragon in Stormwind Keep, Stormwind City (78.2, 18.2)",
+        "zone": "Stormwind City",
+        "coordinates": "78.2, 18.2",
+        "tip": "Complete 4185 right next to Bolvar to receive 4186, then return to Magistrate Solomon (29.9, 44.3) and Marshal Maxwell (84.8, 69.0)."
+      },
+      {
+        "id": "onya-5-maxwell-windsor",
+        "summary": "Accept Marshal Windsor from Marshal Maxwell in Morgan's Vigil, Burning Steppes (84.8, 69.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "84.8, 69.0"
+      },
+      {
+        "id": "onya-6-brd-windsor",
+        "summary": "Complete Marshal Windsor, Crumpled Up Note & A Shred of Hope (Marshal Windsor) in Blackrock Depths (Detention Block), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Speak to Windsor -> report Abandoned Hope (4242) to Maxwell -> loot Crumpled Up Note (4264) in BRD -> kill General Angerforge & Golem Lord Argelmach for Lost Information (4282)."
+      },
+      {
+        "id": "onya-7-jail-break",
+        "summary": "Complete Jail Break! (Escort Marshal Windsor out of BRD) (Marshal Windsor) in Blackrock Depths, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Clear the Ring of Law & Detention Block hallway BEFORE starting the escort, then turn in 4322 to Marshal Maxwell (84.8, 69.0)."
+      },
+      {
+        "id": "onya-8-stormwind-rendezvous",
+        "summary": "Turn in Stormwind Rendezvous to Squire Rowe in Stormwind City Gates, Stormwind City (71.0, 89.0)",
+        "zone": "Stormwind City",
+        "coordinates": "71.0, 89.0"
+      },
+      {
+        "id": "onya-9-great-masquerade",
+        "summary": "Complete The Great Masquerade (Escort Windsor to Stormwind Keep) (Highlord Bolvar Fordragon) in Stormwind Keep, Stormwind City (78.2, 18.2)",
+        "zone": "Stormwind City",
+        "coordinates": "78.2, 18.2",
+        "tip": "Let Bolvar tank the spawned Dragonkin guards during the unmasking RP!"
+      },
+      {
+        "id": "onya-10-haleh-winterspring",
+        "summary": "Turn in The Dragon's Eye & Accept Drakefire Amulet at Haleh in Mazthoril Upper Cavern, Winterspring (54.5, 51.2)",
+        "zone": "Winterspring",
+        "coordinates": "54.5, 51.2",
+        "tip": "Step onto the glowing blue rune at the back of Mazthoril cave to teleport up to Haleh."
+      },
+      {
+        "id": "onya-11-drakkisath",
+        "summary": "Kill General Drakkisath for Blood of the Black Dragon Champion in Upper Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "onya-12-drakefire-amulet",
+        "summary": "Turn in Drakefire Amulet (Onyxia's Lair Attuned!) to Haleh in Mazthoril Upper Cavern, Winterspring (54.5, 51.2)",
+        "zone": "Winterspring",
+        "coordinates": "54.5, 51.2"
+      }
+    ]
+  },
+  {
+    "slug": "attunement-onyxia-horde",
+    "title": "Onyxia's Lair Attunement Route (Lvl 55–60)",
+    "description": "Full Horde Onyxia attunement chain from Kargath through LBRS, UBRS Rend, Rexxar, Emberstrife's four dragon skulls, and General Drakkisath to earn your Drakefire Amulet.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Horde",
+    "levelRange": "55–60",
+    "zones": [
+      "Badlands",
+      "Burning Steppes",
+      "Orgrimmar",
+      "Desolace",
+      "Western Plaguelands",
+      "Dustwallow Marsh",
+      "Winterspring",
+      "Swamp of Sorrows",
+      "Tanaris",
+      "Wetlands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~4.5 hours (incl. LBRS & UBRS)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Horde",
+      "startingNpc": "Warlord Goretooth (Kargath)",
+      "location": "Badlands — Kargath (5.8, 47.6)",
+      "keyRewards": [
+        "Drakefire Amulet (Onyxia's Lair Entry Key)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/attunement-onyxia-horde.zip",
+    "addonFileName": "attunement-onyxia-horde.zip",
+    "addonFolderName": "ForeverRoutes_attunement_onyxia_horde",
+    "tomtomWaypoints": "/way Badlands 5.8 47.6 Accept Warlord's Command (Warlord Goretooth)\n/way Burning Steppes 29.2 37.5 Kill Omokk, Voone, Wyrmthalak & Loot Important Blackrock Documents (Overlord Wyrmthalak)\n/way Orgrimmar 31.8 37.8 Turn in Eitrigg's Wisdom (Speak to Eitrigg -> Thrall) / Accept For The Horde!\n/way Burning Steppes 29.2 37.5 Kill Warchief Rend Blackhand\n/way Orgrimmar 31.8 37.8 Turn in For The Horde! & What the Wind Carries / Accept The Champion of the Horde (Thrall)\n/way Desolace 53.0 50.0 Turn in The Champion of the Horde / Accept The Testament of Rexxar\n/way Western Plaguelands 50.8 77.8 Turn in The Testament of Rexxar / Accept Oculus Illusions (Myranda the Hag)\n/way Burning Steppes 29.2 37.5 Loot 20 Black Dragonspawn Eye in UBRS (Blackhand Dragon Handler)\n/way Dustwallow Marsh 56.8 87.5 Turn in Emberstrife (Equip Amulet of Draconic Subversion)\n/way Winterspring 53.5 49.0 Kill Scryer for Skull of Scryer\n/way Tanaris 64.5 50.0 Kill Chronalis for Skull of Chronalis\n/way Swamp of Sorrows 80.0 56.0 Kill Somnus for Skull of Somnus\n/way Wetlands 83.5 46.5 Kill Axtroz for Skull of Axtroz (after turning in first 3 skulls)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Desolace 53.0 50.0 Turn in Blood of the Black Dragon Champion (Drakefire Amulet!) (Rexxar)",
+    "waypointCount": 15,
+    "steps": [
+      {
+        "id": "onyh-1-warlords-command",
+        "summary": "Accept Warlord's Command from Warlord Goretooth in Kargath, Badlands (5.8, 47.6)",
+        "zone": "Badlands",
+        "coordinates": "5.8, 47.6"
+      },
+      {
+        "id": "onyh-2-lbrs-clear",
+        "summary": "Kill Omokk, Voone, Wyrmthalak & Loot Important Blackrock Documents in Lower Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Return to Warlord Goretooth (5.8, 47.6) to turn in 4903 and accept Eitrigg's Wisdom (4941)."
+      },
+      {
+        "id": "onyh-3-eitrigg-thrall",
+        "summary": "Turn in Eitrigg's Wisdom (Speak to Eitrigg -> Thrall) & Accept For The Horde! at Thrall in Valley of Wisdom, Orgrimmar (31.8, 37.8)",
+        "zone": "Orgrimmar",
+        "coordinates": "31.8, 37.8"
+      },
+      {
+        "id": "onyh-4-rend-ubrs",
+        "summary": "Kill Warchief Rend Blackhand in Upper Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "onyh-5-thrall-wind",
+        "summary": "Turn in For The Horde! & What the Wind Carries & Accept The Champion of the Horde at Thrall in Valley of Wisdom, Orgrimmar (31.8, 37.8)",
+        "zone": "Orgrimmar",
+        "coordinates": "31.8, 37.8"
+      },
+      {
+        "id": "onyh-6-rexxar-1",
+        "summary": "Turn in The Champion of the Horde & Accept The Testament of Rexxar at Rexxar in Main Road Patrol, Desolace (53.0, 50.0)",
+        "zone": "Desolace",
+        "coordinates": "53.0, 50.0",
+        "tip": "Rexxar patrols the entire north–south road from Stonetalon border down to Feralas."
+      },
+      {
+        "id": "onyh-7-myranda",
+        "summary": "Turn in The Testament of Rexxar & Accept Oculus Illusions at Myranda the Hag in Darrowmere Lake Shore, Western Plaguelands (50.8, 77.8)",
+        "zone": "Western Plaguelands",
+        "coordinates": "50.8, 77.8"
+      },
+      {
+        "id": "onyh-8-ubrs-eyes",
+        "summary": "Loot 20 Black Dragonspawn Eye in UBRS from Blackhand Dragon Handler in Upper Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Return to Myranda (50.8, 77.8) for Emberstrife (6570) and the Amulet of Draconic Subversion."
+      },
+      {
+        "id": "onyh-9-emberstrife-accept",
+        "summary": "Turn in Emberstrife (Equip Amulet of Draconic Subversion) to Emberstrife in Wyrmbog Den, Dustwallow Marsh (56.8, 87.5)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "56.8, 87.5",
+        "tip": "Accept all three Test of Skulls quests (Scryer 6582, Somnus 6583, Chronalis 6584) before leaving."
+      },
+      {
+        "id": "onyh-10-skull-scryer",
+        "summary": "Kill Scryer for Skull of Scryer in Mazthoril, Winterspring (53.5, 49.0)",
+        "zone": "Winterspring",
+        "coordinates": "53.5, 49.0"
+      },
+      {
+        "id": "onyh-11-skull-chronalis",
+        "summary": "Kill Chronalis for Skull of Chronalis in Caverns of Time Entrance, Tanaris (64.5, 50.0)",
+        "zone": "Tanaris",
+        "coordinates": "64.5, 50.0"
+      },
+      {
+        "id": "onyh-12-skull-somnus",
+        "summary": "Kill Somnus for Skull of Somnus in Eastern Coast, Swamp of Sorrows (80.0, 56.0)",
+        "zone": "Swamp of Sorrows",
+        "coordinates": "80.0, 56.0"
+      },
+      {
+        "id": "onyh-13-skull-axtroz",
+        "summary": "Kill Axtroz for Skull of Axtroz (after turning in first 3 skulls) in Grim Batol, Wetlands (83.5, 46.5)",
+        "zone": "Wetlands",
+        "coordinates": "83.5, 46.5",
+        "tip": "Turn in all 4 skulls to Emberstrife (56.8, 87.5) for Ascension... (6601), then visit Rexxar (53.0, 50.0) for Blood of the Black Dragon Champion (6602)."
+      },
+      {
+        "id": "onyh-14-drakkisath",
+        "summary": "Kill General Drakkisath for Blood of the Black Dragon Champion in Upper Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "onyh-15-drakefire-amulet",
+        "summary": "Turn in Blood of the Black Dragon Champion (Drakefire Amulet!) to Rexxar in Main Road Patrol, Desolace (53.0, 50.0)",
+        "zone": "Desolace",
+        "coordinates": "53.0, 50.0"
+      }
+    ]
+  },
+  {
+    "slug": "attunement-blackwing-lair",
+    "title": "Blackwing Lair Attunement Route (Lvl 58–60)",
+    "description": "Quick 2-step Blackwing Lair attunement checklist: loot Blackhand's Command from the Scarshield Quartermaster outside UBRS and touch the Orb of Command behind General Drakkisath.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Burning Steppes"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~45 mins (1 UBRS run)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Scarshield Quartermaster (Blackhand's Command Drop)",
+      "location": "Blackrock Mountain — UBRS Balcony (29.2, 37.5)",
+      "keyRewards": [
+        "Permanent Orb of Command Teleport to Blackwing Lair",
+        "Zero-Run Raid Entry"
+      ]
+    },
+    "addonDownloadUrl": "/addons/attunement-blackwing-lair.zip",
+    "addonFileName": "attunement-blackwing-lair.zip",
+    "addonFolderName": "ForeverRoutes_attunement_blackwing_lair",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Loot Blackhand's Command (Right-click to Accept Quest) (Scarshield Quartermaster)\n/way Burning Steppes 29.2 37.5 Complete Touch the Orb of Command Behind General Drakkisath",
+    "waypointCount": 2,
+    "steps": [
+      {
+        "id": "bwl-1-quartermaster",
+        "summary": "Loot Blackhand's Command (Right-click to Accept Quest) from Scarshield Quartermaster in Blackrock Mountain (UBRS Side Hall), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Walk down the right-hand hallway just outside the UBRS entrance balcony; Scarshield Quartermaster drops Blackhand's Command 100% for everyone."
+      },
+      {
+        "id": "bwl-2-orb-of-command",
+        "summary": "Complete Touch the Orb of Command Behind General Drakkisath (Orb of Command) in Upper Blackrock Spire (Hall of Blackhand), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Clear UBRS (or stack with your Onyxia Drakkisath kill) and click the glowing Orb of Command behind Drakkisath — you are permanently attuned to BWL!"
+      }
+    ]
+  },
+  {
+    "slug": "attunement-naxxramas",
+    "title": "Naxxramas Attunement & Argent Dawn Route (Lvl 60)",
+    "description": "Streamlined Level 60 Naxxramas attunement and Argent Dawn reputation guide from Chillwind/Bulwark Commission through Stratholme & Scholomance Scourgestones to Light's Hope Chapel.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Western Plaguelands",
+      "Tirisfal Glades",
+      "Eastern Plaguelands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~2+ hours (scales with AD rep)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Archmage Angela Dosantos (Light's Hope Chapel)",
+      "location": "Eastern Plaguelands — Light's Hope Chapel (81.5, 58.3)",
+      "keyRewards": [
+        "Naxxramas Teleporter Access (Plaguewood)",
+        "Argent Dawn Shoulder Enchants & Resist Gear"
+      ]
+    },
+    "addonDownloadUrl": "/addons/attunement-naxxramas.zip",
+    "addonFileName": "attunement-naxxramas.zip",
+    "addonFolderName": "ForeverRoutes_attunement_naxxramas",
+    "tomtomWaypoints": "/way Western Plaguelands 42.9 84.5 Talk to Equip Argent Dawn Commission (Alliance) (Argent Officer Pureheart)\n/way Tirisfal Glades 83.2 68.4 Talk to Equip Argent Dawn Commission (Horde) (Argent Officer Garush)\n/way Eastern Plaguelands 30.8 14.4 Farm Corruptor's Scourgestones & Boss Rep in Stratholme (Baron Rivendare)\n/way Western Plaguelands 69.4 72.9 Farm Corruptor's Scourgestones & Boss Rep in Scholomance (Darkmaster Gandling)\n/way Eastern Plaguelands 81.5 58.3 Complete The Dread Citadel - Naxxramas (Honored / Revered / Exalted) (Archmage Angela Dosantos)\n/way Eastern Plaguelands 39.8 25.8 Talk to Enter Naxxramas via the Plaguewood Teleporter (Naxxramas Teleporter)",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "naxx-1-commission-all",
+        "summary": "Talk to Argent Officer Pureheart in Chillwind Camp, Western Plaguelands (42.9, 84.5)",
+        "zone": "Western Plaguelands",
+        "coordinates": "42.9, 84.5",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "naxx-2-commission-horde",
+        "summary": "Talk to Argent Officer Garush in The Bulwark, Tirisfal Glades (83.2, 68.4)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "83.2, 68.4",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "naxx-3-strat-rep",
+        "summary": "Farm Corruptor's Scourgestones & Boss Rep in Stratholme from Baron Rivendare in Stratholme, Eastern Plaguelands (30.8, 14.4)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "30.8, 14.4",
+        "tip": "Hold Valor Tokens until you hit Revered via mob kills so every token pushes you toward Exalted (Free attunement!)."
+      },
+      {
+        "id": "naxx-4-scholo-rep",
+        "summary": "Farm Corruptor's Scourgestones & Boss Rep in Scholomance from Darkmaster Gandling in Scholomance, Western Plaguelands (69.4, 72.9)",
+        "zone": "Western Plaguelands",
+        "coordinates": "69.4, 72.9"
+      },
+      {
+        "id": "naxx-5-angela-dosantos",
+        "summary": "Complete The Dread Citadel - Naxxramas (Honored / Revered / Exalted) (Archmage Angela Dosantos) in Light's Hope Chapel, Eastern Plaguelands (81.5, 58.3)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "81.5, 58.3",
+        "tip": "Honored: 5 Arcane Crystals, 2 Nexus Crystals, 1 Righteous Orb, 60g | Revered: 2 Arcane, 1 Nexus, 30g | Exalted: Free!"
+      },
+      {
+        "id": "naxx-6-teleporter",
+        "summary": "Talk to Naxxramas Teleporter in Plaguewood, Eastern Plaguelands (39.8, 25.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "39.8, 25.8"
+      }
+    ]
+  },
+  {
+    "slug": "tier-0-5-part-1",
+    "title": "Tier 0.5 (Dungeon Set 2) Opening & BRD/Scholo/Strath Chain (Lvl 60)",
+    "description": "Part 1 of the Dungeon Set 2 (Tier 0.5) upgrade chain: upgrade your Bracers, Belt & Gloves through Mux Manascrambler's Ectoplasmic Distiller, BRD Magma Core, and the 45-minute Stratholme Baron run.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Ironforge",
+      "Orgrimmar",
+      "Tanaris",
+      "Silithus",
+      "Winterspring",
+      "Eastern Plaguelands",
+      "Searing Gorge"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~3 hours + 45-Min Strat",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Deliana (Ironforge) / Mokvar (Orgrimmar)",
+      "location": "Ironforge (44.0, 52.0) / Orgrimmar (35.0, 38.2)",
+      "keyRewards": [
+        "Tier 0.5 Bracers Upgrade",
+        "Tier 0.5 Belt & Gloves Upgrades",
+        "Extra-Dimensional Ghost Revealer"
+      ]
+    },
+    "addonDownloadUrl": "/addons/tier-0-5-part-1.zip",
+    "addonFileName": "tier-0-5-part-1.zip",
+    "addonFolderName": "ForeverRoutes_tier_0_5_part_1",
+    "tomtomWaypoints": "/way Ironforge 44.0 52.0 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Deliana)\n/way Orgrimmar 35.0 38.2 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Mokvar)\n/way Tanaris 52.4 27.2 Accept The Ectoplasmic Distiller (4 Delicate Arcanite Converters, 1 GEE, 10 Rocket Fuel, 40g) (Mux Manascrambler)\n/way Silithus 63.0 55.0 Loot 12 Scorched Ectoplasm (Plant Distiller near Ghosts) (Tortured Sentinel)\n/way Winterspring 55.0 43.0 Loot 12 Frozen Ectoplasm (Plant Distiller near Highborne) (Anguished Highborne)\n/way Eastern Plaguelands 35.0 84.0 Loot 12 Stable Ectoplasm (Plant Distiller in Darrowshire) (Horgus the Ravager / Unseen Ghosts)\n/way Searing Gorge 35.0 84.5 Kill Lord Incendius for Magma Core in BRD\n/way Winterspring 58.8 78.4 Loot Volcanic Ash (Buy from Vi'el for 22g)\n/way Eastern Plaguelands 47.8 23.8 Kill Baron Rivendare Within 45 Minutes (Dead Man's Plea)",
+    "waypointCount": 9,
+    "steps": [
+      {
+        "id": "t05p1-1-deliana",
+        "summary": "Accept An Earnest Proposition (Bracers Upgrade — Bring Tier 0 Bracers + 20g) from Deliana in The High Seat, Ironforge (44.0, 52.0)",
+        "zone": "Ironforge",
+        "coordinates": "44.0, 52.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "t05p1-2-mokvar",
+        "summary": "Accept An Earnest Proposition (Bracers Upgrade — Bring Tier 0 Bracers + 20g) from Mokvar in Valley of Wisdom, Orgrimmar (35.0, 38.2)",
+        "zone": "Orgrimmar",
+        "coordinates": "35.0, 38.2",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "t05p1-3-mux-distiller",
+        "summary": "Accept The Ectoplasmic Distiller (4 Delicate Arcanite Converters, 1 GEE, 10 Rocket Fuel, 40g) from Mux Manascrambler in Gadgetzan, Tanaris (52.4, 27.2)",
+        "zone": "Tanaris",
+        "coordinates": "52.4, 27.2"
+      },
+      {
+        "id": "t05p1-4-silithus-ecto",
+        "summary": "Loot 12 Scorched Ectoplasm (Plant Distiller near Ghosts) from Tortured Sentinel in Southwind Village, Silithus (63.0, 55.0)",
+        "zone": "Silithus",
+        "coordinates": "63.0, 55.0"
+      },
+      {
+        "id": "t05p1-5-winterspring-ecto",
+        "summary": "Loot 12 Frozen Ectoplasm (Plant Distiller near Highborne) from Anguished Highborne in Lake Kel'Theril, Winterspring (55.0, 43.0)",
+        "zone": "Winterspring",
+        "coordinates": "55.0, 43.0"
+      },
+      {
+        "id": "t05p1-6-epl-ecto",
+        "summary": "Loot 12 Stable Ectoplasm (Plant Distiller in Darrowshire) from Horgus the Ravager / Unseen Ghosts in Darrowshire, Eastern Plaguelands (35.0, 84.0)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "35.0, 84.0",
+        "tip": "Turn in all 36 Ectoplasm to Mux Manascrambler (52.4, 27.2) to accept A Portable Power Source (8925)."
+      },
+      {
+        "id": "t05p1-7-brd-magma-core",
+        "summary": "Kill Lord Incendius for Magma Core in BRD in Blackrock Depths, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5"
+      },
+      {
+        "id": "t05p1-8-viel-ash",
+        "summary": "Loot Volcanic Ash (Buy from Vi'el for 22g) from Vi'el in Darkwhisper Gorge, Winterspring (58.8, 78.4)",
+        "zone": "Winterspring",
+        "coordinates": "58.8, 78.4",
+        "tip": "Return to Mux (52.4, 27.2) for the Extra-Dimensional Ghost Revealer, then turn in Belt & Gloves to Deliana/Mokvar!"
+      },
+      {
+        "id": "t05p1-9-strat-45min",
+        "summary": "Kill Baron Rivendare Within 45 Minutes (Dead Man's Plea) in Stratholme (Service Entrance), Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "Timer starts when you open the first interior gate; bring AoE + mana drinks and speak to Ysida Harmon after killing Baron!"
+      }
+    ]
+  },
+  {
+    "slug": "tier-0-5-part-2",
+    "title": "Tier 0.5 Silithus / Twilight / Summoning Chain (Lvl 60)",
+    "description": "Part 2 of the Dungeon Set 2 chain: clear the BRD Arena Banner challenge for Boots, Pants & Shoulders, then summon and defeat the Brazier bosses in LBRS/DM East and Scholo/Strath to assemble Lord Valthalak's Amulet.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Eastern Plaguelands",
+      "Silithus",
+      "Searing Gorge",
+      "Burning Steppes",
+      "Feralas",
+      "Western Plaguelands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~3.5 hours (Dungeon Summons)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Anthion Harmon (Outside Stratholme Service Gate)",
+      "location": "Eastern Plaguelands — Stratholme Gate (47.8, 23.8)",
+      "keyRewards": [
+        "Tier 0.5 Boots, Pants & Shoulders Upgrades",
+        "Brazier of Beckoning + Lord Valthalak's Amulet"
+      ]
+    },
+    "addonDownloadUrl": "/addons/tier-0-5-part-2.zip",
+    "addonFileName": "tier-0-5-part-2.zip",
+    "addonFolderName": "ForeverRoutes_tier_0_5_part_2",
+    "tomtomWaypoints": "/way Eastern Plaguelands 47.8 23.8 Accept Anthion's Strange Request (3 Dark Runes, 4 LBS, 1 Flask of Supreme Power) (Anthion Harmon)\n/way Silithus 49.2 37.4 Farm Twilight Cultist Sets / Abyssal Crests (Optional Prep) (Twilight Keeper)\n/way Searing Gorge 35.0 84.5 Kill Theldren's Arena Team (Plant Banner of Provocation)\n/way Burning Steppes 29.2 37.5 Kill Mor Grayhoof (Brazier Summon for Left Amulet Piece - Option A)\n/way Feralas 59.0 45.0 Kill Isalien (Brazier Summon for Left Amulet Piece - Option B)\n/way Western Plaguelands 69.4 72.9 Kill Kormok (Brazier Summon for Right Amulet Piece - Option A)\n/way Eastern Plaguelands 30.8 14.4 Kill Jarien & Sothos (Brazier Summon for Right Amulet Piece - Option B)\n/way Burning Steppes 29.2 37.5 Turn in Assemble Lord Valthalak's Amulet (Wear Ghost Revealer) (Bodley)",
+    "waypointCount": 8,
+    "steps": [
+      {
+        "id": "t05p2-1-anthion-start",
+        "summary": "Accept Anthion's Strange Request (3 Dark Runes, 4 LBS, 1 Flask of Supreme Power) from Anthion Harmon in Stratholme Service Entrance, Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "Equip Extra-Dimensional Ghost Revealer if Anthion isn't visible; also check Cenarion Hold (Silithus 49.2, 37.4) for Proof of Life (8962)."
+      },
+      {
+        "id": "t05p2-2-silithus-twilight",
+        "summary": "Farm Twilight Cultist Sets / Abyssal Crests (Optional Prep) from Twilight Keeper in Cenarion Hold & Twilight Camps, Silithus (49.2, 37.4)",
+        "zone": "Silithus",
+        "coordinates": "49.2, 37.4",
+        "optional": true
+      },
+      {
+        "id": "t05p2-3-brd-theldren",
+        "summary": "Kill Theldren's Arena Team (Plant Banner of Provocation) in Blackrock Depths (Ring of Law), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Loot Top Piece of Lord Valthalak's Amulet from Theldren, then return to Anthion Harmon (47.8, 23.8) with your Tier 0 Boots, Pants & Shoulders to upgrade all 3!"
+      },
+      {
+        "id": "t05p2-4-left-piece-lbrs",
+        "summary": "Kill Mor Grayhoof (Brazier Summon for Left Amulet Piece — Option A) in Lower Blackrock Spire (Voone's Alcove), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Class-dependent: either Mor Grayhoof in LBRS or Isalien in Dire Maul East."
+      },
+      {
+        "id": "t05p2-5-left-piece-dme",
+        "summary": "Kill Isalien (Brazier Summon for Left Amulet Piece — Option B) in Dire Maul East (Shrine of Eldretharr), Feralas (59.0, 45.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 45.0",
+        "optional": true
+      },
+      {
+        "id": "t05p2-6-right-piece-scholo",
+        "summary": "Kill Kormok (Brazier Summon for Right Amulet Piece — Option A) in Scholomance (Ras Frostwhisper Room), Western Plaguelands (69.4, 72.9)",
+        "zone": "Western Plaguelands",
+        "coordinates": "69.4, 72.9",
+        "tip": "Class-dependent: either Kormok in Scholomance or Jarien & Sothos in Stratholme Live."
+      },
+      {
+        "id": "t05p2-7-right-piece-strat",
+        "summary": "Kill Jarien & Sothos (Brazier Summon for Right Amulet Piece — Option B) in Stratholme Live (Crimson Bastion), Eastern Plaguelands (30.8, 14.4)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "30.8, 14.4",
+        "optional": true
+      },
+      {
+        "id": "t05p2-8-bodley-turnin",
+        "summary": "Turn in Assemble Lord Valthalak's Amulet (Wear Ghost Revealer) to Bodley in Blackrock Mountain (UBRS Balcony), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      }
+    ]
+  },
+  {
+    "slug": "tier-0-5-finale",
+    "title": "Tier 0.5 UBRS Lord Valthalak & Final Upgrade Route (Lvl 60)",
+    "description": "Final chapter of the Tier 0.5 (Dungeon Set 2) chain: claim the Brazier of Invocation from Bodley, summon and defeat Lord Valthalak in UBRS, and upgrade your Chest & Helm.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Burning Steppes",
+      "Ironforge",
+      "Orgrimmar"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours (1 UBRS run)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Bodley (Blackrock Mountain UBRS Hallway)",
+      "location": "Blackrock Mountain — Burning Steppes (29.2, 37.5)",
+      "keyRewards": [
+        "Tier 0.5 Chest & Helm Upgrades (Full 8/8 Set)",
+        "Permanent Brazier of Invocation"
+      ]
+    },
+    "addonDownloadUrl": "/addons/tier-0-5-finale.zip",
+    "addonFileName": "tier-0-5-finale.zip",
+    "addonFolderName": "ForeverRoutes_tier_0_5_finale",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Accept Back to the Beginning & Saving the Best for Last (Brazier of Invocation) (Bodley)\n/way Burning Steppes 29.2 37.5 Kill Lord Valthalak (Use Brazier in The Beast's Room)\n/way Burning Steppes 29.2 37.5 Turn in Saving the Best for Last (Bodley)\n/way Ironforge 44.0 52.0 Turn in Final Tier 0.5 Chest & Helm Upgrade (Deliana)\n/way Orgrimmar 35.0 38.2 Turn in Final Tier 0.5 Chest & Helm Upgrade (Mokvar)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "t05f-1-bodley-brazier",
+        "summary": "Accept Back to the Beginning & Saving the Best for Last (Brazier of Invocation) from Bodley in Blackrock Mountain (UBRS Balcony), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Make sure you have your Extra-Dimensional Ghost Revealer equipped to talk to Bodley."
+      },
+      {
+        "id": "t05f-2-summon-valthalak",
+        "summary": "Kill Lord Valthalak (Use Brazier in The Beast's Room) in Upper Blackrock Spire (The Beast's Room), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Clear The Beast first; burn Spectral Assassin adds fast at 40% and 15% HP, then speak to Spirit of Lord Valthalak right after he dies!"
+      },
+      {
+        "id": "t05f-3-bodley-return",
+        "summary": "Turn in Saving the Best for Last to Bodley in Blackrock Mountain (UBRS Balcony), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "t05f-4-upgrade-alliance",
+        "summary": "Turn in Final Tier 0.5 Chest & Helm Upgrade to Deliana in The High Seat, Ironforge (44.0, 52.0)",
+        "zone": "Ironforge",
+        "coordinates": "44.0, 52.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "t05f-5-upgrade-horde",
+        "summary": "Turn in Final Tier 0.5 Chest & Helm Upgrade to Mokvar in Valley of Wisdom, Orgrimmar (35.0, 38.2)",
+        "zone": "Orgrimmar",
+        "coordinates": "35.0, 38.2",
+        "factionOnly": "Horde"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-brs-attunement",
+    "title": "Upper Blackrock Spire Key (Seal of Ascension) Route (Lvl 55–60)",
+    "description": "Complete Seal of Ascension key route: gather all three boss gemstones in Lower Blackrock Spire, temper the unforged seal in Emberstrife's flame breath in Dustwallow Marsh, and unlock UBRS forever.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "55–60",
+    "zones": [
+      "Burning Steppes",
+      "Dustwallow Marsh"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~2 hours (1–2 LBRS runs)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Both",
+      "startingNpc": "Vaelan (Lower Blackrock Spire Ledge)",
+      "location": "Blackrock Mountain — LBRS Entrance (29.2, 37.5)",
+      "keyRewards": [
+        "Seal of Ascension (Permanent UBRS Door Key)",
+        "+10 Fire Resistance Ring"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-brs-attunement.zip",
+    "addonFileName": "prebis-brs-attunement.zip",
+    "addonFolderName": "ForeverRoutes_prebis_brs_attunement",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Accept Seal of Ascension (Vaelan)\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Spirestone from Highlord Omokk\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Smolderthorn from War Master Voone\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Bloodaxe from Overlord Wyrmthalak\n/way Dustwallow Marsh 56.8 87.5 Complete Temper Unforged Seal in Emberstrife's Flame Breath\n/way Burning Steppes 29.2 37.5 Turn in Seal of Ascension (Permanent UBRS Key Ring!) (Vaelan)",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "ubrs-1-vaelan",
+        "summary": "Accept Seal of Ascension from Vaelan in Lower Blackrock Spire (Entrance Ledge), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Jump onto the left-hand ledge right after entering LBRS to find Vaelan; loot the Unadorned Seal of Ascension off LBRS trash."
+      },
+      {
+        "id": "ubrs-2-gem-omokk",
+        "summary": "Loot Gemstone of Spirestone from Highlord Omokk from Highlord Omokk in Lower Blackrock Spire (Ogre Hall), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "ubrs-3-gem-voone",
+        "summary": "Loot Gemstone of Smolderthorn from War Master Voone from War Master Voone in Lower Blackrock Spire (Troll Quarters), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "ubrs-4-gem-wyrmthalak",
+        "summary": "Loot Gemstone of Bloodaxe from Overlord Wyrmthalak from Overlord Wyrmthalak in Lower Blackrock Spire (Final Room), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Turn in all 3 Gemstones + Unadorned Seal to Vaelan (4742) to receive the Unforged Seal & Orb of Draconic Energy (4743)."
+      },
+      {
+        "id": "ubrs-5-emberstrife-forge",
+        "summary": "Complete Temper Unforged Seal in Emberstrife's Flame Breath (Emberstrife) in Wyrmbog Den, Dustwallow Marsh (56.8, 87.5)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "56.8, 87.5",
+        "tip": "Bring 2–4 friends; drop Emberstrife to ~10% HP, place the Unforged Seal in front of him, use the Orb of Draconic Energy to force Flame Breath, then finish him and loot Forged Seal!"
+      },
+      {
+        "id": "ubrs-6-vaelan-turnin",
+        "summary": "Turn in Seal of Ascension (Permanent UBRS Key Ring!) to Vaelan in Lower Blackrock Spire (Entrance Ledge), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-dire-maul-crescent-key",
+    "title": "Dire Maul Crescent Key & Class Books Route (Lvl 56–60)",
+    "description": "Fast Level 56–60 Dire Maul guide to chase down Pusillin for your permanent Crescent Key, loot Pre-BiS Class Books for Royal Seal of Eldre'Thalas trinkets, and start the Quel'Serrar sword chain.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "56–60",
+    "zones": [
+      "Feralas",
+      "Dustwallow Marsh"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~45 mins (DM East + Library)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "56–60",
+      "faction": "Both",
+      "startingNpc": "Pusillin (DM East) & Lorekeeper Lydros (Athenaeum)",
+      "location": "Feralas — Dire Maul East (59.0, 45.0)",
+      "keyRewards": [
+        "Crescent Key (Unlocks DM West, North & Library)",
+        "Royal Seal of Eldre'Thalas (Pre-BiS Class Trinket)",
+        "Quel'Serrar Epic Sword Quest (Warrior / Paladin)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-dire-maul-crescent-key.zip",
+    "addonFileName": "prebis-dire-maul-crescent-key.zip",
+    "addonFolderName": "ForeverRoutes_prebis_dire_maul_crescent_key",
+    "tomtomWaypoints": "/way Feralas 59.0 45.0 Kill Pusillin for the Crescent Key\n/way Feralas 60.3 30.2 Loot Your Class Book (or Buy on AH) from Dusty Tomes / DM Bosses\n/way Feralas 59.0 44.0 Turn in Class Book for Royal Seal of Eldre'Thalas (Pre-BiS Trinket) (Lorekeeper Lydros)\n/way Dustwallow Marsh 52.6 76.8 Complete Foror's Compendium -> Temper Quel'Serrar in Onyxia's Breath",
+    "waypointCount": 4,
+    "steps": [
+      {
+        "id": "dm-1-pusillin",
+        "summary": "Kill Pusillin for the Crescent Key in Dire Maul East, Feralas (59.0, 45.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 45.0",
+        "tip": "Talk to Pusillin just inside DM East and chase him through the courtyard balconies; kill him + 4 imps for a guaranteed Crescent Key."
+      },
+      {
+        "id": "dm-2-class-book-farm",
+        "summary": "Loot Your Class Book (or Buy on AH) from Dusty Tomes / DM Bosses from Dusty Tome in Dire Maul East / West / North, Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2",
+        "tip": "Class Books are BoE — check Dusty Tome spawns across all 3 wings or pick up your class book cheaply on the Auction House."
+      },
+      {
+        "id": "dm-3-lydros-trinket",
+        "summary": "Turn in Class Book for Royal Seal of Eldre'Thalas (Pre-BiS Trinket) to Lorekeeper Lydros in Dire Maul Athenaeum Library, Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0",
+        "tip": "Enter the Library cleanly via the Dire Maul North Crescent Key backdoor (after Tribute) or through DM West."
+      },
+      {
+        "id": "dm-4-quelserrar-opt",
+        "summary": "Complete Foror's Compendium -> Temper Quel'Serrar in Onyxia's Breath (Onyxia) in Onyxia's Lair, Dustwallow Marsh (52.6, 76.8)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "52.6, 76.8",
+        "optional": true,
+        "tip": "Warriors & Paladins: turn in Foror's Compendium to Lydros, plant the Unfired Blade during Onyxia's Flame Breath, then return to Lydros for Quel'Serrar!"
+      }
+    ]
   }
 ];
 
