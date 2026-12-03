@@ -10,9 +10,99 @@ interface GuideActionsProps {
   guide: Guide;
 }
 
-function formatTomTomWaypoints(guide: Guide): { lines: string[]; text: string } {
-  const lines: string[] = [];
+function stripRxpMarkup(text: string): string {
+  return text
+    .replace(/\|cRXP_[A-Z]+_/g, "")
+    .replace(/\|c[0-9a-fA-F]{8}/g, "")
+    .replace(/\|r/g, "")
+    .replace(/\|T[^|]+\|t/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
+function extractStepLabel(stepLines: string[]): string {
+  // Prefer concise directive labels (.fly, .zone, .accept, .turnin, .complete, +checkbox)
+  const directivePatterns = [
+    /^\.(?:fly|zone)\s+.*?>>\s*(.+)$/,
+    /^\.(?:turnin|accept|complete)\s+.*?>>\s*(.+)$/,
+    /^\+(.+)$/,
+    /^\.goto\s+.*?>>\s*(.+)$/,
+  ];
+
+  for (const pattern of directivePatterns) {
+    for (const rawLine of stepLines) {
+      const match = rawLine.match(pattern);
+      if (match?.[1]) {
+        return stripRxpMarkup(match[1]);
+      }
+    }
+  }
+
+  for (const rawLine of stepLines) {
+    if (rawLine.startsWith(">>")) {
+      const cleaned = stripRxpMarkup(rawLine.slice(2));
+      if (cleaned) {
+        return cleaned.length > 80 ? `${cleaned.slice(0, 77).trimEnd()}...` : cleaned;
+      }
+    }
+  }
+
+  return "Route Waypoint";
+}
+
+function formatTomTomWaypointsFromLua(rawLua: string): string[] {
+  const lines: string[] = [];
+  const stepBlocks = rawLua.split(/\r?\nstep\s*\r?\n/).slice(1);
+
+  for (const block of stepBlocks) {
+    const stepLines = block
+      .split(/\r?\n/)
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0 && !line.startsWith("--"));
+
+    let factionPrefix = "";
+    for (const line of stepLines) {
+      if (line === "<< Alliance") factionPrefix = "(Alliance) ";
+      else if (line === "<< Horde") factionPrefix = "(Horde) ";
+    }
+
+    const label = `${factionPrefix}${extractStepLabel(stepLines)}`;
+    const seenInStep = new Set<string>();
+
+    for (const line of stepLines) {
+      const gotoMatch = line.match(
+        /^\.goto\s+([^,]+?)\s*,\s*([0-9]+(?:\.[0-9]+)?)\s*,\s*([0-9]+(?:\.[0-9]+)?)/
+      );
+      if (!gotoMatch) continue;
+
+      const zone = gotoMatch[1].trim();
+      const x = gotoMatch[2];
+      const y = gotoMatch[3];
+      const coordKey = `${zone}|${x}|${y}`;
+
+      // Skip loop-closing duplicate coordinates inside the same step
+      if (seenInStep.has(coordKey)) continue;
+      seenInStep.add(coordKey);
+
+      lines.push(`/way ${zone} ${x} ${y} ${label}`);
+    }
+  }
+
+  return lines;
+}
+
+function formatTomTomWaypoints(guide: Guide): { lines: string[]; text: string } {
+  const luaLines = formatTomTomWaypointsFromLua(guide.rawLua);
+
+  if (luaLines.length > 0) {
+    return {
+      lines: luaLines,
+      text: luaLines.join("\n"),
+    };
+  }
+
+  // Fallback to step coordinates if rawLua has no .goto entries
+  const fallbackLines: string[] = [];
   for (const step of guide.steps) {
     if (!step.coordinates) continue;
     const cleanedCoords = step.coordinates
@@ -23,12 +113,12 @@ function formatTomTomWaypoints(guide: Guide): { lines: string[]; text: string } 
     if (!cleanedCoords) continue;
 
     const zonePrefix = step.location ? `${step.location} ` : "";
-    lines.push(`/way ${zonePrefix}${cleanedCoords} ${step.title}`);
+    fallbackLines.push(`/way ${zonePrefix}${cleanedCoords} ${step.title}`);
   }
 
   return {
-    lines,
-    text: lines.join("\n"),
+    lines: fallbackLines,
+    text: fallbackLines.join("\n"),
   };
 }
 
@@ -81,7 +171,7 @@ export function GuideActions({ guide }: GuideActionsProps) {
         title={
           waypoints.lines.length === 0
             ? "No step coordinates listed for this guide yet"
-            : `Copy ${waypoints.lines.length} TomTom /way commands`
+            : `Copy ${waypoints.lines.length} full-pathing TomTom /way commands`
         }
         className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-slate-700/90 bg-[#0e1422] px-5 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-amber-500/45 hover:text-amber-300 disabled:cursor-not-allowed disabled:opacity-50"
       >
