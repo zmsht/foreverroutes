@@ -198,7 +198,7 @@ export const customDungeonGuides: RawGuide[] = [
       {
         id: "alcaz-all-2-landalock",
         action: "Accept",
-        name: "The Dragon's Journal (Zarla's Journal from Blazeroar)",
+        name: "The Dragon's Journal (Loot Zarla's Journal on Blazeroar)",
         target: "Archmage Lan'dalock",
         subzone: "Dalaran Crater",
         zone: "Alterac Mountains",
@@ -287,7 +287,7 @@ export const customDungeonGuides: RawGuide[] = [
       {
         id: "alcaz-horde-1-landalock",
         action: "Accept",
-        name: "The Dragon's Journal (Zarla's Journal from Blazeroar)",
+        name: "The Dragon's Journal (Loot Zarla's Journal on Blazeroar)",
         target: "Archmage Lan'dalock",
         subzone: "Dalaran Crater",
         zone: "Alterac Mountains",

@@ -140,8 +140,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/journeyman-bag-run-alliance.zip",
     "addonFileName": "journeyman-bag-run-alliance.zip",
     "addonFolderName": "ForeverRoutes_journeyman_bag_run_alliance",
-    "tomtomWaypoints": "/way Stranglethorn Vale 28.3 77.6 Accept Supply and Demand (Drizzlik)\n/way Stranglethorn Vale 35.0 64.0 Loot Large River Crocolisk Skins\n/way Stranglethorn Vale 28.3 77.6 Turn in Supply and Demand / Accept Some Assembly Required (Drizzlik)\n/way Stranglethorn Vale 32.0 41.0 Loot Snapjaw Crocolisk Skins\n/way Stranglethorn Vale 28.3 77.6 Turn in Some Assembly Required (14-Slot Journeyman's Backpack) (Drizzlik)\n/way Blasted Lands 67.0 19.4 Accept Fall From Grace (Thadius Grimshade)\n/way Swamp of Sorrows 34.3 66.2 Turn in Fall From Grace / Complete The Disgraced One & The Missing Orders (Fallen Hero of the Horde)\n/way Swamp of Sorrows 65.0 78.0 Kill Swamp Talker for Warchief's Orders\n/way Swamp of Sorrows 34.3 66.2 Turn in The Swamp Talker (16-Slot Demon Hide Sack) (Fallen Hero of the Horde)\n/way Tanaris 52.5 28.5 Accept Wastewander Justice & Water Pouch Bounty (Chief Engineer Bilgewhizzle)\n/way Tanaris 60.0 24.0 Kill Wastewander Bandits & Thieves\n/way Tanaris 62.0 33.0 Loot Wastewander Water Pouches (Wastewander Thief)\n/way Tanaris 52.5 28.5 Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) (Chief Engineer Bilgewhizzle)\n/way The Barrens 46.0 36.4 Complete Deviate Eradication (10-Slot Deviate Hide Pack) (Ebru)",
-    "waypointCount": 14,
+    "tomtomWaypoints": "/way Stranglethorn Vale 28.3 77.6 Accept Supply and Demand (Drizzlik)\n/way Stranglethorn Vale 35.0 64.0 Loot Large River Crocolisk Skins\n/way Stranglethorn Vale 28.3 77.6 Turn in Supply and Demand / Accept Some Assembly Required (Drizzlik)\n/way Stranglethorn Vale 32.0 41.0 Loot Snapjaw Crocolisk Skins\n/way Stranglethorn Vale 28.3 77.6 Turn in Some Assembly Required / Accept Excelsior (Drizzlik)\n/way Stranglethorn Vale 30.0 22.0 Kill Elder Saltwater Crocolisk for Excelsior Skin\n/way Stranglethorn Vale 28.3 77.6 Turn in Excelsior (14-Slot Journeyman's Backpack) (Drizzlik)\n/way Swamp of Sorrows 34.3 66.2 Accept The Disgraced One & Fallen Hero Chain (Fallen Hero of the Horde)\n/way Swamp of Sorrows 65.0 78.0 Kill Swamp Talker for Warchief's Orders\n/way Swamp of Sorrows 34.3 66.2 Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) (Fallen Hero of the Horde)\n/way Tanaris 52.5 28.5 Accept Wastewander Justice & Water Pouch Bounty (Chief Engineer Bilgewhizzle)\n/way Tanaris 60.0 24.0 Kill Wastewander Bandits & Thieves\n/way Tanaris 62.0 33.0 Loot Wastewander Water Pouches (Wastewander Thief)\n/way Tanaris 52.5 28.5 Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) (Chief Engineer Bilgewhizzle)\n/way The Barrens 46.0 36.4 Complete Deviate Eradication (10-Slot Deviate Hide Pack) (Ebru)",
+    "waypointCount": 15,
     "steps": [
       {
         "id": "all-1-drizzlik-pickup",
@@ -169,23 +169,29 @@ export const generatedGuides: GeneratedGuide[] = [
         "coordinates": "32.0, 41.0"
       },
       {
-        "id": "all-5-journeymans-backpack",
-        "summary": "Turn in Some Assembly Required (14-Slot Journeyman's Backpack) to Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
+        "id": "all-5-some-assembly-turnin",
+        "summary": "Turn in Some Assembly Required & Accept Excelsior at Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
         "zone": "Stranglethorn Vale",
         "coordinates": "28.3, 77.6"
       },
       {
-        "id": "all-6-fall-from-grace",
-        "summary": "Accept Fall From Grace from Thadius Grimshade in Nethergarde Keep, Blasted Lands (67.0, 19.4)",
-        "zone": "Blasted Lands",
-        "coordinates": "67.0, 19.4"
+        "id": "all-5b-excelsior-croc",
+        "summary": "Kill Elder Saltwater Crocolisk for Excelsior Skin in Northwestern Coast, Stranglethorn Vale (30.0, 22.0)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "30.0, 22.0"
       },
       {
-        "id": "all-7-fallen-hero-chain",
-        "summary": "Turn in Fall From Grace / Complete The Disgraced One & The Missing Orders to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "id": "all-5c-journeymans-backpack",
+        "summary": "Turn in Excelsior (14-Slot Journeyman's Backpack) to Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "28.3, 77.6"
+      },
+      {
+        "id": "all-6-fallen-hero-start",
+        "summary": "Accept The Disgraced One & Fallen Hero Chain from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Listen through his story dialogue until he offers The Swamp Talker."
+        "tip": "Speak to Thadius Grimshade in Nethergarde Keep (67.0, 19.4) for the optional lore breadcrumb; progress through The Disgraced One (2621) and The Missing Orders (2622) to unlock The Swamp Talker (2623)."
       },
       {
         "id": "all-8-swamp-talker",
@@ -196,9 +202,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "all-9-demon-hide-sack",
-        "summary": "Turn in The Swamp Talker (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "summary": "Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
-        "coordinates": "34.3, 66.2"
+        "coordinates": "34.3, 66.2",
+        "tip": "Continuing the Fallen Hero chain through You Are Rakh'likh, Demon (3628) in Blasted Lands rewards the 16-slot Demon Hide Sack!"
       },
       {
         "id": "all-10-gadgetzan-pickup",
@@ -269,7 +276,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/journeyman-bag-run-horde.zip",
     "addonFileName": "journeyman-bag-run-horde.zip",
     "addonFolderName": "ForeverRoutes_journeyman_bag_run_horde",
-    "tomtomWaypoints": "/way Dustwallow Marsh 36.2 31.4 Accept The Brood of Onyxia / Army of the Black Dragon (Overlord Mok'Morokk)\n/way Dustwallow Marsh 37.1 33.1 Accept Identifying the Brood (Draz'Zilb)\n/way Dustwallow Marsh 53.0 72.0 Kill Black Dragonspawn & Searing Whelps\n/way Dustwallow Marsh 36.2 31.4 Turn in Wyrmbog Dragonkin Chain (14-Slot Ogre Pocket) (Overlord Mok'Morokk)\n/way Feralas 74.2 44.6 Accept The Ogres of Feralas & Gordunni Cobalt (Rok Orhan)\n/way Feralas 75.0 35.0 Clear Gordunni Ogres & Gordunni Cobalt\n/way Feralas 75.2 28.8 Loot The Gordunni Scroll\n/way Feralas 74.0 30.2 Kill Gordunni Warlord for Dark Ceremony\n/way Feralas 74.2 44.6 Turn in Gordunni Ogre Chain (14-Slot Thawpelt Sack) (Rok Orhan)\n/way Swamp of Sorrows 34.3 66.2 Accept Fall From Grace / The Disgraced One / The Missing Orders (Fallen Hero of the Horde)\n/way Swamp of Sorrows 65.0 78.0 Kill Swamp Talker for Warchief's Orders\n/way Swamp of Sorrows 34.3 66.2 Turn in The Swamp Talker (16-Slot Demon Hide Sack) (Fallen Hero of the Horde)\n/way Tanaris 52.5 28.5 Accept Wastewander Justice & Water Pouch Bounty (Chief Engineer Bilgewhizzle)\n/way Tanaris 60.0 24.0 Clear Wastewander Bandits & Water Pouches\n/way Tanaris 52.5 28.5 Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) (Chief Engineer Bilgewhizzle)",
+    "tomtomWaypoints": "/way Dustwallow Marsh 36.2 31.4 Accept The Brood of Onyxia / Army of the Black Dragon (Overlord Mok'Morokk)\n/way Dustwallow Marsh 37.1 33.1 Accept Identifying the Brood (Draz'Zilb)\n/way Dustwallow Marsh 53.0 72.0 Kill Black Dragonspawn & Searing Whelps\n/way Dustwallow Marsh 37.1 33.1 Turn in Identifying the Brood (and Mok'Morokk Chain for 14-Slot Ogre Pocket) (Draz'Zilb)\n/way Feralas 74.2 44.6 Accept The Ogres of Feralas & Gordunni Cobalt (Rok Orhan)\n/way Feralas 75.0 35.0 Clear Gordunni Ogres & Gordunni Cobalt\n/way Feralas 75.2 28.8 Loot The Gordunni Scroll\n/way Feralas 74.0 30.2 Kill Gordunni Warlord for Dark Ceremony\n/way Feralas 74.2 44.6 Turn in Gordunni Ogre Chain (14-Slot Thawpelt Sack) (Rok Orhan)\n/way Swamp of Sorrows 34.3 66.2 Accept Fall From Grace (Fallen Hero Chain) (Fallen Hero of the Horde)\n/way Swamp of Sorrows 65.0 78.0 Kill Swamp Talker for Warchief's Orders\n/way Swamp of Sorrows 34.3 66.2 Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) (Fallen Hero of the Horde)\n/way Tanaris 52.5 28.5 Accept Wastewander Justice & Water Pouch Bounty (Chief Engineer Bilgewhizzle)\n/way Tanaris 60.0 24.0 Clear Wastewander Bandits & Water Pouches\n/way Tanaris 52.5 28.5 Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) (Chief Engineer Bilgewhizzle)",
     "waypointCount": 15,
     "steps": [
       {
@@ -293,9 +300,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "horde-4-ogre-pocket",
-        "summary": "Turn in Wyrmbog Dragonkin Chain (14-Slot Ogre Pocket) to Overlord Mok'Morokk in Brackenwall Village, Dustwallow Marsh (36.2, 31.4)",
+        "summary": "Turn in Identifying the Brood (and Mok'Morokk Chain for 14-Slot Ogre Pocket) to Draz'Zilb in Brackenwall Village, Dustwallow Marsh (37.1, 33.1)",
         "zone": "Dustwallow Marsh",
-        "coordinates": "36.2, 31.4"
+        "coordinates": "37.1, 33.1",
+        "tip": "Turn in Identifying the Brood (1169) to Draz'Zilb, then finish Overlord Mok'Morokk's follow-up right next door (36.2, 31.4)."
       },
       {
         "id": "horde-5-camp-mojache-pickup",
@@ -330,10 +338,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "horde-10-fallen-hero-chain",
-        "summary": "Accept Fall From Grace / The Disgraced One / The Missing Orders from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "summary": "Accept Fall From Grace (Fallen Hero Chain) from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Progress through his dialogue steps until he grants The Swamp Talker."
+        "tip": "Listen through Fall From Grace (2784), The Disgraced One (2621), and The Missing Orders (2622) until he offers The Swamp Talker (2623)."
       },
       {
         "id": "horde-11-swamp-talker",
@@ -343,9 +351,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "horde-12-demon-hide-sack",
-        "summary": "Turn in The Swamp Talker (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "summary": "Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
-        "coordinates": "34.3, 66.2"
+        "coordinates": "34.3, 66.2",
+        "tip": "Finishing the Fallen Hero chain through You Are Rakh'likh, Demon (3628) in Blasted Lands awards the 16-slot Demon Hide Sack!"
       },
       {
         "id": "horde-13-gadgetzan-pickup",
@@ -409,7 +418,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/endgame-18-slot-bags.zip",
     "addonFileName": "endgame-18-slot-bags.zip",
     "addonFolderName": "ForeverRoutes_endgame_18_slot_bags",
-    "tomtomWaypoints": "/way Dustwallow Marsh 52.6 76.8 Loot Head of Onyxia (or Onyxia Hide Backpack)\n/way Stormwind City 78.2 18.2 Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) (Highlord Bolvar Fordragon)\n/way Orgrimmar 51.4 83.2 Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) (Overlord Runthak)\n/way Eastern Plaguelands 75.0 76.0 Farm Runecloth & Rugged Leather (Scarlet Crusade Elites)\n/way Feralas 59.0 45.0 Farm Large Brilliant Shards (Dire Maul East Bosses)\n/way Silithus 28.0 34.0 Farm Essence of Air, Fire & Earth (Twilight's Hammer & Elementals)\n/way Felwood 41.0 42.0 Farm Essence of Water (Bottomless Bag / Core Felcloth Bag Prep) (Toxic Horror)\n/way Azshara 56.0 81.0 Loot Mature Blue Dragon Sinew (World Boss Option) (Azuregos)\n/way Winterspring 55.0 51.0 Loot Mature Blue Dragon Sinew (Solo/Group Farm) (Cobalt Wyrmkin)\n/way Feralas 47.2 45.6 Deliver Mature Blue Dragon Sinew (18-Slot Ancient Sinew Wrapped Lamina) (Vartrus the Ancient)\n/way Searing Gorge 35.0 84.0 Kill Ribbly Screwspigot (16-Slot Ribbly's Quiver / Bandolier)",
+    "tomtomWaypoints": "/way Dustwallow Marsh 52.6 76.8 Loot Head of Onyxia (or Onyxia Hide Backpack)\n/way Stormwind City 78.2 18.2 Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) (Highlord Bolvar Fordragon)\n/way Orgrimmar 51.4 83.2 Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) (Overlord Runthak)\n/way Eastern Plaguelands 75.0 76.0 Farm Runecloth & Rugged Leather (Scarlet Crusade Elites)\n/way Feralas 59.0 45.0 Farm Large Brilliant Shards (Dire Maul East Bosses)\n/way Silithus 28.0 34.0 Farm Essence of Air, Fire & Earth (Twilight's Hammer & Elementals)\n/way Felwood 41.0 42.0 Farm Essence of Water (Bottomless Bag / Core Felcloth Bag Prep) (Toxic Horror)\n/way Azshara 56.0 81.0 Loot Mature Blue Dragon Sinew (World Boss Option) (Azuregos)\n/way Winterspring 55.0 51.0 Loot Mature Blue Dragon Sinew (Solo/Group Farm) (Cobalt Wyrmkin)\n/way Felwood 47.2 24.4 Deliver Mature Blue Dragon Sinew (18-Slot Ancient Sinew Wrapped Lamina) (Vartrus the Ancient)\n/way Searing Gorge 35.0 84.0 Kill Ribbly Screwspigot (16-Slot Ribbly's Quiver / Bandolier)",
     "waypointCount": 11,
     "steps": [
       {
@@ -475,9 +484,9 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "end-10-vartrus-quiver",
-        "summary": "Deliver Mature Blue Dragon Sinew (18-Slot Ancient Sinew Wrapped Lamina) to Vartrus the Ancient in Dire Maul Outskirts, Feralas (47.2, 45.6)",
-        "zone": "Feralas",
-        "coordinates": "47.2, 45.6",
+        "summary": "Deliver Mature Blue Dragon Sinew (18-Slot Ancient Sinew Wrapped Lamina) to Vartrus the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
+        "zone": "Felwood",
+        "coordinates": "47.2, 24.4",
         "optional": true,
         "tip": "Rewards the 18-slot +15% Attack Speed Hunter quiver."
       },
@@ -687,8 +696,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/paladin-charger-epic-mount.zip",
     "addonFileName": "paladin-charger-epic-mount.zip",
     "addonFolderName": "ForeverRoutes_paladin_charger_epic_mount",
-    "tomtomWaypoints": "/way Stormwind City 37.2 33.0 Accept Emphasis on Sacrifice (Lord Grayson Shadowbreaker)\n/way Ironforge 25.0 9.6 Turn in Emphasis on Sacrifice (Buy Exorcism Censer - 150g) / Accept To Show Due Judgment (High Priest Rohan)\n/way Eastern Plaguelands 15.5 32.8 Kill 25 Terrordale Spirits with Exorcism Censer\n/way Eastern Plaguelands 30.8 14.4 Loot 5 Stratholme Holy Water (Stratholme Supply Crate)\n/way Stormwind City 51.8 12.1 Turn in Collection of Goods (6 Arcanite, 40 Runecloth, 10 Arthas' Tears, 5 Holy Water) (Grimand Elmore)\n/way Western Plaguelands 42.9 84.5 Loot 20 Enriched Manna Biscuit (Argent Dawn Quartermaster) (Quartermaster Miranda Breechlock)\n/way Hillsbrad Foothills 52.2 55.4 Accept Manna-Enriched Horse Feed (50g) (Merideth Carlson)\n/way Feralas 59.0 44.0 Complete The Ancient Equine Spirit (Bless Arcanite Barding)\n/way Stormwind City 37.2 33.0 Turn in The Divination Scryer (Azerothian + Pristine Black Diamond) / Accept Judgment and Redemption (Lord Grayson Shadowbreaker)\n/way Western Plaguelands 69.4 72.9 Kill Death Knight Darkreaver & Redeem Charger's Spirit",
-    "waypointCount": 10,
+    "tomtomWaypoints": "/way Stormwind City 37.2 33.0 Accept Emphasis on Sacrifice (Lord Grayson Shadowbreaker)\n/way Ironforge 25.0 9.6 Turn in Emphasis on Sacrifice (Buy Exorcism Censer - 150g) / Accept To Show Due Judgment (High Priest Rohan)\n/way Stormwind City 37.2 33.0 Turn in To Show Due Judgment / Accept Exorcising Terrordale (Lord Grayson Shadowbreaker)\n/way Eastern Plaguelands 15.5 32.8 Kill 25 Terrordale Spirits with Exorcism Censer\n/way Eastern Plaguelands 30.8 14.4 Loot 5 Stratholme Holy Water (Stratholme Supply Crate)\n/way Stormwind City 51.8 12.1 Turn in Collection of Goods (6 Arcanite, 40 Runecloth, 10 Arthas' Tears, 5 Holy Water) (Grimand Elmore)\n/way Western Plaguelands 42.9 84.5 Loot 20 Enriched Manna Biscuit (Argent Dawn Quartermaster) (Quartermaster Miranda Breechlock)\n/way Hillsbrad Foothills 52.2 55.4 Accept Manna-Enriched Horse Feed (50g) (Merideth Carlson)\n/way Feralas 59.0 44.0 Complete The Ancient Equine Spirit (Bless Arcanite Barding)\n/way Stormwind City 37.2 33.0 Turn in The Divination Scryer (Azerothian + Pristine Black Diamond) / Accept Judgment and Redemption (Lord Grayson Shadowbreaker)\n/way Western Plaguelands 69.4 72.9 Kill Death Knight Darkreaver & Redeem Charger's Spirit",
+    "waypointCount": 11,
     "steps": [
       {
         "id": "pal60-1-emphasis-sacrifice",
@@ -704,11 +713,17 @@ export const generatedGuides: GeneratedGuide[] = [
         "coordinates": "25.0, 9.6"
       },
       {
+        "id": "pal60-2b-grayson-terrordale",
+        "summary": "Turn in To Show Due Judgment & Accept Exorcising Terrordale at Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
+        "zone": "Stormwind City",
+        "coordinates": "37.2, 33.0"
+      },
+      {
         "id": "pal60-3-exorcising-terrordale",
         "summary": "Kill 25 Terrordale Spirits with Exorcism Censer in Terrordale, Eastern Plaguelands (15.5, 32.8)",
         "zone": "Eastern Plaguelands",
         "coordinates": "15.5, 32.8",
-        "tip": "Turn in 7639 to Grayson first to receive Exorcising Terrordale (7640); use Exorcism & Holy Wrath on cooldown."
+        "tip": "Use Exorcism & Holy Wrath on cooldown, then return 7640 to Grayson in Stormwind for The Work of Grimand Elmore (7641)."
       },
       {
         "id": "pal60-4-stratholme-holy-water",
@@ -847,8 +862,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/warlock-dreadsteed-epic-mount.zip",
     "addonFileName": "warlock-dreadsteed-epic-mount.zip",
     "addonFolderName": "ForeverRoutes_warlock_dreadsteed_epic_mount",
-    "tomtomWaypoints": "/way Burning Steppes 12.6 31.6 Accept Rage of Blood (Mor'zul Bloodbringer)\n/way Winterspring 63.5 59.5 Loot 30 Raging Beast's Blood (Raging Owlbeast)\n/way Burning Steppes 12.5 31.6 Turn in Rage of Blood & Wildeyes (Buy Shadowy Potion - 6g) / Accept Lord Banehollow (Gorzeeki Wildeyes)\n/way Felwood 35.4 58.6 Turn in Lord Banehollow (Drink Shadowy Potion to stay neutral) / Accept Ulathek the Traitor\n/way Felwood 38.6 55.8 Kill Ulathek for Ulathek's Heart\n/way Felwood 36.4 57.6 Loot Xorothian Stardust (Buy for 150g after turning in 7624) (Ur'dan)\n/way Burning Steppes 12.5 31.6 Turn in Xorothian Stardust + Bell / Wheel / Candle / Arcanite Quests / Accept Imp Delivery (Gorzeeki Wildeyes)\n/way Western Plaguelands 69.4 72.9 Complete Imp Delivery (Release J'eevee in Alchemy Lab) (J'eevee's Jar)\n/way Burning Steppes 12.5 31.6 Turn in Imp Delivery & Buy Xorothian Glyphs (150g) + Black Lodestone (50g) / Accept Dreadsteed of Xoroth (Gorzeeki Wildeyes)\n/way Feralas 59.0 44.0 Kill Lord Hel'nurath & Speak to Dreadsteed Spirit",
-    "waypointCount": 10,
+    "tomtomWaypoints": "/way Burning Steppes 12.6 31.6 Accept Rage of Blood (Mor'zul Bloodbringer)\n/way Winterspring 63.5 59.5 Loot 30 Raging Beast's Blood (Raging Owlbeast)\n/way Burning Steppes 12.5 31.6 Turn in Rage of Blood & Wildeyes (Buy Shadowy Potion - 6g) / Accept Lord Banehollow (Gorzeeki Wildeyes)\n/way Felwood 35.4 58.6 Turn in Lord Banehollow (Drink Shadowy Potion to stay neutral) / Accept Ulathek the Traitor\n/way Felwood 38.6 55.8 Kill Ulathek for Ulathek's Heart\n/way Felwood 35.4 58.6 Turn in Ulathek the Traitor / Accept Xorothian Stardust (Lord Banehollow)\n/way Felwood 36.4 57.6 Loot Xorothian Stardust (Buy for 150g) (Ur'dan)\n/way Burning Steppes 12.5 31.6 Turn in Xorothian Stardust + Bell / Wheel / Candle / Arcanite Quests / Accept Imp Delivery (Gorzeeki Wildeyes)\n/way Western Plaguelands 69.4 72.9 Complete Imp Delivery (Release J'eevee in Alchemy Lab) (J'eevee's Jar)\n/way Burning Steppes 12.5 31.6 Turn in Imp Delivery & Buy Xorothian Glyphs (150g) + Black Lodestone (50g) / Accept Dreadsteed of Xoroth (Gorzeeki Wildeyes)\n/way Feralas 59.0 44.0 Kill Lord Hel'nurath & Speak to Dreadsteed Spirit",
+    "waypointCount": 11,
     "steps": [
       {
         "id": "lock60-1-morzul-start",
@@ -882,8 +897,14 @@ export const generatedGuides: GeneratedGuide[] = [
         "coordinates": "38.6, 55.8"
       },
       {
+        "id": "lock60-5b-banehollow-stardust",
+        "summary": "Turn in Ulathek the Traitor & Accept Xorothian Stardust at Lord Banehollow in Shadow Hold, Jaedenar, Felwood (35.4, 58.6)",
+        "zone": "Felwood",
+        "coordinates": "35.4, 58.6"
+      },
+      {
         "id": "lock60-6-xorothian-stardust",
-        "summary": "Loot Xorothian Stardust (Buy for 150g after turning in 7624) from Ur'dan in Shadow Hold, Jaedenar, Felwood (36.4, 57.6)",
+        "summary": "Loot Xorothian Stardust (Buy for 150g) from Ur'dan in Shadow Hold, Jaedenar, Felwood (36.4, 57.6)",
         "zone": "Felwood",
         "coordinates": "36.4, 57.6"
       },
@@ -1130,8 +1151,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/shaman-totem-chains.zip",
     "addonFileName": "shaman-totem-chains.zip",
     "addonFolderName": "ForeverRoutes_shaman_totem_chains",
-    "tomtomWaypoints": "/way Durotar 42.4 69.0 Accept Call of Earth (Lvl 4 Earth Totem) (Canaga Earthcaller)\n/way Durotar 44.0 76.2 Turn in Call of Earth (Drink Earth Sapta) (Minor Manifestation of Earth)\n/way The Barrens 55.8 20.0 Accept Call of Fire (Lvl 10 Fire Totem) (Kranal Fiss)\n/way Durotar 53.0 27.0 Loot Fire Tar & Reagent Pouch (Burning Blade Cultist)\n/way The Barrens 55.8 20.0 Kill Minor Manifestation of Fire (Drink Fire Sapta)\n/way The Barrens 65.8 43.8 Accept Call of Water (Lvl 20 Water Totem) (Islen Waterseer)\n/way The Barrens 43.4 77.4 Turn in Call of Water (Receive Waterskins) (Brine)\n/way Hillsbrad Foothills 62.2 20.6 Loot Brown Waterskin at Tarren Mill Well\n/way Ashenvale 53.5 46.3 Loot Blue Waterskin at Ashenvale Moonwell\n/way Silverpine Forest 38.0 44.6 Kill Corrupt Minor Manifestation of Water (Drink Water Sapta)\n/way Orgrimmar 38.8 36.4 Accept Call of Air (Lvl 30 Air Totem) (Sagorne Creststrider)\n/way Thousand Needles 54.4 44.4 Turn in Call of Air (Instant Air Totem) (Prate Cloudseer)",
-    "waypointCount": 12,
+    "tomtomWaypoints": "/way Durotar 42.4 69.0 Accept Call of Earth (Lvl 4 Earth Totem) (Canaga Earthcaller)\n/way Durotar 44.0 76.2 Turn in Call of Earth (Drink Earth Sapta) (Minor Manifestation of Earth)\n/way The Barrens 55.8 20.0 Accept Call of Fire (Lvl 10 Fire Totem) (Kranal Fiss)\n/way Durotar 53.0 27.0 Loot Fire Tar & Reagent Pouch (Burning Blade Cultist)\n/way The Barrens 55.8 20.0 Kill Minor Manifestation of Fire (Drink Fire Sapta)\n/way The Barrens 65.8 43.8 Accept Call of Water (Lvl 20 Water Totem) (Islen Waterseer)\n/way The Barrens 43.4 77.4 Turn in Call of Water (Receive Waterskins) (Brine)\n/way Hillsbrad Foothills 62.2 20.6 Loot Brown Waterskin at Tarren Mill Well\n/way Ashenvale 53.5 46.3 Loot Blue Waterskin at Ashenvale Moonwell\n/way Silverpine Forest 38.0 44.6 Kill Corrupt Minor Manifestation of Water (Drink Water Sapta)\n/way The Barrens 65.8 43.8 Turn in Call of Water Finale (Claim Water Totem) (Islen Waterseer)\n/way Orgrimmar 38.8 36.4 Accept Call of Air (Lvl 30 Air Totem) (Sagorne Creststrider)\n/way Thousand Needles 53.5 42.6 Turn in Call of Air (Instant Air Totem) (Prate Cloudseer)",
+    "waypointCount": 13,
     "steps": [
       {
         "id": "sha-1-earth-totem",
@@ -1193,7 +1214,13 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Kill Corrupt Minor Manifestation of Water (Drink Water Sapta) in Sepulcher Coast Shrine, Silverpine Forest (38.0, 44.6)",
         "zone": "Silverpine Forest",
         "coordinates": "38.0, 44.6",
-        "tip": "Fill the Red Waterskin at the Silverpine well (38.8, 44.3) first, then turn in to Islen Waterseer (65.8, 43.8) for Water Totem."
+        "tip": "Fill the Red Waterskin at the Silverpine well (38.8, 44.3) first before summoning the manifestation."
+      },
+      {
+        "id": "sha-10b-water-totem-turnin",
+        "summary": "Turn in Call of Water Finale (Claim Water Totem) to Islen Waterseer in South of Ratchet, The Barrens (65.8, 43.8)",
+        "zone": "The Barrens",
+        "coordinates": "65.8, 43.8"
       },
       {
         "id": "sha-11-air-totem-start",
@@ -1203,9 +1230,9 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "sha-12-air-totem-turnin",
-        "summary": "Turn in Call of Air (Instant Air Totem) to Prate Cloudseer in Freewind Post, Thousand Needles (54.4, 44.4)",
+        "summary": "Turn in Call of Air (Instant Air Totem) to Prate Cloudseer in Freewind Post Cave, Thousand Needles (53.5, 42.6)",
         "zone": "Thousand Needles",
-        "coordinates": "54.4, 44.4"
+        "coordinates": "53.5, 42.6"
       }
     ]
   },
@@ -1250,7 +1277,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "mage-1-sw-portals",
-        "summary": "Talk to Larimaine Purdue in Mage Quarter, Stormwind City (39.6, 79.6)",
+        "summary": "Talk to Larimaine Purdue — Train Teleport: Stormwind (Lvl 20) & Portal: Stormwind (Lvl 40) in Mage Quarter, Stormwind City (39.6, 79.6)",
         "zone": "Stormwind City",
         "coordinates": "39.6, 79.6",
         "factionOnly": "Alliance",
@@ -1258,21 +1285,21 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "mage-2-if-portals",
-        "summary": "Talk to Milstaff Stormeye in Hall of Mysteries, Ironforge (25.5, 7.1)",
+        "summary": "Talk to Milstaff Stormeye — Train Teleport: Ironforge (Lvl 20) & Portal: Ironforge (Lvl 40) in Hall of Mysteries, Ironforge (25.5, 7.1)",
         "zone": "Ironforge",
         "coordinates": "25.5, 7.1",
         "factionOnly": "Alliance"
       },
       {
         "id": "mage-3-darn-portals",
-        "summary": "Talk to Elissa Dumas in Temple of the Moon, Darnassus (40.4, 82.0)",
+        "summary": "Talk to Elissa Dumas — Train Teleport: Darnassus (Lvl 30) & Portal: Darnassus (Lvl 50) in Temple of the Moon, Darnassus (40.4, 82.0)",
         "zone": "Darnassus",
         "coordinates": "40.4, 82.0",
         "factionOnly": "Alliance"
       },
       {
         "id": "mage-4-org-portals",
-        "summary": "Talk to Thuul in Cleft of Shadow, Orgrimmar (38.6, 85.4)",
+        "summary": "Talk to Thuul — Train Teleport: Orgrimmar (Lvl 20) & Portal: Orgrimmar (Lvl 40) in Cleft of Shadow, Orgrimmar (38.6, 85.4)",
         "zone": "Orgrimmar",
         "coordinates": "38.6, 85.4",
         "factionOnly": "Horde",
@@ -1280,14 +1307,14 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "mage-5-uc-portals",
-        "summary": "Talk to Lexington Mortaim in Magic Quarter, Undercity (84.2, 15.6)",
+        "summary": "Talk to Lexington Mortaim — Train Teleport: Undercity (Lvl 20) & Portal: Undercity (Lvl 40) in Magic Quarter, Undercity (84.2, 15.6)",
         "zone": "Undercity",
         "coordinates": "84.2, 15.6",
         "factionOnly": "Horde"
       },
       {
         "id": "mage-6-tb-portals",
-        "summary": "Talk to Birgitte Cranston in Spirit Rise, Thunder Bluff (22.2, 16.8)",
+        "summary": "Talk to Birgitte Cranston — Train Teleport: Thunder Bluff (Lvl 30) & Portal: Thunder Bluff (Lvl 50) in Spirit Rise, Thunder Bluff (22.2, 16.8)",
         "zone": "Thunder Bluff",
         "coordinates": "22.2, 16.8",
         "factionOnly": "Horde"
@@ -1522,8 +1549,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/attunement-onyxia-alliance.zip",
     "addonFileName": "attunement-onyxia-alliance.zip",
     "addonFolderName": "ForeverRoutes_attunement_onyxia_alliance",
-    "tomtomWaypoints": "/way Burning Steppes 85.8 69.0 Accept Dragonkin Menace (Helendis Riverhorn)\n/way Burning Steppes 88.0 48.0 Kill 15 Broodlings, 10 Dragonspawn, 10 Wyrmkin & 4 Drakes (Black Drake)\n/way Redridge Mountains 29.9 44.3 Turn in The True Masters / Accept The True Masters (Magistrate Solomon)\n/way Stormwind City 78.2 18.2 Turn in The True Masters (Speak to Lady Prestor & Bolvar) / Accept The True Masters (Highlord Bolvar Fordragon)\n/way Burning Steppes 84.8 69.0 Accept Marshal Windsor (Marshal Maxwell)\n/way Searing Gorge 35.0 84.5 Complete Marshal Windsor, Crumpled Up Note & A Shred of Hope\n/way Searing Gorge 35.0 84.5 Complete Jail Break! (Escort Marshal Windsor out of BRD)\n/way Stormwind City 71.0 89.0 Turn in Stormwind Rendezvous (Squire Rowe)\n/way Stormwind City 78.2 18.2 Complete The Great Masquerade (Escort Windsor to Stormwind Keep) (Highlord Bolvar Fordragon)\n/way Winterspring 54.5 51.2 Turn in The Dragon's Eye / Accept Drakefire Amulet (Haleh)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Winterspring 54.5 51.2 Turn in Drakefire Amulet (Onyxia's Lair Attuned!) (Haleh)",
-    "waypointCount": 12,
+    "tomtomWaypoints": "/way Burning Steppes 85.8 69.0 Accept Dragonkin Menace (Helendis Riverhorn)\n/way Burning Steppes 88.0 48.0 Kill 15 Broodlings, 10 Dragonspawn, 10 Wyrmkin & 4 Drakes (Black Drake)\n/way Burning Steppes 85.8 69.0 Turn in Dragonkin Menace / Accept The True Masters (Helendis Riverhorn)\n/way Redridge Mountains 29.9 44.3 Turn in The True Masters / Accept The True Masters (Magistrate Solomon)\n/way Stormwind City 78.2 18.2 Turn in The True Masters (Speak to Lady Prestor & Bolvar) / Accept The True Masters (Highlord Bolvar Fordragon)\n/way Redridge Mountains 29.9 44.3 Turn in The True Masters (Lakeshire Return) / Accept The True Masters (Magistrate Solomon)\n/way Burning Steppes 84.8 69.0 Turn in The True Masters & Accept Marshal Windsor / Accept Marshal Windsor (Marshal Maxwell)\n/way Searing Gorge 35.0 84.5 Complete Marshal Windsor, Crumpled Up Note & A Shred of Hope\n/way Searing Gorge 35.0 84.5 Complete Jail Break! (Escort Marshal Windsor out of BRD)\n/way Stormwind City 71.0 89.0 Turn in Stormwind Rendezvous (Squire Rowe)\n/way Stormwind City 78.2 18.2 Complete The Great Masquerade (Escort Windsor to Stormwind Keep) (Highlord Bolvar Fordragon)\n/way Winterspring 54.5 51.2 Turn in The Dragon's Eye / Accept Drakefire Amulet (Haleh)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Winterspring 54.5 51.2 Turn in Drakefire Amulet (Onyxia's Lair Attuned!) (Haleh)",
+    "waypointCount": 14,
     "steps": [
       {
         "id": "onya-1-dragonkin-menace",
@@ -1535,8 +1562,13 @@ export const generatedGuides: GeneratedGuide[] = [
         "id": "onya-2-kill-dragonkin",
         "summary": "Kill 15 Broodlings, 10 Dragonspawn, 10 Wyrmkin & 4 Drakes in Dreadmaul Rock / Pillar of Ash, Burning Steppes (88.0, 48.0)",
         "zone": "Burning Steppes",
-        "coordinates": "88.0, 48.0",
-        "tip": "Return to Helendis (85.8, 69.0) to accept The True Masters (4183)."
+        "coordinates": "88.0, 48.0"
+      },
+      {
+        "id": "onya-2b-helendis-turnin",
+        "summary": "Turn in Dragonkin Menace & Accept The True Masters at Helendis Riverhorn in Morgan's Vigil, Burning Steppes (85.8, 69.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "85.8, 69.0"
       },
       {
         "id": "onya-3-solomon-1",
@@ -1549,13 +1581,20 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Turn in The True Masters (Speak to Lady Prestor & Bolvar) & Accept The True Masters at Highlord Bolvar Fordragon in Stormwind Keep, Stormwind City (78.2, 18.2)",
         "zone": "Stormwind City",
         "coordinates": "78.2, 18.2",
-        "tip": "Complete 4185 right next to Bolvar to receive 4186, then return to Magistrate Solomon (29.9, 44.3) and Marshal Maxwell (84.8, 69.0)."
+        "tip": "Complete 4185 right next to Bolvar to receive The True Masters (4186)."
+      },
+      {
+        "id": "onya-4b-solomon-2",
+        "summary": "Turn in The True Masters (Lakeshire Return) & Accept The True Masters at Magistrate Solomon in Lakeshire Town Hall, Redridge Mountains (29.9, 44.3)",
+        "zone": "Redridge Mountains",
+        "coordinates": "29.9, 44.3"
       },
       {
         "id": "onya-5-maxwell-windsor",
-        "summary": "Accept Marshal Windsor from Marshal Maxwell in Morgan's Vigil, Burning Steppes (84.8, 69.0)",
+        "summary": "Turn in The True Masters & Accept Marshal Windsor & Accept Marshal Windsor at Marshal Maxwell in Morgan's Vigil, Burning Steppes (84.8, 69.0)",
         "zone": "Burning Steppes",
-        "coordinates": "84.8, 69.0"
+        "coordinates": "84.8, 69.0",
+        "tip": "Listen to Ragged John (4224) right beside Maxwell if prompted before receiving Marshal Windsor (4241)."
       },
       {
         "id": "onya-6-brd-windsor",
@@ -1641,8 +1680,8 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/attunement-onyxia-horde.zip",
     "addonFileName": "attunement-onyxia-horde.zip",
     "addonFolderName": "ForeverRoutes_attunement_onyxia_horde",
-    "tomtomWaypoints": "/way Badlands 5.8 47.6 Accept Warlord's Command (Warlord Goretooth)\n/way Burning Steppes 29.2 37.5 Kill Omokk, Voone, Wyrmthalak & Loot Important Blackrock Documents (Overlord Wyrmthalak)\n/way Orgrimmar 31.8 37.8 Turn in Eitrigg's Wisdom (Speak to Eitrigg -> Thrall) / Accept For The Horde!\n/way Burning Steppes 29.2 37.5 Kill Warchief Rend Blackhand\n/way Orgrimmar 31.8 37.8 Turn in For The Horde! & What the Wind Carries / Accept The Champion of the Horde (Thrall)\n/way Desolace 53.0 50.0 Turn in The Champion of the Horde / Accept The Testament of Rexxar\n/way Western Plaguelands 50.8 77.8 Turn in The Testament of Rexxar / Accept Oculus Illusions (Myranda the Hag)\n/way Burning Steppes 29.2 37.5 Loot 20 Black Dragonspawn Eye in UBRS (Blackhand Dragon Handler)\n/way Dustwallow Marsh 56.8 87.5 Turn in Emberstrife (Equip Amulet of Draconic Subversion)\n/way Winterspring 53.5 49.0 Kill Scryer for Skull of Scryer\n/way Tanaris 64.5 50.0 Kill Chronalis for Skull of Chronalis\n/way Swamp of Sorrows 80.0 56.0 Kill Somnus for Skull of Somnus\n/way Wetlands 83.5 46.5 Kill Axtroz for Skull of Axtroz (after turning in first 3 skulls)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Desolace 53.0 50.0 Turn in Blood of the Black Dragon Champion (Drakefire Amulet!) (Rexxar)",
-    "waypointCount": 15,
+    "tomtomWaypoints": "/way Badlands 5.8 47.6 Accept Warlord's Command (Warlord Goretooth)\n/way Burning Steppes 29.2 37.5 Kill Omokk, Voone, Wyrmthalak & Loot Important Blackrock Documents (Overlord Wyrmthalak)\n/way Badlands 5.8 47.6 Turn in Warlord's Command / Accept Eitrigg's Wisdom (Warlord Goretooth)\n/way Orgrimmar 31.8 37.8 Turn in Eitrigg's Wisdom (Speak to Eitrigg -> Thrall) / Accept For The Horde!\n/way Burning Steppes 29.2 37.5 Kill Warchief Rend Blackhand\n/way Orgrimmar 31.8 37.8 Turn in For The Horde! & What the Wind Carries / Accept The Champion of the Horde (Thrall)\n/way Desolace 53.0 50.0 Turn in The Champion of the Horde / Accept The Testament of Rexxar\n/way Western Plaguelands 50.8 77.8 Turn in The Testament of Rexxar / Accept Oculus Illusions (Myranda the Hag)\n/way Burning Steppes 29.2 37.5 Loot 20 Black Dragonspawn Eye in UBRS (Blackhand Dragon Handler)\n/way Dustwallow Marsh 56.8 87.5 Turn in Emberstrife (Equip Amulet of Draconic Subversion)\n/way Winterspring 53.5 49.0 Kill Scryer for Skull of Scryer\n/way Tanaris 64.5 50.0 Kill Chronalis for Skull of Chronalis\n/way Swamp of Sorrows 80.0 56.0 Kill Somnus for Skull of Somnus\n/way Wetlands 83.5 46.5 Kill Axtroz for Skull of Axtroz (after turning in first 3 skulls)\n/way Dustwallow Marsh 56.8 87.5 Turn in The Test of Skulls (Axtroz) / Accept Ascension... (Emberstrife)\n/way Desolace 53.0 50.0 Turn in Ascension... / Accept Blood of the Black Dragon Champion (Rexxar)\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath for Blood of the Black Dragon Champion\n/way Desolace 53.0 50.0 Turn in Blood of the Black Dragon Champion (Drakefire Amulet!) (Rexxar)",
+    "waypointCount": 18,
     "steps": [
       {
         "id": "onyh-1-warlords-command",
@@ -1654,8 +1693,13 @@ export const generatedGuides: GeneratedGuide[] = [
         "id": "onyh-2-lbrs-clear",
         "summary": "Kill Omokk, Voone, Wyrmthalak & Loot Important Blackrock Documents in Lower Blackrock Spire, Burning Steppes (29.2, 37.5)",
         "zone": "Burning Steppes",
-        "coordinates": "29.2, 37.5",
-        "tip": "Return to Warlord Goretooth (5.8, 47.6) to turn in 4903 and accept Eitrigg's Wisdom (4941)."
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "onyh-2b-goretooth-turnin",
+        "summary": "Turn in Warlord's Command & Accept Eitrigg's Wisdom at Warlord Goretooth in Kargath, Badlands (5.8, 47.6)",
+        "zone": "Badlands",
+        "coordinates": "5.8, 47.6"
       },
       {
         "id": "onyh-3-eitrigg-thrall",
@@ -1724,8 +1768,19 @@ export const generatedGuides: GeneratedGuide[] = [
         "id": "onyh-13-skull-axtroz",
         "summary": "Kill Axtroz for Skull of Axtroz (after turning in first 3 skulls) in Grim Batol, Wetlands (83.5, 46.5)",
         "zone": "Wetlands",
-        "coordinates": "83.5, 46.5",
-        "tip": "Turn in all 4 skulls to Emberstrife (56.8, 87.5) for Ascension... (6601), then visit Rexxar (53.0, 50.0) for Blood of the Black Dragon Champion (6602)."
+        "coordinates": "83.5, 46.5"
+      },
+      {
+        "id": "onyh-13b-emberstrife-ascension",
+        "summary": "Turn in The Test of Skulls (Axtroz) & Accept Ascension... at Emberstrife in Wyrmbog Den, Dustwallow Marsh (56.8, 87.5)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "56.8, 87.5"
+      },
+      {
+        "id": "onyh-13c-rexxar-blood",
+        "summary": "Turn in Ascension... & Accept Blood of the Black Dragon Champion at Rexxar in Main Road Patrol, Desolace (53.0, 50.0)",
+        "zone": "Desolace",
+        "coordinates": "53.0, 50.0"
       },
       {
         "id": "onyh-14-drakkisath",
@@ -1769,12 +1824,12 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/attunement-blackwing-lair.zip",
     "addonFileName": "attunement-blackwing-lair.zip",
     "addonFolderName": "ForeverRoutes_attunement_blackwing_lair",
-    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Loot Blackhand's Command (Right-click to Accept Quest) (Scarshield Quartermaster)\n/way Burning Steppes 29.2 37.5 Complete Touch the Orb of Command Behind General Drakkisath",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Accept Blackhand's Command (Loot & Right-click Drop) (Scarshield Quartermaster)\n/way Burning Steppes 29.2 37.5 Complete Touch the Orb of Command Behind General Drakkisath",
     "waypointCount": 2,
     "steps": [
       {
         "id": "bwl-1-quartermaster",
-        "summary": "Loot Blackhand's Command (Right-click to Accept Quest) from Scarshield Quartermaster in Blackrock Mountain (UBRS Side Hall), Burning Steppes (29.2, 37.5)",
+        "summary": "Accept Blackhand's Command (Loot & Right-click Drop) from Scarshield Quartermaster in Blackrock Mountain (UBRS Side Hall), Burning Steppes (29.2, 37.5)",
         "zone": "Burning Steppes",
         "coordinates": "29.2, 37.5",
         "tip": "Walk down the right-hand hallway just outside the UBRS entrance balcony; Scarshield Quartermaster drops Blackhand's Command 100% for everyone."
@@ -1818,19 +1873,19 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/attunement-naxxramas.zip",
     "addonFileName": "attunement-naxxramas.zip",
     "addonFolderName": "ForeverRoutes_attunement_naxxramas",
-    "tomtomWaypoints": "/way Western Plaguelands 42.9 84.5 Talk to Equip Argent Dawn Commission (Alliance) (Argent Officer Pureheart)\n/way Tirisfal Glades 83.2 68.4 Talk to Equip Argent Dawn Commission (Horde) (Argent Officer Garush)\n/way Eastern Plaguelands 30.8 14.4 Farm Corruptor's Scourgestones & Boss Rep in Stratholme (Baron Rivendare)\n/way Western Plaguelands 69.4 72.9 Farm Corruptor's Scourgestones & Boss Rep in Scholomance (Darkmaster Gandling)\n/way Eastern Plaguelands 81.5 58.3 Complete The Dread Citadel - Naxxramas (Honored / Revered / Exalted) (Archmage Angela Dosantos)\n/way Eastern Plaguelands 39.8 25.8 Talk to Enter Naxxramas via the Plaguewood Teleporter (Naxxramas Teleporter)",
+    "tomtomWaypoints": "/way Western Plaguelands 42.9 84.5 Talk to Equip Argent Dawn Commission (Alliance) (Argent Officer Pureheart)\n/way Tirisfal Glades 83.2 68.4 Talk to Equip Argent Dawn Commission (Horde) (Argent Officer Garush)\n/way Eastern Plaguelands 30.8 14.4 Farm Corruptor's Scourgestones & Boss Rep in Stratholme (Baron Rivendare)\n/way Western Plaguelands 69.4 72.9 Farm Corruptor's Scourgestones & Boss Rep in Scholomance (Darkmaster Gandling)\n/way Eastern Plaguelands 81.5 58.3 Complete The Dread Citadel - Naxxramas (Honored / Revered / Exalted) (Archmage Angela Dosantos)\n/way Eastern Plaguelands 39.8 25.8 Travel Enter Naxxramas via the Plaguewood Teleporter",
     "waypointCount": 6,
     "steps": [
       {
         "id": "naxx-1-commission-all",
-        "summary": "Talk to Argent Officer Pureheart in Chillwind Camp, Western Plaguelands (42.9, 84.5)",
+        "summary": "Talk to Argent Officer Pureheart — Equip Argent Dawn Commission (Alliance) in Chillwind Camp, Western Plaguelands (42.9, 84.5)",
         "zone": "Western Plaguelands",
         "coordinates": "42.9, 84.5",
         "factionOnly": "Alliance"
       },
       {
         "id": "naxx-2-commission-horde",
-        "summary": "Talk to Argent Officer Garush in The Bulwark, Tirisfal Glades (83.2, 68.4)",
+        "summary": "Talk to Argent Officer Garush — Equip Argent Dawn Commission (Horde) in The Bulwark, Tirisfal Glades (83.2, 68.4)",
         "zone": "Tirisfal Glades",
         "coordinates": "83.2, 68.4",
         "factionOnly": "Horde"
@@ -1857,7 +1912,7 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "naxx-6-teleporter",
-        "summary": "Talk to Naxxramas Teleporter in Plaguewood, Eastern Plaguelands (39.8, 25.8)",
+        "summary": "Enter Naxxramas via the Plaguewood Teleporter in Plaguewood, Eastern Plaguelands (39.8, 25.8)",
         "zone": "Eastern Plaguelands",
         "coordinates": "39.8, 25.8"
       }
@@ -1898,7 +1953,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/tier-0-5-part-1.zip",
     "addonFileName": "tier-0-5-part-1.zip",
     "addonFolderName": "ForeverRoutes_tier_0_5_part_1",
-    "tomtomWaypoints": "/way Ironforge 44.0 52.0 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Deliana)\n/way Orgrimmar 35.0 38.2 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Mokvar)\n/way Tanaris 52.4 27.2 Accept The Ectoplasmic Distiller (4 Delicate Arcanite Converters, 1 GEE, 10 Rocket Fuel, 40g) (Mux Manascrambler)\n/way Silithus 63.0 55.0 Loot 12 Scorched Ectoplasm (Plant Distiller near Ghosts) (Tortured Sentinel)\n/way Winterspring 55.0 43.0 Loot 12 Frozen Ectoplasm (Plant Distiller near Highborne) (Anguished Highborne)\n/way Eastern Plaguelands 35.0 84.0 Loot 12 Stable Ectoplasm (Plant Distiller in Darrowshire) (Horgus the Ravager / Unseen Ghosts)\n/way Searing Gorge 35.0 84.5 Kill Lord Incendius for Magma Core in BRD\n/way Winterspring 58.8 78.4 Loot Volcanic Ash (Buy from Vi'el for 22g)\n/way Eastern Plaguelands 47.8 23.8 Kill Baron Rivendare Within 45 Minutes (Dead Man's Plea)",
+    "tomtomWaypoints": "/way Ironforge 44.0 52.0 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Deliana)\n/way Orgrimmar 35.0 38.2 Accept An Earnest Proposition (Bracers Upgrade - Bring Tier 0 Bracers + 20g) (Mokvar)\n/way Tanaris 52.4 27.2 Accept The Ectoplasmic Distiller (4 Delicate Arcanite Converters, 1 GEE, 10 Rocket Fuel, 40g) (Mux Manascrambler)\n/way Silithus 63.0 55.0 Loot 12 Scorched Ectoplasm (Plant Distiller near Ghosts) (Tortured Sentinel)\n/way Winterspring 55.0 43.0 Loot 12 Frozen Ectoplasm (Plant Distiller near Highborne) (Anguished Highborne)\n/way Eastern Plaguelands 35.0 84.0 Loot 12 Stable Ectoplasm (Plant Distiller in Darrowshire) (Horgus the Ravager / Unseen Ghosts)\n/way Searing Gorge 35.0 84.5 Kill Lord Incendius for Magma Core in BRD\n/way Winterspring 58.8 78.4 Loot Volcanic Ash (22g) (Vi'el)\n/way Eastern Plaguelands 47.8 23.8 Kill Baron Rivendare Within 45 Minutes (Dead Man's Plea)",
     "waypointCount": 9,
     "steps": [
       {
@@ -1938,7 +1993,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Loot 12 Stable Ectoplasm (Plant Distiller in Darrowshire) from Horgus the Ravager / Unseen Ghosts in Darrowshire, Eastern Plaguelands (35.0, 84.0)",
         "zone": "Eastern Plaguelands",
         "coordinates": "35.0, 84.0",
-        "tip": "Turn in all 36 Ectoplasm to Mux Manascrambler (52.4, 27.2) to accept A Portable Power Source (8925)."
+        "tip": "Turn in all 36 Ectoplasm to Mux Manascrambler (52.4, 27.2) to accept A Portable Power Source."
       },
       {
         "id": "t05p1-7-brd-magma-core",
@@ -1948,7 +2003,7 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "t05p1-8-viel-ash",
-        "summary": "Loot Volcanic Ash (Buy from Vi'el for 22g) from Vi'el in Darkwhisper Gorge, Winterspring (58.8, 78.4)",
+        "summary": "Loot Volcanic Ash (22g) from Vi'el in Darkwhisper Gorge, Winterspring (58.8, 78.4)",
         "zone": "Winterspring",
         "coordinates": "58.8, 78.4",
         "tip": "Return to Mux (52.4, 27.2) for the Extra-Dimensional Ghost Revealer, then turn in Belt & Gloves to Deliana/Mokvar!"
@@ -2003,7 +2058,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Accept Anthion's Strange Request (3 Dark Runes, 4 LBS, 1 Flask of Supreme Power) from Anthion Harmon in Stratholme Service Entrance, Eastern Plaguelands (47.8, 23.8)",
         "zone": "Eastern Plaguelands",
         "coordinates": "47.8, 23.8",
-        "tip": "Equip Extra-Dimensional Ghost Revealer if Anthion isn't visible; also check Cenarion Hold (Silithus 49.2, 37.4) for Proof of Life (8962)."
+        "tip": "Equip Extra-Dimensional Ghost Revealer if Anthion isn't visible; also check Cenarion Hold (Silithus 49.2, 37.4) for Proof of Life."
       },
       {
         "id": "t05p2-2-silithus-twilight",
@@ -2153,7 +2208,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/prebis-brs-attunement.zip",
     "addonFileName": "prebis-brs-attunement.zip",
     "addonFolderName": "ForeverRoutes_prebis_brs_attunement",
-    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Accept Seal of Ascension (Vaelan)\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Spirestone from Highlord Omokk\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Smolderthorn from War Master Voone\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Bloodaxe from Overlord Wyrmthalak\n/way Dustwallow Marsh 56.8 87.5 Complete Temper Unforged Seal in Emberstrife's Flame Breath\n/way Burning Steppes 29.2 37.5 Turn in Seal of Ascension (Permanent UBRS Key Ring!) (Vaelan)",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Accept Seal of Ascension (Vaelan)\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Spirestone (Highlord Omokk)\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Smolderthorn (War Master Voone)\n/way Burning Steppes 29.2 37.5 Loot Gemstone of Bloodaxe (Overlord Wyrmthalak)\n/way Dustwallow Marsh 56.8 87.5 Complete Temper Unforged Seal in Emberstrife's Flame Breath\n/way Burning Steppes 29.2 37.5 Turn in Seal of Ascension (Permanent UBRS Key Ring!) (Vaelan)",
     "waypointCount": 6,
     "steps": [
       {
@@ -2165,19 +2220,19 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "ubrs-2-gem-omokk",
-        "summary": "Loot Gemstone of Spirestone from Highlord Omokk from Highlord Omokk in Lower Blackrock Spire (Ogre Hall), Burning Steppes (29.2, 37.5)",
+        "summary": "Loot Gemstone of Spirestone from Highlord Omokk in Lower Blackrock Spire (Ogre Hall), Burning Steppes (29.2, 37.5)",
         "zone": "Burning Steppes",
         "coordinates": "29.2, 37.5"
       },
       {
         "id": "ubrs-3-gem-voone",
-        "summary": "Loot Gemstone of Smolderthorn from War Master Voone from War Master Voone in Lower Blackrock Spire (Troll Quarters), Burning Steppes (29.2, 37.5)",
+        "summary": "Loot Gemstone of Smolderthorn from War Master Voone in Lower Blackrock Spire (Troll Quarters), Burning Steppes (29.2, 37.5)",
         "zone": "Burning Steppes",
         "coordinates": "29.2, 37.5"
       },
       {
         "id": "ubrs-4-gem-wyrmthalak",
-        "summary": "Loot Gemstone of Bloodaxe from Overlord Wyrmthalak from Overlord Wyrmthalak in Lower Blackrock Spire (Final Room), Burning Steppes (29.2, 37.5)",
+        "summary": "Loot Gemstone of Bloodaxe from Overlord Wyrmthalak in Lower Blackrock Spire (Final Room), Burning Steppes (29.2, 37.5)",
         "zone": "Burning Steppes",
         "coordinates": "29.2, 37.5",
         "tip": "Turn in all 3 Gemstones + Unadorned Seal to Vaelan (4742) to receive the Unforged Seal & Orb of Draconic Energy (4743)."
@@ -2227,7 +2282,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/prebis-dire-maul-crescent-key.zip",
     "addonFileName": "prebis-dire-maul-crescent-key.zip",
     "addonFolderName": "ForeverRoutes_prebis_dire_maul_crescent_key",
-    "tomtomWaypoints": "/way Feralas 59.0 45.0 Kill Pusillin for the Crescent Key\n/way Feralas 60.3 30.2 Loot Your Class Book (or Buy on AH) from Dusty Tomes / DM Bosses\n/way Feralas 59.0 44.0 Turn in Class Book for Royal Seal of Eldre'Thalas (Pre-BiS Trinket) (Lorekeeper Lydros)\n/way Dustwallow Marsh 52.6 76.8 Complete Foror's Compendium -> Temper Quel'Serrar in Onyxia's Breath",
+    "tomtomWaypoints": "/way Feralas 59.0 45.0 Kill Pusillin for the Crescent Key\n/way Feralas 60.3 30.2 Loot Your Class Book (or Buy on AH) (Dusty Tome / DM Bosses)\n/way Feralas 59.0 44.0 Turn in Class Book for Royal Seal of Eldre'Thalas (Pre-BiS Trinket) (Lorekeeper Lydros)\n/way Dustwallow Marsh 52.6 76.8 Complete Foror's Compendium -> Temper Quel'Serrar in Onyxia's Breath",
     "waypointCount": 4,
     "steps": [
       {
@@ -2239,7 +2294,7 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "dm-2-class-book-farm",
-        "summary": "Loot Your Class Book (or Buy on AH) from Dusty Tomes / DM Bosses from Dusty Tome in Dire Maul East / West / North, Feralas (60.3, 30.2)",
+        "summary": "Loot Your Class Book (or Buy on AH) from Dusty Tome / DM Bosses in Dire Maul East / West / North, Feralas (60.3, 30.2)",
         "zone": "Feralas",
         "coordinates": "60.3, 30.2",
         "tip": "Class Books are BoE — check Dusty Tome spawns across all 3 wings or pick up your class book cheaply on the Auction House."
@@ -2427,7 +2482,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/forever-alcaz-prison-alliance.zip",
     "addonFileName": "forever-alcaz-prison-alliance.zip",
     "addonFolderName": "ForeverRoutes_forever_alcaz_prison_alliance",
-    "tomtomWaypoints": "/way Stormwind City 75.8 59.8 Accept SI:7 Alcaz Prison Breadcrumb (Master Mathias Shaw)\n/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Zarla's Journal from Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 63.4 42.4 Accept A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 63.4 42.4 Turn in A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
+    "tomtomWaypoints": "/way Stormwind City 75.8 59.8 Accept SI:7 Alcaz Prison Breadcrumb (Master Mathias Shaw)\n/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Loot Zarla's Journal on Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 63.4 42.4 Accept A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 63.4 42.4 Turn in A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
     "waypointCount": 7,
     "steps": [
       {
@@ -2438,7 +2493,7 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "alcaz-all-2-landalock",
-        "summary": "Accept The Dragon's Journal (Zarla's Journal from Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "summary": "Accept The Dragon's Journal (Loot Zarla's Journal on Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
         "zone": "Alterac Mountains",
         "coordinates": "15.5, 73.7"
       },
@@ -2506,12 +2561,12 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/forever-alcaz-prison-horde.zip",
     "addonFileName": "forever-alcaz-prison-horde.zip",
     "addonFolderName": "ForeverRoutes_forever_alcaz_prison_horde",
-    "tomtomWaypoints": "/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Zarla's Journal from Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 36.2 31.4 Accept Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 36.2 31.4 Turn in Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
+    "tomtomWaypoints": "/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Loot Zarla's Journal on Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 36.2 31.4 Accept Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 36.2 31.4 Turn in Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
     "waypointCount": 6,
     "steps": [
       {
         "id": "alcaz-horde-1-landalock",
-        "summary": "Accept The Dragon's Journal (Zarla's Journal from Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "summary": "Accept The Dragon's Journal (Loot Zarla's Journal on Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
         "zone": "Alterac Mountains",
         "coordinates": "15.5, 73.7"
       },
@@ -2765,7 +2820,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "tdc-1-prep-bootybay",
-        "summary": "Talk to Booty Bay Vendors in Booty Bay, Stranglethorn Vale (27.4, 76.8)",
+        "summary": "Talk to Booty Bay Vendors — Stock Water Breathing / Swim Speed Potions in Booty Bay in Booty Bay, Stranglethorn Vale (27.4, 76.8)",
         "zone": "Stranglethorn Vale",
         "coordinates": "27.4, 76.8",
         "optional": true,
@@ -3172,7 +3227,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/prebis-scholomance-quests.zip",
     "addonFileName": "prebis-scholomance-quests.zip",
     "addonFolderName": "ForeverRoutes_prebis_scholomance_quests",
-    "tomtomWaypoints": "/way Western Plaguelands 42.8 84.0 Accept Skeletal Fragments (Skeleton Key Chain - Alliance) (Commander Ashlam Valorist)\n/way Tirisfal Glades 83.2 68.9 Accept Skeletal Fragments (Skeleton Key Chain - Horde) (High Executor Derrington)\n/way Western Plaguelands 43.0 68.0 Loot 15 Skeletal Fragments in Andorhal (Skeletal Flayer)\n/way Tanaris 51.5 28.8 Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars) / Accept Fire Plume Forged (Krinkle Goodsteel)\n/way Un'Goro Crater 49.7 45.8 Complete Fire Plume Forged Atop the Volcano (Forge Unfinished Skeleton Key) (Fire Plume Ridge Lava Pool)\n/way Western Plaguelands 44.9 69.2 Kill Araj the Summoner for Araj's Scarab (Completes Skeleton Key)\n/way Western Plaguelands 70.2 73.8 Accept Doctor Theolen Krastinov & Kirtonos the Herald Quests (Eva Sarkhoff)\n/way Western Plaguelands 69.4 72.9 Kill Jandice Barov, Rattlegore, Krastinov, Ras Frostwhisper & Darkmaster Gandling",
+    "tomtomWaypoints": "/way Western Plaguelands 42.8 84.0 Accept Skeletal Fragments (Skeleton Key Chain - Alliance) (Commander Ashlam Valorist)\n/way Tirisfal Glades 83.2 68.9 Accept Skeletal Fragments (Skeleton Key Chain - Horde) (High Executor Derrington)\n/way Western Plaguelands 43.0 68.0 Loot 15 Skeletal Fragments in Andorhal (Skeletal Flayer)\n/way Tanaris 51.5 28.8 Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars -> Accept Fire Plume Forged) (Krinkle Goodsteel)\n/way Un'Goro Crater 49.7 45.8 Complete Fire Plume Forged Atop the Volcano (Forge Unfinished Skeleton Key) (Fire Plume Ridge Lava Pool)\n/way Western Plaguelands 44.9 69.2 Kill Araj the Summoner for Araj's Scarab (Completes Skeleton Key)\n/way Western Plaguelands 70.2 73.8 Accept Doctor Theolen Krastinov & Kirtonos the Herald Quests (Eva Sarkhoff)\n/way Western Plaguelands 69.4 72.9 Kill Jandice Barov, Rattlegore, Krastinov, Ras Frostwhisper & Darkmaster Gandling",
     "waypointCount": 8,
     "steps": [
       {
@@ -3199,9 +3254,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "scholo-4-krinkle-mold",
-        "summary": "Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars) & Accept Fire Plume Forged at Krinkle Goodsteel in Gadgetzan, Tanaris (51.5, 28.8)",
+        "summary": "Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars -> Accept Fire Plume Forged) to Krinkle Goodsteel in Gadgetzan, Tanaris (51.5, 28.8)",
         "zone": "Tanaris",
-        "coordinates": "51.5, 28.8"
+        "coordinates": "51.5, 28.8",
+        "tip": "Quest IDs differ by faction (Alliance 5514 -> 5801 / Horde 5538 -> 5802)."
       },
       {
         "id": "scholo-5-fire-plume-forge",
@@ -3214,7 +3270,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Kill Araj the Summoner for Araj's Scarab (Completes Skeleton Key) in Andorhal, Western Plaguelands (44.9, 69.2)",
         "zone": "Western Plaguelands",
         "coordinates": "44.9, 69.2",
-        "tip": "Turn in Araj's Scarab back at Chillwind/Bulwark for your permanent Skeleton Key!"
+        "tip": "Turn in Araj's Scarab back at Chillwind/Bulwark (Alliance 5803 / Horde 5804) for your permanent Skeleton Key!"
       },
       {
         "id": "scholo-7-eva-sarkhoff",
@@ -3468,7 +3524,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonDownloadUrl": "/addons/prebis-dire-maul-west.zip",
     "addonFileName": "prebis-dire-maul-west.zip",
     "addonFolderName": "ForeverRoutes_prebis_dire_maul_west",
-    "tomtomWaypoints": "/way Feralas 31.2 43.9 Accept Elven Legends (Alliance) (Scholar Runethorn)\n/way Feralas 75.3 43.8 Accept Elven Legends (Horde) (Sage Korolusk)\n/way Feralas 59.0 44.0 Accept The Madness Within & The Treasure of the Shen'dralar (Shen'dralar Ancient)\n/way Feralas 59.0 44.0 Kill Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris\n/way Feralas 59.0 44.0 Kill Immol'thar & Prince Tortheldrin (Claim Shen'dralar Treasure)",
+    "tomtomWaypoints": "/way Feralas 31.2 43.9 Accept Elven Legends (Alliance) (Scholar Runethorn)\n/way Feralas 75.3 43.8 Accept Elven Legends (Horde) (Sage Korolusk)\n/way Feralas 59.0 44.0 Accept The Madness Within & The Treasure of the Shen'dralar (Shen'dralar Ancient)\n/way Feralas 59.0 44.0 Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris\n/way Feralas 59.0 44.0 Kill Immol'thar & Prince Tortheldrin (Claim Shen'dralar Treasure)",
     "waypointCount": 5,
     "steps": [
       {
@@ -3493,7 +3549,7 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "dmw-4-pylons-kalendris",
-        "summary": "Kill Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris in Dire Maul West (Capital Gardens & Halls), Feralas (59.0, 44.0)",
+        "summary": "Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris in Dire Maul West (Capital Gardens & Halls), Feralas (59.0, 44.0)",
         "zone": "Feralas",
         "coordinates": "59.0, 44.0",
         "tip": "Clear the arcane elementals around all 5 pylons to drop Immol'thar's barrier; Tendris drops Blueprint: Seed Hybridizer and Kalendris drops Mindtap Talisman!"
@@ -3541,7 +3597,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "dmn-1-prep-mats",
-        "summary": "Talk to Auction House / Crafter in Dire Maul North Entrance, Feralas (60.3, 30.2)",
+        "summary": "Talk to Auction House / Crafter — Bring Tribute Mats: 1 Frost Oil, 1 Thorium Widget, 4 Bolt Runecloth, 8 Rugged Leather, 2 Rune Thread in Dire Maul North Entrance, Feralas (60.3, 30.2)",
         "zone": "Feralas",
         "coordinates": "60.3, 30.2",
         "tip": "Requires Crescent Key (or 300 Lockpicking / Seaforium Charge) to enter DM North."

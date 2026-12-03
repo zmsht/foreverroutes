@@ -53,6 +53,7 @@ const ZONE_CONTINENT: Record<string, Continent> = {
   "Western Plaguelands": "EK",
   Westfall: "EK",
   Wetlands: "EK",
+  "Zephras Isle": "Kalimdor",
 
   // Kalimdor
   Ashenvale: "Kalimdor",
@@ -102,6 +103,16 @@ const NORTHERN_EK_ZONES = new Set([
   "The Hinterlands",
   "Arathi Highlands",
 ]);
+
+/**
+ * Zones registered in RXPGuides/DB/forever/db.lua `addon.mapId`.
+ * Custom zones not yet registered there (e.g. Riverglades) still render with full
+ * coordinates on Web & TomTom, while Lua safely emits a text location line instead
+ * of an invalid `.goto` that would trigger an RXP parser error.
+ */
+const RXP_SUPPORTED_ZONES = new Set(
+  Object.keys(ZONE_CONTINENT).filter((z) => z !== "Riverglades")
+);
 
 function toAscii(text: string): string {
   return text
@@ -165,7 +176,11 @@ function formatCompactWebSummary(step: RawGuideStep): string {
           : `${step.action} ${step.name}`;
         break;
       case "Talk to":
-        actionClause = `Talk to ${step.target ?? step.name}`;
+        if (step.target && step.name && step.name !== step.target) {
+          actionClause = `Talk to ${step.target} — ${step.name}`;
+        } else {
+          actionClause = `Talk to ${step.target ?? step.name}`;
+        }
         break;
       case "Complete":
         actionClause = step.target
@@ -306,6 +321,7 @@ function renderLuaStep(step: RawGuideStep): string {
 
   if (step.extraWaypoints && step.extraWaypoints.length > 0) {
     for (const wp of step.extraWaypoints) {
+      if (!RXP_SUPPORTED_ZONES.has(wp.zone)) continue;
       const radius = wp.radius ?? 30;
       lines.push(
         `    .goto ${wp.zone},${formatLuaCoord(wp.x)},${formatLuaCoord(wp.y)},${radius},0`
@@ -313,9 +329,15 @@ function renderLuaStep(step: RawGuideStep): string {
     }
   }
 
-  lines.push(
-    `    .goto ${step.zone},${formatLuaCoord(step.x)},${formatLuaCoord(step.y)}`
-  );
+  if (RXP_SUPPORTED_ZONES.has(step.zone)) {
+    lines.push(
+      `    .goto ${step.zone},${formatLuaCoord(step.x)},${formatLuaCoord(step.y)}`
+    );
+  } else {
+    lines.push(
+      `    >>|cRXP_WARN_Custom Zone Location:|r ${toAscii(step.zone)} (${formatCoord(step.x)}, ${formatCoord(step.y)})`
+    );
+  }
 
   const summaryAscii = toAscii(formatCompactWebSummary(step));
   lines.push(`    >>${summaryAscii}`);
