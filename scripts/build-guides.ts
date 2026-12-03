@@ -23,6 +23,85 @@ const GENERATED_TS_PATH = path.join(
 
 const WOW_INTERFACE_VERSION = "16001";
 
+type Continent = "EK" | "Kalimdor";
+
+const ZONE_CONTINENT: Record<string, Continent> = {
+  // Eastern Kingdoms
+  "Alterac Mountains": "EK",
+  "Arathi Highlands": "EK",
+  Badlands: "EK",
+  "Blasted Lands": "EK",
+  "Burning Steppes": "EK",
+  "Deadwind Pass": "EK",
+  "Dun Morogh": "EK",
+  Duskwood: "EK",
+  "Eastern Plaguelands": "EK",
+  "Elwynn Forest": "EK",
+  "Hillsbrad Foothills": "EK",
+  Ironforge: "EK",
+  "Loch Modan": "EK",
+  "Redridge Mountains": "EK",
+  "Searing Gorge": "EK",
+  "Silverpine Forest": "EK",
+  "Stormwind City": "EK",
+  "Stranglethorn Vale": "EK",
+  "Swamp of Sorrows": "EK",
+  "The Hinterlands": "EK",
+  "Tirisfal Glades": "EK",
+  Undercity: "EK",
+  "Western Plaguelands": "EK",
+  Westfall: "EK",
+  Wetlands: "EK",
+
+  // Kalimdor
+  Ashenvale: "Kalimdor",
+  Azshara: "Kalimdor",
+  Darkshore: "Kalimdor",
+  Darnassus: "Kalimdor",
+  Desolace: "Kalimdor",
+  Durotar: "Kalimdor",
+  "Dustwallow Marsh": "Kalimdor",
+  Felwood: "Kalimdor",
+  Feralas: "Kalimdor",
+  Moonglade: "Kalimdor",
+  Mulgore: "Kalimdor",
+  Orgrimmar: "Kalimdor",
+  Silithus: "Kalimdor",
+  "Stonetalon Mountains": "Kalimdor",
+  Tanaris: "Kalimdor",
+  Teldrassil: "Kalimdor",
+  "The Barrens": "Kalimdor",
+  "Thousand Needles": "Kalimdor",
+  "Thunder Bluff": "Kalimdor",
+  "Un'Goro Crater": "Kalimdor",
+  Winterspring: "Kalimdor",
+};
+
+const SOUTHERN_KALIMDOR_ZONES = new Set([
+  "Dustwallow Marsh",
+  "Tanaris",
+  "Feralas",
+  "Thousand Needles",
+  "Un'Goro Crater",
+  "Silithus",
+  "The Barrens",
+  "Mulgore",
+  "Thunder Bluff",
+  "Desolace",
+]);
+
+const NORTHERN_EK_ZONES = new Set([
+  "Tirisfal Glades",
+  "Undercity",
+  "Silverpine Forest",
+  "Hillsbrad Foothills",
+  "Alterac Mountains",
+  "Western Plaguelands",
+  "Eastern Plaguelands",
+  "The Hinterlands",
+  "Arathi Highlands",
+]);
+
 function toAscii(text: string): string {
   return text
     .replace(/[\u2013\u2014]/g, "-")
@@ -34,8 +113,7 @@ function toAscii(text: string): string {
 }
 
 function formatCoord(value: number): string {
-  const fixed = Number.isInteger(value) ? value.toFixed(1) : String(value);
-  return fixed;
+  return Number.isInteger(value) ? value.toFixed(1) : String(value);
 }
 
 function formatLuaCoord(value: number): string {
@@ -51,8 +129,7 @@ function toAddonFolderName(slug: string): string {
 }
 
 /**
- * Format 1: Compact one-line web step
- * e.g. "Accept Supply and Demand from Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)"
+ * Format 1: Compact one-line web step (never emits rxpOnly travel steps).
  */
 function formatCompactWebSummary(step: RawGuideStep): string {
   if (step.webSummary) return step.webSummary;
@@ -94,6 +171,14 @@ function formatCompactWebSummary(step: RawGuideStep): string {
           ? `Complete ${step.name} (${step.target})`
           : `Complete ${step.name}`;
         break;
+      case "Fly":
+        actionClause = step.flyTo
+          ? `Fly to ${step.flyTo}`
+          : `Fly to ${step.name}`;
+        break;
+      case "Travel":
+        actionClause = step.name;
+        break;
       case "Kill":
       case "Clear":
       default:
@@ -106,8 +191,7 @@ function formatCompactWebSummary(step: RawGuideStep): string {
 }
 
 /**
- * Format 2: TomTom `/way` line
- * e.g. "/way Stranglethorn Vale 28.3 77.6 Accept Supply and Demand (Drizzlik)"
+ * Format 2: TomTom `/way` line (never emits rxpOnly travel steps).
  */
 function formatTomTomLine(step: RawGuideStep): string {
   const xStr = formatCoord(step.x);
@@ -131,16 +215,168 @@ function formatTomTomLine(step: RawGuideStep): string {
 }
 
 /**
- * Format 3: RXPGuides Lua script compiled from structured RawGuide steps.
- * Uses verified `.accept`/`.turnin`/`.complete`/`.collect` when `questId` is set,
- * and falls back cleanly to `.goto` + `.target` + `+text` steps when omitted.
+ * Generates faction-aware boat/zeppelin bridge step(s) for Format 3 (RXPGuides Lua)
+ * whenever consecutive steps cross between Eastern Kingdoms and Kalimdor without
+ * an explicit `rxpOnly` crossing step.
  */
-function buildRxpLua(guide: RawGuide): string {
+function buildAutoContinentBridge(
+  fromContinent: Continent,
+  toContinent: Continent,
+  destZone: string,
+  effectiveFaction: "Alliance" | "Horde" | "Both"
+): string[] {
+  const bridges: string[] = [];
+
+  const addAllianceBridge = () => {
+    const tag = effectiveFaction === "Both" ? "    << Alliance\n" : "";
+    if (fromContinent === "EK" && toContinent === "Kalimdor") {
+      if (SOUTHERN_KALIMDOR_ZONES.has(destZone)) {
+        const skips = Array.from(new Set(["Dustwallow Marsh", destZone]))
+          .map((z) => `    .zoneskip ${z}`)
+          .join("\n");
+        bridges.push(
+          `step\n${tag}    .goto Wetlands,4.70,57.20,15\n    >>Take the southern dock boat in Menethil Harbor to Theramore Isle (Dustwallow Marsh) on your way to ${destZone}.\n    .zone Dustwallow Marsh >> Take the boat to Theramore Isle\n${skips}`
+        );
+      } else {
+        const skips = Array.from(new Set(["Darkshore", destZone]))
+          .map((z) => `    .zoneskip ${z}`)
+          .join("\n");
+        bridges.push(
+          `step\n${tag}    .goto Wetlands,4.61,57.26,15\n    >>Take the northern dock boat in Menethil Harbor to Auberdine (Darkshore) on your way to ${destZone}.\n    .zone Darkshore >> Take the boat to Auberdine\n${skips}`
+        );
+      }
+    } else if (fromContinent === "Kalimdor" && toContinent === "EK") {
+      const skips = Array.from(new Set(["Wetlands", destZone]))
+        .map((z) => `    .zoneskip ${z}`)
+        .join("\n");
+      bridges.push(
+        `step\n${tag}    .goto Dustwallow Marsh,71.60,56.50,15\n    >>Take the Theramore boat (or Auberdine boat at Darkshore 32.4, 43.8 / Hearthstone) back to Menethil Harbor in Eastern Kingdoms on your way to ${destZone}.\n    .zone Wetlands >> Travel back to Eastern Kingdoms\n${skips}`
+      );
+    }
+  };
+
+  const addHordeBridge = () => {
+    const tag = effectiveFaction === "Both" ? "    << Horde\n" : "";
+    if (fromContinent === "EK" && toContinent === "Kalimdor") {
+      const skips = Array.from(new Set(["Durotar", "Orgrimmar", destZone]))
+        .map((z) => `    .zoneskip ${z}`)
+        .join("\n");
+      bridges.push(
+        `step\n${tag}    .goto Stranglethorn Vale,31.30,30.10,20\n    >>Take the Grom'gol zeppelin (or Undercity zeppelin at Tirisfal Glades 60.7, 58.8) back to Orgrimmar in Kalimdor on your way to ${destZone}.\n    .zone Durotar >> Take the zeppelin to Orgrimmar\n${skips}`
+      );
+    } else if (fromContinent === "Kalimdor" && toContinent === "EK") {
+      if (NORTHERN_EK_ZONES.has(destZone)) {
+        const skips = Array.from(new Set(["Tirisfal Glades", destZone]))
+          .map((z) => `    .zoneskip ${z}`)
+          .join("\n");
+        bridges.push(
+          `step\n${tag}    .goto Durotar,50.80,13.80,20\n    >>Take the Orgrimmar zeppelin tower to Undercity (Tirisfal Glades) on your way to ${destZone}.\n    .zone Tirisfal Glades >> Take the zeppelin to Undercity\n${skips}`
+        );
+      } else {
+        const skips = Array.from(new Set(["Stranglethorn Vale", destZone]))
+          .map((z) => `    .zoneskip ${z}`)
+          .join("\n");
+        bridges.push(
+          `step\n${tag}    .goto Durotar,50.60,12.60,20\n    >>Take the Orgrimmar zeppelin tower to Grom'gol Base Camp (Stranglethorn Vale) on your way to ${destZone}.\n    .zone Stranglethorn Vale >> Take the zeppelin to Grom'gol\n${skips}`
+        );
+      }
+    }
+  };
+
+  if (effectiveFaction === "Alliance" || effectiveFaction === "Both") {
+    addAllianceBridge();
+  }
+  if (effectiveFaction === "Horde" || effectiveFaction === "Both") {
+    addHordeBridge();
+  }
+
+  return bridges;
+}
+
+function renderLuaStep(step: RawGuideStep): string {
+  const lines: string[] = ["step"];
+
+  if (step.optional) {
+    lines.push(`    #optional`);
+  }
+  if (step.factionOnly) {
+    lines.push(`    << ${step.factionOnly}`);
+  }
+
+  if (step.extraWaypoints && step.extraWaypoints.length > 0) {
+    for (const wp of step.extraWaypoints) {
+      const radius = wp.radius ?? 30;
+      lines.push(
+        `    .goto ${wp.zone},${formatLuaCoord(wp.x)},${formatLuaCoord(wp.y)},${radius},0`
+      );
+    }
+  }
+
+  lines.push(
+    `    .goto ${step.zone},${formatLuaCoord(step.x)},${formatLuaCoord(step.y)}`
+  );
+
+  const summaryAscii = toAscii(formatCompactWebSummary(step));
+  lines.push(`    >>${summaryAscii}`);
+
+  if (step.tip) {
+    lines.push(`    >>|cRXP_WARN_Tip:|r ${toAscii(step.tip)}`);
+  }
+
+  const nameAscii = toAscii(step.name);
+
+  if (step.flyTo) {
+    lines.push(`    .fly ${toAscii(step.flyTo)} >> Fly to ${toAscii(step.flyTo)}`);
+  } else if (step.zoneTarget) {
+    lines.push(`    .zone ${toAscii(step.zoneTarget)} >> ${nameAscii}`);
+  } else if (typeof step.questId === "number") {
+    if (step.action === "Accept") {
+      lines.push(`    .accept ${step.questId} >> Accept ${nameAscii}`);
+    } else if (step.action === "Turn in" || step.action === "Deliver") {
+      lines.push(`    .turnin ${step.questId} >> Turn in ${nameAscii}`);
+    } else if (typeof step.completeObjective === "number") {
+      lines.push(
+        `    .complete ${step.questId},${step.completeObjective} >> ${step.action} ${nameAscii}`
+      );
+      if (typeof step.collectItemId === "number") {
+        const qty = step.collectQty ?? 1;
+        lines.push(`    .collect ${step.collectItemId},${qty},${step.questId},1`);
+      }
+    } else {
+      lines.push(`    +${step.action} ${nameAscii}`);
+    }
+  } else {
+    lines.push(`    +${step.action} ${nameAscii}`);
+  }
+
+  if (typeof step.alsoAcceptQuestId === "number" && step.alsoAcceptName) {
+    lines.push(
+      `    .accept ${step.alsoAcceptQuestId} >> Accept ${toAscii(step.alsoAcceptName)}`
+    );
+  }
+
+  if (step.zoneskip && step.zoneskip.length > 0) {
+    for (const skipZone of step.zoneskip) {
+      lines.push(`    .zoneskip ${skipZone}`);
+    }
+  }
+
+  if (step.target) {
+    lines.push(`    .target ${toAscii(step.target)}`);
+  }
+
+  return lines.join("\n");
+}
+
+/**
+ * Format 3: RXPGuides Lua script compiled from structured RawGuide steps.
+ * Includes explicit `rxpOnly` steps AND auto-injects continent crossing bridges
+ * so in-game arrows stay active across Eastern Kingdoms <-> Kalimdor transitions.
+ */
+function buildRxpLua(guide: RawGuide): { lua: string; luaStepCount: number } {
   const guideName = toAscii(guide.title);
   const headerLines: string[] = [
-    guide.faction === "Both"
-      ? `RXPGuides.RegisterGuide("ForeverRoutes", [[`
-      : `RXPGuides.RegisterGuide("ForeverRoutes", [[`,
+    `RXPGuides.RegisterGuide("ForeverRoutes", [[`,
     `#classic`,
     `#forever`,
   ];
@@ -159,68 +395,106 @@ function buildRxpLua(guide: RawGuide): string {
 
   const stepBlocks: string[] = [];
 
+  // Track last known continent independently per faction lane so Both-faction
+  // guides with << Alliance / << Horde branches never trigger false bridges.
+  let allianceContinent: Continent | undefined;
+  let hordeContinent: Continent | undefined;
+
   for (const step of guide.steps) {
-    const lines: string[] = ["step"];
+    const stepContinent = ZONE_CONTINENT[step.zone];
+    const targetContinent = step.zoneTarget
+      ? ZONE_CONTINENT[step.zoneTarget]
+      : stepContinent;
 
-    if (step.optional) {
-      lines.push(`    #optional`);
-    }
-    if (step.factionOnly) {
-      lines.push(`    << ${step.factionOnly}`);
-    }
-
-    if (step.extraWaypoints && step.extraWaypoints.length > 0) {
-      for (const wp of step.extraWaypoints) {
-        const radius = wp.radius ?? 30;
-        lines.push(
-          `    .goto ${wp.zone},${formatLuaCoord(wp.x)},${formatLuaCoord(wp.y)},${radius},0`
-        );
-      }
-    }
-
-    lines.push(
-      `    .goto ${step.zone},${formatLuaCoord(step.x)},${formatLuaCoord(step.y)}`
-    );
-
-    const summaryAscii = toAscii(formatCompactWebSummary(step));
-    lines.push(`    >>${summaryAscii}`);
-
-    if (step.tip) {
-      lines.push(`    >>|cRXP_WARN_Tip:|r ${toAscii(step.tip)}`);
-    }
-
-    const nameAscii = toAscii(step.name);
-    if (typeof step.questId === "number") {
-      if (step.action === "Accept") {
-        lines.push(`    .accept ${step.questId} >> Accept ${nameAscii}`);
-      } else if (step.action === "Turn in" || step.action === "Deliver") {
-        lines.push(`    .turnin ${step.questId} >> Turn in ${nameAscii}`);
-      } else if (typeof step.completeObjective === "number") {
-        lines.push(
-          `    .complete ${step.questId},${step.completeObjective} >> ${step.action} ${nameAscii}`
-        );
-        if (typeof step.collectItemId === "number") {
-          const qty = step.collectQty ?? 1;
-          lines.push(`    .collect ${step.collectItemId},${qty},${step.questId},1`);
+    if (stepContinent && !step.rxpOnly) {
+      if (step.factionOnly === "Alliance") {
+        if (allianceContinent && allianceContinent !== stepContinent) {
+          stepBlocks.push(
+            ...buildAutoContinentBridge(
+              allianceContinent,
+              stepContinent,
+              step.zone,
+              "Alliance"
+            )
+          );
+        }
+      } else if (step.factionOnly === "Horde") {
+        if (hordeContinent && hordeContinent !== stepContinent) {
+          stepBlocks.push(
+            ...buildAutoContinentBridge(
+              hordeContinent,
+              stepContinent,
+              step.zone,
+              "Horde"
+            )
+          );
         }
       } else {
-        lines.push(`    +${step.action} ${nameAscii}`);
+        const allianceNeedsBridge =
+          (guide.faction === "Alliance" || guide.faction === "Both") &&
+          allianceContinent !== undefined &&
+          allianceContinent !== stepContinent;
+        const hordeNeedsBridge =
+          (guide.faction === "Horde" || guide.faction === "Both") &&
+          hordeContinent !== undefined &&
+          hordeContinent !== stepContinent;
+
+        if (
+          allianceNeedsBridge &&
+          hordeNeedsBridge &&
+          allianceContinent &&
+          allianceContinent === hordeContinent
+        ) {
+          stepBlocks.push(
+            ...buildAutoContinentBridge(
+              allianceContinent,
+              stepContinent,
+              step.zone,
+              "Both"
+            )
+          );
+        } else {
+          if (allianceNeedsBridge && allianceContinent) {
+            stepBlocks.push(
+              ...buildAutoContinentBridge(
+                allianceContinent,
+                stepContinent,
+                step.zone,
+                guide.faction === "Both" ? "Both" : "Alliance"
+              ).filter((b) => guide.faction !== "Both" || b.includes("<< Alliance"))
+            );
+          }
+          if (hordeNeedsBridge && hordeContinent) {
+            stepBlocks.push(
+              ...buildAutoContinentBridge(
+                hordeContinent,
+                stepContinent,
+                step.zone,
+                guide.faction === "Both" ? "Both" : "Horde"
+              ).filter((b) => guide.faction !== "Both" || b.includes("<< Horde"))
+            );
+          }
+        }
       }
-    } else {
-      lines.push(`    +${step.action} ${nameAscii}`);
     }
 
-    if (typeof step.alsoAcceptQuestId === "number" && step.alsoAcceptName) {
-      lines.push(
-        `    .accept ${step.alsoAcceptQuestId} >> Accept ${toAscii(step.alsoAcceptName)}`
-      );
-    }
+    stepBlocks.push(renderLuaStep(step));
 
-    if (step.target) {
-      lines.push(`    .target ${toAscii(step.target)}`);
+    const resultingContinent = targetContinent ?? stepContinent;
+    if (resultingContinent) {
+      if (step.factionOnly === "Alliance") {
+        allianceContinent = resultingContinent;
+      } else if (step.factionOnly === "Horde") {
+        hordeContinent = resultingContinent;
+      } else {
+        if (guide.faction === "Alliance" || guide.faction === "Both") {
+          allianceContinent = resultingContinent;
+        }
+        if (guide.faction === "Horde" || guide.faction === "Both") {
+          hordeContinent = resultingContinent;
+        }
+      }
     }
-
-    stepBlocks.push(lines.join("\n"));
   }
 
   const closingLine =
@@ -228,7 +502,10 @@ function buildRxpLua(guide: RawGuide): string {
       ? `]], "${guide.faction}")`
       : `]])`;
 
-  return `${headerLines.join("\n")}${stepBlocks.join("\n\n")}\n${closingLine}\n`;
+  return {
+    lua: `${headerLines.join("\n")}${stepBlocks.join("\n\n")}\n${closingLine}\n`,
+    luaStepCount: stepBlocks.length,
+  };
 }
 
 function buildToc(guide: RawGuide, folderName: string): string {
@@ -250,15 +527,20 @@ function validateRawGuides(rawGuides: RawGuide[]): void {
 
   for (const guide of rawGuides) {
     if (!/^[a-z0-9-]+$/.test(guide.slug)) {
-      throw new Error(`Invalid slug "${guide.slug}". Use lowercase letters, digits, and hyphens.`);
+      throw new Error(
+        `Invalid slug "${guide.slug}". Use lowercase letters, digits, and hyphens.`
+      );
     }
     if (seenSlugs.has(guide.slug)) {
       throw new Error(`Duplicate guide slug detected: "${guide.slug}".`);
     }
     seenSlugs.add(guide.slug);
 
-    if (guide.steps.length === 0) {
-      throw new Error(`Guide "${guide.slug}" must contain at least one step.`);
+    const visibleSteps = guide.steps.filter((s) => !s.rxpOnly);
+    if (visibleSteps.length === 0) {
+      throw new Error(
+        `Guide "${guide.slug}" must contain at least one non-rxpOnly web step.`
+      );
     }
 
     const seenStepIds = new Set<string>();
@@ -299,8 +581,10 @@ async function buildAllGuides(): Promise<void> {
     const zipOutPath = path.join(ADDONS_OUT_DIR, zipFileName);
     expectedZipFiles.add(zipFileName);
 
-    // Format 1: Compact one-line web steps
-    const webSteps: GeneratedGuideStep[] = raw.steps.map((step) => ({
+    const webAndTomTomSteps = raw.steps.filter((step) => !step.rxpOnly);
+
+    // Format 1: Compact one-line web steps (rxpOnly travel steps excluded)
+    const webSteps: GeneratedGuideStep[] = webAndTomTomSteps.map((step) => ({
       id: step.id,
       summary: formatCompactWebSummary(step),
       zone: step.zone,
@@ -310,12 +594,12 @@ async function buildAllGuides(): Promise<void> {
       ...(step.tip ? { tip: step.tip } : {}),
     }));
 
-    // Format 2: Pre-formatted TomTom /way commands
-    const tomtomLines = raw.steps.map((step) => formatTomTomLine(step));
+    // Format 2: Pre-formatted TomTom /way commands (rxpOnly travel steps excluded)
+    const tomtomLines = webAndTomTomSteps.map((step) => formatTomTomLine(step));
     const tomtomWaypoints = tomtomLines.join("\n");
 
-    // Format 3: Pre-built standalone RXPGuides .zip addon
-    const luaSource = buildRxpLua(raw);
+    // Format 3: Pre-built standalone RXPGuides .zip addon (includes rxpOnly + auto continent bridges)
+    const { lua: luaSource, luaStepCount } = buildRxpLua(raw);
     const tocSource = buildToc(raw, folderName);
 
     const zip = new JSZip();
@@ -354,7 +638,7 @@ async function buildAllGuides(): Promise<void> {
     });
 
     console.log(
-      `[build-guides] Built public/addons/${zipFileName} (${folderName}/, ${raw.steps.length} steps, ${zipBuffer.length} bytes)`
+      `[build-guides] Built public/addons/${zipFileName} (Web/TomTom: ${webSteps.length} steps | RXP Lua: ${luaStepCount} steps | ${zipBuffer.length} bytes)`
     );
   }
 

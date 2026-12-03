@@ -19,7 +19,9 @@ export type StepAction =
   | "Clear"
   | "Talk to"
   | "Deliver"
-  | "Complete";
+  | "Complete"
+  | "Fly"
+  | "Travel";
 
 export interface GuideQuickFacts {
   levelRange: string;
@@ -70,6 +72,14 @@ export interface RawGuideStep {
   factionOnly?: "Alliance" | "Horde";
   /** Marks an optional step (`#optional` in Lua and subtle tag on web). */
   optional?: boolean;
+  /** When true, included ONLY in Format 3 (RXPGuides .lua inside .zip) for flight/boat arrow pathing — skipped on Web and TomTom. */
+  rxpOnly?: boolean;
+  /** Optional RXPGuides `.fly <Destination>` directive (used on flight steps). */
+  flyTo?: string;
+  /** Optional RXPGuides `.zone <ZoneName>` directive (auto-completes boat/zeppelin step upon zone arrival). */
+  zoneTarget?: string;
+  /** Optional RXPGuides `.zoneskip <ZoneName>` directives so shortcuts (Hearthstone/portals) skip travel steps automatically. */
+  zoneskip?: string[];
   /** Optional concise tactical tip. */
   tip?: string;
   /** Optional explicit one-line web summary override; auto-generated if omitted. */
