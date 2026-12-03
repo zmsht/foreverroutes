@@ -11,7 +11,7 @@ import {
   Shield,
   Sparkles,
 } from "lucide-react";
-import { GUIDE_FACTIONS, type GuideFaction } from "@/data/guides";
+import { GUIDE_FACTIONS, type GuideFaction } from "@/types/guide";
 import type {
   RouteRequestItem,
   RouteRequestStatus,

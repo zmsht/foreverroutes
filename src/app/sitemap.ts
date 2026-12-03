@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { guides } from "@/data/guides";
+import { generatedGuides } from "@/data/generatedGuides";
 import { SITE_CONFIG } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const guideRoutes: MetadataRoute.Sitemap = guides.map((guide) => ({
+  const guideRoutes: MetadataRoute.Sitemap = generatedGuides.map((guide) => ({
     url: `${baseUrl}/guides/${guide.slug}`,
     lastModified: new Date(guide.updatedAt),
     changeFrequency: "weekly",

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Clock, ListChecks, MapPin, Shield } from "lucide-react";
-import type { Guide, GuideFaction } from "@/data/guides";
+import type { GeneratedGuide, GuideFaction } from "@/types/guide";
 
 export function getFactionBadgeClasses(faction: GuideFaction): string {
   switch (faction) {
@@ -13,7 +13,7 @@ export function getFactionBadgeClasses(faction: GuideFaction): string {
   }
 }
 
-export function GuideCard({ guide }: { guide: Guide }) {
+export function GuideCard({ guide }: { guide: GeneratedGuide }) {
   return (
     <Link
       href={`/guides/${guide.slug}`}

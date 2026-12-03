@@ -108,9 +108,9 @@ export default function HowToInstallPage() {
     └── Interface/
         └── AddOns/
             ├── RXPGuides/                         <-- Free base addon
-            └── RXP_ForeverRoutes_<Guide>/         <-- Extracted guide folder
-                ├── RXP_ForeverRoutes_<Guide>.toc  (Interface: ${SITE_CONFIG.wowInterfaceVersion})
-                └── <guide>.lua`}
+            └── ForeverRoutes_<Slug>/              <-- Extracted guide folder
+                ├── ForeverRoutes_<Slug>.toc       (Interface: ${SITE_CONFIG.wowInterfaceVersion})
+                └── ForeverRoutes_<Slug>.lua`}
                 </pre>
               </div>
 

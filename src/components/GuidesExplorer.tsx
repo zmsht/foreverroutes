@@ -14,15 +14,15 @@ import {
 import {
   GUIDE_CATEGORIES,
   GUIDE_FACTIONS,
-  type Guide,
+  type GeneratedGuide,
   type GuideCategory,
   type GuideFaction,
-} from "@/data/guides";
+} from "@/types/guide";
 import { SITE_CONFIG } from "@/lib/site";
 import { GuideCard } from "@/components/GuideCard";
 
 interface GuidesExplorerProps {
-  guides: Guide[];
+  guides: GeneratedGuide[];
 }
 
 export function GuidesExplorer({ guides }: GuidesExplorerProps) {

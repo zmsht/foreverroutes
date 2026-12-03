@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { CheckCircle2, MapPin, ShieldCheck, Sparkles } from "lucide-react";
-import { guides } from "@/data/guides";
+import { generatedGuides } from "@/data/generatedGuides";
 import { GuidesExplorer } from "@/components/GuidesExplorer";
 import { SITE_CONFIG } from "@/lib/site";
 
@@ -65,7 +65,7 @@ export default function HomePage() {
       </section>
 
       {/* Search, Filters & Guide Grid */}
-      <GuidesExplorer guides={guides} />
+      <GuidesExplorer guides={generatedGuides} />
     </div>
   );
 }

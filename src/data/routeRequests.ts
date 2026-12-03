@@ -1,4 +1,4 @@
-import type { GuideFaction } from "./guides";
+import type { GuideFaction } from "@/types/guide";
 
 export type RouteRequestStatus = "Live" | "In Progress" | "Queued";
 

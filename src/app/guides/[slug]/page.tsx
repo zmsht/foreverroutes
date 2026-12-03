@@ -11,7 +11,11 @@ import {
   Swords,
   UserRound,
 } from "lucide-react";
-import { guides, getGuideBySlug, getRelatedGuides } from "@/data/guides";
+import {
+  generatedGuides,
+  getGuideBySlug,
+  getRelatedGuides,
+} from "@/data/generatedGuides";
 import { SITE_CONFIG } from "@/lib/site";
 import { GuideActions } from "@/components/GuideActions";
 import { GuideWalkthrough } from "@/components/GuideWalkthrough";
@@ -22,7 +26,7 @@ interface GuidePageProps {
 }
 
 export async function generateStaticParams() {
-  return guides.map((guide) => ({
+  return generatedGuides.map((guide) => ({
     slug: guide.slug,
   }));
 }
@@ -88,8 +92,8 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
     step: guide.steps.map((step, index) => ({
       "@type": "HowToStep",
       position: index + 1,
-      name: step.title,
-      text: step.description,
+      name: `Step ${index + 1}`,
+      text: step.summary,
     })),
   };
 
