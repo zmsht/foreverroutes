@@ -114,12 +114,30 @@ step
     .target Lord Jorach Ravenholdt
 
 -- ============================================================================
--- PHASE 2: AZSHARA (TIMBERMAW, XYLEM & FOREST OOZES)
+-- PHASE 2: TRAVEL TO KALIMDOR -> AZSHARA
 -- ============================================================================
 
 step
-    .goto Azshara,11.90,77.60,40 >> Travel to Kalimdor (Menethil Harbor boat or Darnassus portal) and fly to Talrendis Point in Azshara
-    +Arrive at Talrendis Point in southwestern Azshara
+    .goto Hillsbrad Foothills,49.30,52.30
+    >>Ride back to Southshore and talk to |cRXP_FRIENDLY_Darla Harris|r to fly south to |cFFfa9602Menethil Harbor|r in Wetlands.
+    .fly Menethil Harbor >> Fly to Menethil Harbor
+    .zoneskip Darkshore
+    .zoneskip Azshara
+    .target Darla Harris
+
+step
+    .goto Wetlands,7.10,57.96,30,0
+    .goto Wetlands,4.61,57.26,15
+    >>Walk onto the northern dock in Menethil Harbor and take the boat across the sea to |cFFfa9602Auberdine|r in Darkshore.
+    .zone Darkshore >> Take the boat to Auberdine (Darkshore)
+    .zoneskip Azshara
+
+step
+    .goto Darkshore,36.34,45.58
+    >>Talk to |cRXP_FRIENDLY_Caylais Moonfeather|r in Auberdine and fly southeast to |cFFfa9602Talrendis Point|r in Azshara.
+    .fly Talrendis Point >> Fly to Talrendis Point (Azshara)
+    .zoneskip Azshara
+    .target Caylais Moonfeather
 
 step
     .goto Azshara,43.77,25.56,50,0
@@ -160,19 +178,37 @@ step
     .target Archmage Xylem
 
 -- ============================================================================
--- PHASE 3: SUNKEN TEMPLE (MORPHAZ) -> RAVENHOLDT REWARD
+-- PHASE 3: RETURN TO EASTERN KINGDOMS -> SUNKEN TEMPLE -> RAVENHOLDT REWARD
 -- ============================================================================
 
 step
-    >>Return to Eastern Kingdoms (Hearthstone to Stormwind/Ironforge, or take the boat from Auberdine to Menethil Harbor).
-    >>Fly south to |cFFfa9602Nethergarde Keep|r in Blasted Lands and ride north into |cFFfa9602Swamp of Sorrows|r.
-    .fly Nethergarde Keep >> Fly to Nethergarde Keep (or travel to Swamp of Sorrows)
+    .goto Azshara,11.90,77.60
+    >>Ride southwest to |cFFfa9602Talrendis Point|r and fly back to |cFFfa9602Auberdine|r (or Hearthstone directly to Stormwind/Ironforge and skip to Nethergarde Keep).
+    .fly Auberdine >> Fly to Auberdine
+    .zoneskip Wetlands
+    .zoneskip Blasted Lands
+    .zoneskip Swamp of Sorrows
+    .target Jarrodenus
+
+step
+    .goto Darkshore,32.40,43.80,15
+    >>Walk out to the southern dock in Auberdine and take the boat back to |cFFfa9602Menethil Harbor|r (Wetlands).
+    .zone Wetlands >> Take the boat to Menethil Harbor (Wetlands)
+    .zoneskip Blasted Lands
+    .zoneskip Swamp of Sorrows
+
+step
+    .goto Wetlands,9.49,59.69
+    >>Talk to |cRXP_FRIENDLY_Shellei Brondir|r in Menethil Harbor (or your Stormwind/Ironforge Flight Master if you Hearthed) and fly south to |cFFfa9602Nethergarde Keep|r in Blasted Lands.
+    .fly Nethergarde Keep >> Fly to Nethergarde Keep
+    .zoneskip Swamp of Sorrows
+    .target Shellei Brondir
 
 step
     .goto Swamp of Sorrows,69.36,56.89,20,0
     .goto Swamp of Sorrows,70.54,49.78,20,0
     .goto Swamp of Sorrows,76.85,38.82
-    >>Enter |cFFfa9602The Temple of Atal'Hakkar (Sunken Temple)|r with a 5-man group (swim down the sunken entrance at 70.5, 49.8 and follow the halls down to the portal).
+    >>Ride north from Nethergarde Keep into |cFFfa9602Swamp of Sorrows|r and enter |cFFfa9602The Temple of Atal'Hakkar (Sunken Temple)|r with a 5-man group (swim down the sunken entrance at 70.5, 49.8 and follow the halls down to the portal).
     >>Defeat the green drake boss |cRXP_ENEMY_Morphaz|r and loot the |cRXP_LOOT_Azure Key|r.
     >>|cRXP_WARN_Rogue Tip:|r Watch your threat and positioning on Morphaz's |cRXP_WARN_Corrosive Acid / Wing Flap|r; keep |cRXP_FRIENDLY_Feint|r and |cRXP_FRIENDLY_Evasion|r ready, and bring |cRXP_LOOT_Anti-Venom|r for poisons in ST.
     .complete 8236,1 >> Defeat Morphaz in Sunken Temple and loot the Azure Key
@@ -180,8 +216,12 @@ step
     .target Morphaz
 
 step
-    >>Fly back north to |cFFfa9602Southshore|r (Hillsbrad Foothills) for your final turn-in.
+    .goto Blasted Lands,65.50,24.40
+    >>Exit Sunken Temple, ride south back to Nethergarde Keep, and talk to |cRXP_FRIENDLY_Alexandra Constantine|r to fly north to |cFFfa9602Southshore|r in Hillsbrad Foothills.
     .fly Southshore >> Fly to Southshore
+    .zoneskip Hillsbrad Foothills
+    .zoneskip Alterac Mountains
+    .target Alexandra Constantine
 
 step
     .goto Hillsbrad Foothills,75.51,23.52,25,0
@@ -210,7 +250,7 @@ export const guides: Guide[] = [
     slug: "alliance-rogue-50-class-quest",
     title: "Level 50 Alliance Rogue Class Quest (A Simple Request → The Azure Key)",
     description:
-      "Complete Level 50–52 Alliance Rogue class quest walkthrough from Lord Tony Romano and Ravenholdt Manor to Archmage Xylem in Azshara and Morphaz in Sunken Temple — including Pick Pocket tips to save Timbermaw rep and double-dip Forest Oozes.",
+      "Complete Level 50–52 Alliance Rogue class quest walkthrough from Lord Tony Romano and Ravenholdt Manor to Archmage Xylem in Azshara and Morphaz in Sunken Temple — with full step-by-step arrows, Pick Pocket tips to save Timbermaw rep, and Forest Ooze double-dipping.",
     category: "Class Quests",
     faction: "Alliance",
     levelRange: "50–52",
@@ -218,7 +258,10 @@ export const guides: Guide[] = [
       "Stormwind City",
       "Hillsbrad Foothills",
       "Alterac Mountains",
+      "Wetlands",
+      "Darkshore",
       "Azshara",
+      "Blasted Lands",
       "Swamp of Sorrows",
       "Sunken Temple",
     ],
@@ -269,15 +312,33 @@ export const guides: Guide[] = [
         tip: "If you are leveling Lockpicking or Ravenholdt rep, pickpocket Syndicate mobs nearby or open Locked Junkboxes while you are here.",
       },
       {
-        id: "step-4-travel-azshara",
-        title: "Travel to Kalimdor & Fly to Talrendis Point (Azshara)",
+        id: "step-4-fly-menethil",
+        title: "Fly from Southshore to Menethil Harbor",
         description:
-          "Head to Kalimdor (take the Menethil Harbor boat to Auberdine/Theramore or grab a mage portal to Darnassus) and fly to Talrendis Point in southwestern Azshara.",
-        location: "Azshara",
-        coordinates: "11.90, 77.60",
+          "Ride back to Southshore and talk to Flight Master Darla Harris to fly south to Menethil Harbor in Wetlands.",
+        location: "Hillsbrad Foothills",
+        coordinates: "49.30, 52.30",
+        npc: "Darla Harris",
       },
       {
-        id: "step-5-sealed-azure-bag",
+        id: "step-5-boat-auberdine",
+        title: "Take the Menethil Harbor Boat to Auberdine",
+        description:
+          "Walk onto the northern dock in Menethil Harbor and take the boat across the sea to Auberdine in Darkshore.",
+        location: "Wetlands",
+        coordinates: "4.61, 57.26",
+      },
+      {
+        id: "step-6-fly-talrendis",
+        title: "Fly from Auberdine to Talrendis Point (Azshara)",
+        description:
+          "Talk to Flight Master Caylais Moonfeather in Auberdine and fly southeast to Talrendis Point in southwestern Azshara.",
+        location: "Darkshore",
+        coordinates: "36.34, 45.58",
+        npc: "Caylais Moonfeather",
+      },
+      {
+        id: "step-7-sealed-azure-bag",
         title: "Pick Pocket a Timbermaw Shaman for Sealed Azure Bag",
         description:
           "Ride northeast into the Ursolan furbolg camp in northern Azshara and Pick Pocket a Timbermaw Shaman from Stealth to steal the Sealed Azure Bag (Quest 8234).",
@@ -287,7 +348,7 @@ export const guides: Guide[] = [
         tip: "DO NOT kill the Timbermaw furbolgs if you want to preserve Timbermaw Hold reputation. If you are already Neutral/Friendly, temporarily toggle 'At War' in your Reputation tab, Pick Pocket, then Vanish or Sprint out if resisted.",
       },
       {
-        id: "step-6-xylem-encoded-fragments",
+        id: "step-8-xylem-encoded-fragments",
         title: "Teleport to Archmage Xylem & Accept Encoded Fragments",
         description:
           "Ride southwest to Sanath Lim-yo at (28.1, 50.1) to teleport up the cliff, then enter the tower and talk to Archmage Xylem to turn in Sealed Azure Bag (8234) and accept Encoded Fragments (8235).",
@@ -296,7 +357,7 @@ export const guides: Guide[] = [
         npc: "Archmage Xylem",
       },
       {
-        id: "step-7-forest-oozes",
+        id: "step-9-forest-oozes",
         title: "Collect 10 Encoded Fragments from Forest Oozes",
         description:
           "Ride northeast to the woods of Legash Encampment / Bitter Reaches and hunt Forest Oozes until you have collected 10 Encoded Fragments for Quest 8235.",
@@ -306,7 +367,7 @@ export const guides: Guide[] = [
         tip: "Rogue Double-Dip Tip: Always Pick Pocket every Forest Ooze from Stealth BEFORE opening on it — you can steal an Encoded Fragment AND loot a second one off the corpse, cutting the farm in half!",
       },
       {
-        id: "step-8-xylem-azure-key",
+        id: "step-10-xylem-azure-key",
         title: "Return to Archmage Xylem & Accept The Azure Key",
         description:
           "Ride back to Sanath Lim-yo (28.1, 50.1), teleport up to the tower, and talk to Archmage Xylem to turn in Encoded Fragments (8235) and accept The Azure Key (8236).",
@@ -315,20 +376,55 @@ export const guides: Guide[] = [
         npc: "Archmage Xylem",
       },
       {
-        id: "step-9-sunken-temple-morphaz",
+        id: "step-11-fly-auberdine-return",
+        title: "Fly to Auberdine (or Hearth to Eastern Kingdoms)",
+        description:
+          "Ride southwest to Talrendis Point and fly back to Auberdine — or Hearthstone directly to Stormwind/Ironforge to skip the boat crossing.",
+        location: "Azshara",
+        coordinates: "11.90, 77.60",
+        npc: "Jarrodenus",
+      },
+      {
+        id: "step-12-boat-menethil",
+        title: "Take the Auberdine Boat to Menethil Harbor",
+        description:
+          "Walk out to the southern dock in Auberdine and take the boat back to Menethil Harbor in Wetlands.",
+        location: "Darkshore",
+        coordinates: "32.40, 43.80",
+      },
+      {
+        id: "step-13-fly-nethergarde",
+        title: "Fly to Nethergarde Keep (Blasted Lands)",
+        description:
+          "Talk to Flight Master Shellei Brondir in Menethil Harbor (or Stormwind/Ironforge if you Hearthed) and fly south to Nethergarde Keep.",
+        location: "Wetlands",
+        coordinates: "9.49, 59.69",
+        npc: "Shellei Brondir",
+      },
+      {
+        id: "step-14-sunken-temple-morphaz",
         title: "Defeat Morphaz in Sunken Temple & Loot the Azure Key",
         description:
-          "Return to Eastern Kingdoms (Hearth to Stormwind/Ironforge or take the Auberdine boat to Menethil Harbor), fly south to Nethergarde Keep, and ride north into Swamp of Sorrows. Enter The Temple of Atal'Hakkar (swim down the sunken entrance at 70.5, 49.8) with a 5-man group, defeat the green drake boss Morphaz, and loot the Azure Key (Quest 8236).",
+          "Ride north from Nethergarde Keep into Swamp of Sorrows and enter The Temple of Atal'Hakkar (swim down the sunken entrance at 70.5, 49.8) with a 5-man group. Defeat the green drake boss Morphaz and loot the Azure Key (Quest 8236).",
         location: "Swamp of Sorrows",
         coordinates: "70.54, 49.78",
         npc: "Morphaz",
         tip: "Watch your threat and positioning on Morphaz's Corrosive Acid / Wing Flap. Keep Feint and Evasion ready, and bring Anti-Venom for Sunken Temple poisons.",
       },
       {
-        id: "step-10-ravenholdt-final-reward",
+        id: "step-15-fly-southshore-final",
+        title: "Fly from Nethergarde Keep Back to Southshore",
+        description:
+          "Exit Sunken Temple, ride south to Nethergarde Keep, and talk to Flight Master Alexandra Constantine to fly north to Southshore.",
+        location: "Blasted Lands",
+        coordinates: "65.50, 24.40",
+        npc: "Alexandra Constantine",
+      },
+      {
+        id: "step-16-ravenholdt-final-reward",
         title: "Return to Ravenholdt Manor & Claim Your Rogue Class Reward",
         description:
-          "Fly north to Southshore, ride east through the Hillsbrad tunnel (77.8, 19.3) back into Ravenholdt Manor, and turn in The Azure Key (8236) to Lord Jorach Ravenholdt.",
+          "Ride east through the Hillsbrad tunnel (77.8, 19.3) back into Ravenholdt Manor and turn in The Azure Key (8236) to Lord Jorach Ravenholdt.",
         location: "Alterac Mountains",
         coordinates: "86.03, 78.88",
         npc: "Lord Jorach Ravenholdt",
