@@ -2919,6 +2919,755 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Bring Red, Blue, Yellow, and Green Un'Goro Power Crystals to activate optional boss consoles; Nanaya drops Blueprint: Arcane Forge and Cinder/Vitrix drop Heartflame Gauntlets!"
       }
     ]
+  },
+  {
+    "slug": "prebis-blackrock-depths-quests",
+    "title": "Blackrock Depths Quest & Prison/Arena Circuit (Lvl 52–60)",
+    "description": "Efficient Level 52–60 Blackrock Depths Pre-BiS and quest route covering the Shadowforge Key, Ring of Law Arena (Savage Gladiator Chain), Angerforge (Hand of Justice), Argelmach, and Emperor Dagran Thaurissan.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "52–60",
+    "zones": [
+      "Searing Gorge",
+      "Ironforge",
+      "Orgrimmar",
+      "Burning Steppes"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~2 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "52–60",
+      "faction": "Both",
+      "startingNpc": "Franclorn Forgewright (Ghost) / Capital Questgivers",
+      "location": "Blackrock Mountain — BRD Entrance (35.0, 84.5)",
+      "keyRewards": [
+        "Shadowforge Key (Permanent BRD Door Shortcut)",
+        "Hand of Justice & Savage Gladiator Chain",
+        "Ironfoe, Second Wind & Blueprint: Master Forge"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-blackrock-depths-quests.zip",
+    "addonFileName": "prebis-blackrock-depths-quests.zip",
+    "addonFolderName": "ForeverRoutes_prebis_blackrock_depths_quests",
+    "tomtomWaypoints": "/way Searing Gorge 35.0 84.5 Accept Dark Iron Legacy (Talk to Franclorn Forgewright While Dead)\n/way Ironforge 39.0 56.0 Accept The Fate of the Kingdom / The Princess Saved? Chain (King Magni Bronzebeard)\n/way Orgrimmar 31.8 37.8 Accept The Royal Rescue (Spare Princess Moira Bronzebeard) (Thrall)\n/way Searing Gorge 35.0 84.5 Kill Ring of Law Arena (Gorosh), General Angerforge & Golem Lord Argelmach\n/way Searing Gorge 35.0 84.5 Complete Grim Guzzler Bar Bosses (Plugger, Hurley, Phalanx & Ribbly) (Plugger Spazzring)\n/way Searing Gorge 35.0 84.5 Kill Ambassador Flamelash, Magmus & Emperor Dagran Thaurissan",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "brd-1-shadowforge-key",
+        "summary": "Accept Dark Iron Legacy (Talk to Franclorn Forgewright While Dead) from Franclorn Forgewright in Blackrock Mountain Central Tomb, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Kill Fineous Darkvire inside BRD for Ironfel, then place it on Franclorn's Monument inside the dungeon to unlock the permanent Shadowforge Key."
+      },
+      {
+        "id": "brd-2-princess-all",
+        "summary": "Accept The Fate of the Kingdom / The Princess Saved? Chain from King Magni Bronzebeard in The High Seat, Ironforge (39.0, 56.0)",
+        "zone": "Ironforge",
+        "coordinates": "39.0, 56.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "brd-3-princess-horde",
+        "summary": "Accept The Royal Rescue (Spare Princess Moira Bronzebeard) from Thrall in Valley of Wisdom, Orgrimmar (31.8, 37.8)",
+        "zone": "Orgrimmar",
+        "coordinates": "31.8, 37.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "brd-4-arena-angerforge",
+        "summary": "Kill Ring of Law Arena (Gorosh), General Angerforge & Golem Lord Argelmach in Blackrock Depths (Arena & Manufactory), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Top Pre-BiS farm loop: Savage Gladiator Chain (Gorosh), Hand of Justice (Angerforge), Second Wind & Blueprint: Master Forge (Argelmach)."
+      },
+      {
+        "id": "brd-5-grim-guzzler",
+        "summary": "Complete Grim Guzzler Bar Bosses (Plugger, Hurley, Phalanx & Ribbly) (Plugger Spazzring) in Blackrock Depths (Grim Guzzler), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Watch for Barman Shanker, Backroom Bulwark, Brewmancer Nightcap, and Ribbly's Quiver/Bandolier."
+      },
+      {
+        "id": "brd-6-emperor-thaurissan",
+        "summary": "Kill Ambassador Flamelash, Magmus & Emperor Dagran Thaurissan in Blackrock Depths (Imperial Seat), Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5",
+        "tip": "Keep Princess Moira alive for full quest credit; Emperor drops Ironfoe, Force of Will, and Hands of the Exalted Herald."
+      }
+    ]
+  },
+  {
+    "slug": "prebis-stratholme-living-side",
+    "title": "Stratholme (Living Side) Quest & Pre-BiS Route (Lvl 58–60)",
+    "description": "Level 58–60 Stratholme Living (Scarlet Bastion) quest stack and Pre-BiS guide for Righteous Orbs, Mark of Fordring painting, Archivist Galford, Malor the Zealous, and Balnazzar.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Eastern Plaguelands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.25 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Duke Nicholas Zverenhoff / Smokey LaRue / Tirion Fordring",
+      "location": "Eastern Plaguelands — Stratholme Main Gate (30.8, 14.4)",
+      "keyRewards": [
+        "Righteous Orbs (Crusader Enchant Farm)",
+        "Mark of Fordring Chain Painting (+26 AP, +1% Crit Neck)",
+        "Archivist Cape, Star of Mystaria & Hand of the Zealous"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-stratholme-living-side.zip",
+    "addonFileName": "prebis-stratholme-living-side.zip",
+    "addonFolderName": "ForeverRoutes_prebis_stratholme_living_side",
+    "tomtomWaypoints": "/way Eastern Plaguelands 81.5 59.8 Accept The Archivist, The Great Fras Siabi & The Truth Comes Crashing Down (Duke Nicholas Zverenhoff)\n/way Eastern Plaguelands 7.6 43.6 Accept Of Love and Family (Stratholme Painting Objective) (Tirion Fordring)\n/way Eastern Plaguelands 30.8 14.4 Kill Fras Siabi, Hearthsinger Forresten, Timmy the Cruel & Malor the Zealous\n/way Eastern Plaguelands 30.8 14.4 Kill Cannon Master Willey, Archivist Galford & Balnazzar\n/way Eastern Plaguelands 81.5 59.8 Turn in The Archivist, Fras Siabi & Head of Balnazzar (Duke Nicholas Zverenhoff)\n/way Eastern Plaguelands 7.6 43.6 Turn in Of Love and Family (Unlocks In Dreams -> Mark of Fordring) (Tirion Fordring)",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "stratl-1-lhc-pickups",
+        "summary": "Accept The Archivist, The Great Fras Siabi & The Truth Comes Crashing Down from Duke Nicholas Zverenhoff in Light's Hope Chapel, Eastern Plaguelands (81.5, 59.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "81.5, 59.8",
+        "tip": "Grab The Great Fras Siabi (5214) from Smokey LaRue right beside the chapel too."
+      },
+      {
+        "id": "stratl-2-tirion-painting",
+        "summary": "Accept Of Love and Family (Stratholme Painting Objective) from Tirion Fordring in Thondroril Riverbank, Eastern Plaguelands (7.6, 43.6)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "7.6, 43.6"
+      },
+      {
+        "id": "stratl-3-outer-courtyard",
+        "summary": "Kill Fras Siabi, Hearthsinger Forresten, Timmy the Cruel & Malor the Zealous in Stratholme (Main Gate / Festival Lane), Eastern Plaguelands (30.8, 14.4)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "30.8, 14.4",
+        "tip": "Loot Fras Siabi's Tobacco, Malor's Strongbox (Medallion of Faith), and the Of Love and Family painting in the bastion hallway!"
+      },
+      {
+        "id": "stratl-4-bastion-bosses",
+        "summary": "Kill Cannon Master Willey, Archivist Galford & Balnazzar in Stratholme (Scarlet Bastion), Eastern Plaguelands (30.8, 14.4)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "30.8, 14.4",
+        "tip": "Burn the Scarlet Archives behind Galford for The Archivist (5251) and loot Head of Balnazzar to trigger The Truth Comes Crashing Down (5262)."
+      },
+      {
+        "id": "stratl-5-turnin-lhc",
+        "summary": "Turn in The Archivist, Fras Siabi & Head of Balnazzar to Duke Nicholas Zverenhoff in Light's Hope Chapel, Eastern Plaguelands (81.5, 59.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "81.5, 59.8"
+      },
+      {
+        "id": "stratl-6-turnin-tirion",
+        "summary": "Turn in Of Love and Family (Unlocks In Dreams -> Mark of Fordring) to Tirion Fordring in Thondroril Riverbank, Eastern Plaguelands (7.6, 43.6)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "7.6, 43.6"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-stratholme-undead-side",
+    "title": "Stratholme (Undead Side) Quest & Pre-BiS Route (Lvl 58–60)",
+    "description": "Level 58–60 Stratholme Undead (Service Gate) route covering all Light's Hope Chapel quests, the 3 Ziggurats, Ramstein the Gorger, and Baron Rivendare Pre-BiS drops.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Eastern Plaguelands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.25 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Duke Nicholas Zverenhoff & Betina Bigglezink",
+      "location": "Eastern Plaguelands — Service Gate (47.8, 23.8)",
+      "keyRewards": [
+        "Cape of the Black Baron & Mask of the Unforgiven",
+        "Tier 0 Pants, Animated Chain Necklace & Bonecreeper Stylus",
+        "Blueprint: Loom & Deathcharger's Reins (Rare Mount)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-stratholme-undead-side.zip",
+    "addonFileName": "prebis-stratholme-undead-side.zip",
+    "addonFolderName": "ForeverRoutes_prebis_stratholme_undead_side",
+    "tomtomWaypoints": "/way Eastern Plaguelands 81.5 59.8 Accept Above and Beyond, The Flesh Does Not Lie & Houses of the Holy (Duke Nicholas Zverenhoff)\n/way Eastern Plaguelands 47.8 23.8 Kill Baroness Anastari, Nerub'enkan & Maleki the Pallid (3 Ziggurats)\n/way Eastern Plaguelands 47.8 23.8 Kill Magistrate Barthilas, Abominations & Ramstein the Gorger\n/way Eastern Plaguelands 47.8 23.8 Kill Baron Rivendare for Head of Baron Rivendare & Tier 0 Pants\n/way Eastern Plaguelands 81.5 59.8 Turn in Above and Beyond & Completed Stratholme Quests (Duke Nicholas Zverenhoff)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "stratu-1-lhc-pickups",
+        "summary": "Accept Above and Beyond, The Flesh Does Not Lie & Houses of the Holy from Duke Nicholas Zverenhoff in Light's Hope Chapel, Eastern Plaguelands (81.5, 59.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "81.5, 59.8",
+        "tip": "Equip your Argent Dawn Commission so every boss drops a Corruptor's Scourgestone."
+      },
+      {
+        "id": "stratu-2-ziggurats",
+        "summary": "Kill Baroness Anastari, Nerub'enkan & Maleki the Pallid (3 Ziggurats) in Stratholme (Service Entrance), Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "Clear the Acolytes inside each Ziggurat after its boss dies to open the Slaughter Square gate. Anastari drops Blueprint: Loom!"
+      },
+      {
+        "id": "stratu-3-barthilas-ramstein",
+        "summary": "Kill Magistrate Barthilas, Abominations & Ramstein the Gorger in Stratholme (Slaughter Square), Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "Barthilas drops Key to the City (and Idol of Brutality); Ramstein drops Mask of the Unforgiven (+2% Hit leather helm)."
+      },
+      {
+        "id": "stratu-4-baron-rivendare",
+        "summary": "Kill Baron Rivendare for Head of Baron Rivendare & Tier 0 Pants in Stratholme (Slaughter House), Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "AoE his spawned skeletons before he sacrifices them to heal; watch for Cape of the Black Baron and Runeblade!"
+      },
+      {
+        "id": "stratu-5-turnin-lhc",
+        "summary": "Turn in Above and Beyond & Completed Stratholme Quests to Duke Nicholas Zverenhoff in Light's Hope Chapel, Eastern Plaguelands (81.5, 59.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "81.5, 59.8"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-scholomance-quests",
+    "title": "Scholomance Key & Quest Circuit (Lvl 58–60)",
+    "description": "Complete Scholomance Skeleton Key attunement and dungeon quest stack (Barov Peasant Caller, Kirtonos the Herald, Dawn's Gambit, and Darkmaster Gandling Tier 0 Helms).",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Western Plaguelands",
+      "Tirisfal Glades",
+      "Tanaris",
+      "Un'Goro Crater"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~2.5 hours (Key + Full Clear)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Commander Ashlam Valorist / High Executor Derrington / Eva Sarkhoff",
+      "location": "Western Plaguelands — Caer Darrow (69.4, 72.9)",
+      "keyRewards": [
+        "Skeleton Key (Permanent Scholomance Door Key)",
+        "Barov Peasant Caller & Mirah's Song (Pre-BiS Sword)",
+        "Tier 0 Helms, Witchblade & Blueprint: Alchemy Laboratory"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-scholomance-quests.zip",
+    "addonFileName": "prebis-scholomance-quests.zip",
+    "addonFolderName": "ForeverRoutes_prebis_scholomance_quests",
+    "tomtomWaypoints": "/way Western Plaguelands 42.8 84.0 Accept Skeletal Fragments (Skeleton Key Chain - Alliance) (Commander Ashlam Valorist)\n/way Tirisfal Glades 83.2 68.9 Accept Skeletal Fragments (Skeleton Key Chain - Horde) (High Executor Derrington)\n/way Western Plaguelands 43.0 68.0 Loot 15 Skeletal Fragments in Andorhal (Skeletal Flayer)\n/way Tanaris 51.5 28.8 Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars) / Accept Fire Plume Forged (Krinkle Goodsteel)\n/way Un'Goro Crater 49.7 45.8 Complete Fire Plume Forged Atop the Volcano (Forge Unfinished Skeleton Key) (Fire Plume Ridge Lava Pool)\n/way Western Plaguelands 44.9 69.2 Kill Araj the Summoner for Araj's Scarab (Completes Skeleton Key)\n/way Western Plaguelands 70.2 73.8 Accept Doctor Theolen Krastinov & Kirtonos the Herald Quests (Eva Sarkhoff)\n/way Western Plaguelands 69.4 72.9 Kill Jandice Barov, Rattlegore, Krastinov, Ras Frostwhisper & Darkmaster Gandling",
+    "waypointCount": 8,
+    "steps": [
+      {
+        "id": "scholo-1-key-all",
+        "summary": "Accept Skeletal Fragments (Skeleton Key Chain — Alliance) from Commander Ashlam Valorist in Chillwind Camp, Western Plaguelands (42.8, 84.0)",
+        "zone": "Western Plaguelands",
+        "coordinates": "42.8, 84.0",
+        "factionOnly": "Alliance",
+        "tip": "Also pick up The Last Barov (5343) from Weldon Barov (43.4, 83.2) for Barov Peasant Caller!"
+      },
+      {
+        "id": "scholo-2-key-horde",
+        "summary": "Accept Skeletal Fragments (Skeleton Key Chain — Horde) from High Executor Derrington in The Bulwark, Tirisfal Glades (83.2, 68.9)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "83.2, 68.9",
+        "factionOnly": "Horde",
+        "tip": "Also pick up Barov Family Fortune (5341) from Alexi Barov (83.0, 71.9) for Barov Peasant Caller!"
+      },
+      {
+        "id": "scholo-3-andorhal-fragments",
+        "summary": "Loot 15 Skeletal Fragments in Andorhal from Skeletal Flayer in Andorhal, Western Plaguelands (43.0, 68.0)",
+        "zone": "Western Plaguelands",
+        "coordinates": "43.0, 68.0"
+      },
+      {
+        "id": "scholo-4-krinkle-mold",
+        "summary": "Turn in Mold Rhymes With... (Bring 15g + 2 Thorium Bars) & Accept Fire Plume Forged at Krinkle Goodsteel in Gadgetzan, Tanaris (51.5, 28.8)",
+        "zone": "Tanaris",
+        "coordinates": "51.5, 28.8"
+      },
+      {
+        "id": "scholo-5-fire-plume-forge",
+        "summary": "Complete Fire Plume Forged Atop the Volcano (Forge Unfinished Skeleton Key) (Fire Plume Ridge Lava Pool) in Fire Plume Ridge, Un'Goro Crater (49.7, 45.8)",
+        "zone": "Un'Goro Crater",
+        "coordinates": "49.7, 45.8"
+      },
+      {
+        "id": "scholo-6-araj-scarab",
+        "summary": "Kill Araj the Summoner for Araj's Scarab (Completes Skeleton Key) in Andorhal, Western Plaguelands (44.9, 69.2)",
+        "zone": "Western Plaguelands",
+        "coordinates": "44.9, 69.2",
+        "tip": "Turn in Araj's Scarab back at Chillwind/Bulwark for your permanent Skeleton Key!"
+      },
+      {
+        "id": "scholo-7-eva-sarkhoff",
+        "summary": "Accept Doctor Theolen Krastinov & Kirtonos the Herald Quests from Eva Sarkhoff in Caer Darrow (Outside Scholomance), Western Plaguelands (70.2, 73.8)",
+        "zone": "Western Plaguelands",
+        "coordinates": "70.2, 73.8",
+        "tip": "Completing Kirtonos rewards Mirah's Song (+9 Agi, +9 Str Pre-BiS off-hand sword!)."
+      },
+      {
+        "id": "scholo-8-clear-scholo",
+        "summary": "Kill Jandice Barov, Rattlegore, Krastinov, Ras Frostwhisper & Darkmaster Gandling in Scholomance, Western Plaguelands (69.4, 72.9)",
+        "zone": "Western Plaguelands",
+        "coordinates": "69.4, 72.9",
+        "tip": "Collect all 4 Barov Deeds inside; watch for Tier 0 Helms, Witchblade, Blueprint: Alchemy Laboratory (Ras), and Blueprint: Sewing Machine (Vectus)."
+      }
+    ]
+  },
+  {
+    "slug": "prebis-lbrs-quests",
+    "title": "Lower Blackrock Spire Quest & Gem Route (Lvl 55–60)",
+    "description": "Level 55–60 Lower Blackrock Spire quest stack and Pre-BiS boss run covering Kibler's Flame Crest quests, Bijou, Urok Doomhowl, Quartermaster Zigris, and all 3 Seal of Ascension gemstones.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "55–60",
+    "zones": [
+      "Burning Steppes"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Both",
+      "startingNpc": "Kibler (Flame Crest) & Bijou / Warosh (Inside LBRS)",
+      "location": "Blackrock Mountain — LBRS Entrance (29.2, 37.5)",
+      "keyRewards": [
+        "Skyshroud Leggings, Trueaim Gauntlets & Riphook",
+        "All 3 Seal of Ascension Gemstones (UBRS Key)",
+        "Blueprint: Iron Oven (Quartermaster Zigris)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-lbrs-quests.zip",
+    "addonFileName": "prebis-lbrs-quests.zip",
+    "addonFolderName": "ForeverRoutes_prebis_lbrs_quests",
+    "tomtomWaypoints": "/way Burning Steppes 65.9 21.9 Accept Kibler's Exotic Pets, En-Ay-Es-Tee-Why & Mother's Milk\n/way Burning Steppes 29.2 37.5 Kill Highlord Omokk (Spirestone Gem + Head) & Shadow Hunter Vosh'gajin\n/way Burning Steppes 29.2 37.5 Kill War Master Voone, Mother Smolderweb & Summoned Urok Doomhowl\n/way Burning Steppes 29.2 37.5 Kill Quartermaster Zigris, Halycon, Gizrul & Overlord Wyrmthalak\n/way Burning Steppes 65.9 21.9 Turn in Flame Crest LBRS Quests (Kibler)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "lbrs-1-kibler",
+        "summary": "Accept Kibler's Exotic Pets, En-Ay-Es-Tee-Why & Mother's Milk from Kibler in Flame Crest, Burning Steppes (65.9, 21.9)",
+        "zone": "Burning Steppes",
+        "coordinates": "65.9, 21.9"
+      },
+      {
+        "id": "lbrs-2-omokk-voshgajin",
+        "summary": "Kill Highlord Omokk (Spirestone Gem + Head) & Shadow Hunter Vosh'gajin in Lower Blackrock Spire (Ogre Hall), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Grab Bijou's Belongings (4982) and Urok Doomhowl (4867) from Warosh along the upper ledges; Omokk drops Skyshroud Leggings!"
+      },
+      {
+        "id": "lbrs-3-voone-smolderweb-urok",
+        "summary": "Kill War Master Voone, Mother Smolderweb & Summoned Urok Doomhowl in Lower Blackrock Spire (Troll & Spider Wings), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Plant Roughshod Pike + Omokk's Head at the Ogre mound to summon Urok Doomhowl; loot Spire Spider Eggs around Smolderweb."
+      },
+      {
+        "id": "lbrs-4-zigris-wyrmthalak",
+        "summary": "Kill Quartermaster Zigris, Halycon, Gizrul & Overlord Wyrmthalak in Lower Blackrock Spire (Hordemar City), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Zigris drops Blueprint: Iron Oven and rare profession recipes; Wyrmthalak drops Gemstone of Bloodaxe and Tier 0 / Pre-BiS gear."
+      },
+      {
+        "id": "lbrs-5-turnin-kibler",
+        "summary": "Turn in Flame Crest LBRS Quests to Kibler in Flame Crest, Burning Steppes (65.9, 21.9)",
+        "zone": "Burning Steppes",
+        "coordinates": "65.9, 21.9"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-ubrs-quests",
+    "title": "Upper Blackrock Spire Quest & Rend/Drakkisath Route (Lvl 58–60)",
+    "description": "Level 58–60 Upper Blackrock Spire Pre-BiS & quest guide covering Blackhand's Breadth / Mark of Tyranny, Jed Runewatcher (Briarwood Reed), Rend Blackhand (Dal'Rend's), The Beast, and Drakkisath.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Burning Steppes",
+      "Orgrimmar"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1 hour",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Marshal Maxwell (Alliance) / Thrall (Horde)",
+      "location": "Blackrock Mountain — UBRS Entrance (29.2, 37.5)",
+      "keyRewards": [
+        "Blackhand's Breadth (+2% Crit) / Mark of Tyranny",
+        "Truestrike Shoulders, Dal'Rend's Swords & Briarwood Reed",
+        "Tier 0 Chests, Painweaver Band & Blueprint: Trapper's Workbench"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-ubrs-quests.zip",
+    "addonFileName": "prebis-ubrs-quests.zip",
+    "addonFolderName": "ForeverRoutes_prebis_ubrs_quests",
+    "tomtomWaypoints": "/way Burning Steppes 84.8 69.0 Accept General Drakkisath's Demise (Blackhand's Breadth / Mark of Tyranny) (Marshal Maxwell)\n/way Orgrimmar 31.8 37.8 Accept For The Horde! (Blackhand's Breadth / Mark of Tyranny) (Thrall)\n/way Burning Steppes 29.2 37.5 Kill Pyroguard Emberseer, Rare Jed Runewatcher & Warchief Rend Blackhand\n/way Burning Steppes 29.2 37.5 Kill The Beast & Skin Corpse to Free Finkle Einhorn\n/way Burning Steppes 29.2 37.5 Kill General Drakkisath & Touch BWL Orb of Command",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "ubrsq-1-maxwell-all",
+        "summary": "Accept General Drakkisath's Demise (Blackhand's Breadth / Mark of Tyranny) from Marshal Maxwell in Morgan's Vigil, Burning Steppes (84.8, 69.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "84.8, 69.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "ubrsq-2-thrall-horde",
+        "summary": "Accept For The Horde! (Blackhand's Breadth / Mark of Tyranny) from Thrall in Valley of Wisdom, Orgrimmar (31.8, 37.8)",
+        "zone": "Orgrimmar",
+        "coordinates": "31.8, 37.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "ubrsq-3-emberseer-jed-rend",
+        "summary": "Kill Pyroguard Emberseer, Rare Jed Runewatcher & Warchief Rend Blackhand in Upper Blackrock Spire (Blackrock Stadium), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Casters: scout for Jed Runewatcher (Briarwood Reed)! Melee: Truestrike Shoulders (Emberseer) + Dal'Rend's Swords & Felstriker (Rend)."
+      },
+      {
+        "id": "ubrsq-4-the-beast-finkle",
+        "summary": "Kill The Beast & Skin Corpse to Free Finkle Einhorn in Upper Blackrock Spire (The Beast's Room), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Bring a 310+ Skinner to skin The Beast (drops Finkle's Skinner & Blueprint: Trapper's Workbench) and accept Finkle Einhorn, At Your Service! (5164)."
+      },
+      {
+        "id": "ubrsq-5-drakkisath",
+        "summary": "Kill General Drakkisath & Touch BWL Orb of Command in Upper Blackrock Spire (Hall of Blackhand), Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Hunter kites Drakkisath while group kills his 2 Chromatic guards; drops Tier 0 Chests, Painweaver Band, Draconic Deflector, and Onyxia Blood!"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-dire-maul-east",
+    "title": "Dire Maul East Jump Runs & Quest Route (Lvl 56–60)",
+    "description": "Fast Level 56–60 Dire Maul East jump-run and quest guide for Hydrospawn, Zevrim Thornhoof, Lethtendris, Alzzin the Wildshaper, and the 2–3 Rich Thorium Veins in the exit tunnel.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "56–60",
+    "zones": [
+      "Feralas",
+      "Moonglade"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~25 mins per Jump Run",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "56–60",
+      "faction": "Both",
+      "startingNpc": "Latronicus Moonspear / Talo Thornhoof / Azj'Tordin",
+      "location": "Feralas — Dire Maul East (59.0, 45.0)",
+      "keyRewards": [
+        "Satyr's Bow, Whipvine Cord & Tempest Talisman",
+        "2–3 Rich Thorium Veins + Ghost Mushrooms Every Reset",
+        "Arcane Crystals & Large Brilliant Shards Gold Farm"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-dire-maul-east.zip",
+    "addonFileName": "prebis-dire-maul-east.zip",
+    "addonFolderName": "ForeverRoutes_prebis_dire_maul_east",
+    "tomtomWaypoints": "/way Feralas 30.4 46.2 Accept Lethtendris's Web (Alliance) (Latronicus Moonspear)\n/way Feralas 76.2 43.8 Accept Lethtendris's Web (Horde) (Talo Thornhoof)\n/way Feralas 76.7 37.2 Accept Pusillin and the Elder Azj'Tordin\n/way Feralas 59.0 45.0 Kill Hydrospawn, Zevrim Thornhoof & Lethtendris (Jump Down Courtyard)\n/way Feralas 59.0 45.0 Kill Alzzin the Wildshaper & Mine Rich Thorium Veins in Exit Tunnel",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "dme-1-all-quests",
+        "summary": "Accept Lethtendris's Web (Alliance) from Latronicus Moonspear in Feathermoon Stronghold, Feralas (30.4, 46.2)",
+        "zone": "Feralas",
+        "coordinates": "30.4, 46.2",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "dme-2-horde-quests",
+        "summary": "Accept Lethtendris's Web (Horde) from Talo Thornhoof in Camp Mojache, Feralas (76.2, 43.8)",
+        "zone": "Feralas",
+        "coordinates": "76.2, 43.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "dme-3-azjtordin",
+        "summary": "Accept Pusillin and the Elder Azj'Tordin from Azj'Tordin in Camp Mojache North Road, Feralas (76.7, 37.2)",
+        "zone": "Feralas",
+        "coordinates": "76.7, 37.2",
+        "optional": true
+      },
+      {
+        "id": "dme-4-jump-bosses",
+        "summary": "Kill Hydrospawn, Zevrim Thornhoof & Lethtendris (Jump Down Courtyard) in Dire Maul East (Conservatory), Feralas (59.0, 45.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 45.0",
+        "tip": "Jump straight off the entrance ledge into the courtyard, clear Hydrospawn + Zevrim (+ Satyr's Bow!), then talk to Old Ironbark after Zevrim dies."
+      },
+      {
+        "id": "dme-5-alzzin-thorium",
+        "summary": "Kill Alzzin the Wildshaper & Mine Rich Thorium Veins in Exit Tunnel in Dire Maul East (Shrine of Eldretharr), Feralas (59.0, 45.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 45.0",
+        "tip": "Have Old Ironbark smash the root door, kill Alzzin, and mine all 2–3 Rich Thorium Veins in the tunnel behind him before resetting!"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-dire-maul-west",
+    "title": "Dire Maul West Prince Tortheldrin & Quest Route (Lvl 58–60)",
+    "description": "Level 58–60 Dire Maul West walkthrough covering all 5 Crystal Pylons, Tendris Warpwood, Magister Kalendris (Mindtap Talisman), Immol'thar, Prince Tortheldrin, and Shen'dralar Library quests.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Feralas"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1 hour",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Shen'dralar Ancient (Inside DM West Entrance)",
+      "location": "Feralas — Dire Maul West (59.0, 44.0)",
+      "keyRewards": [
+        "Mindtap Talisman, Eldritch Reinforced Legplates & Mindsurge Shoulderpads",
+        "Blueprint: Seed Hybridizer (Tendris Warpwood)",
+        "Shen'dralar Treasure Chest & Athenaeum Library Access"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-dire-maul-west.zip",
+    "addonFileName": "prebis-dire-maul-west.zip",
+    "addonFolderName": "ForeverRoutes_prebis_dire_maul_west",
+    "tomtomWaypoints": "/way Feralas 31.2 43.9 Accept Elven Legends (Alliance) (Scholar Runethorn)\n/way Feralas 75.3 43.8 Accept Elven Legends (Horde) (Sage Korolusk)\n/way Feralas 59.0 44.0 Accept The Madness Within & The Treasure of the Shen'dralar (Shen'dralar Ancient)\n/way Feralas 59.0 44.0 Kill Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris\n/way Feralas 59.0 44.0 Kill Immol'thar & Prince Tortheldrin (Claim Shen'dralar Treasure)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "dmw-1-elven-all",
+        "summary": "Accept Elven Legends (Alliance) from Scholar Runethorn in Feathermoon Stronghold, Feralas (31.2, 43.9)",
+        "zone": "Feralas",
+        "coordinates": "31.2, 43.9",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "dmw-2-elven-horde",
+        "summary": "Accept Elven Legends (Horde) from Sage Korolusk in Camp Mojache, Feralas (75.3, 43.8)",
+        "zone": "Feralas",
+        "coordinates": "75.3, 43.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "dmw-3-shendralar-ancient",
+        "summary": "Accept The Madness Within & The Treasure of the Shen'dralar from Shen'dralar Ancient in Dire Maul West (Entrance Courtyard), Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0"
+      },
+      {
+        "id": "dmw-4-pylons-kalendris",
+        "summary": "Kill Clear 5 Crystal Pylons, Tendris Warpwood, Illyanna & Magister Kalendris in Dire Maul West (Capital Gardens & Halls), Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0",
+        "tip": "Clear the arcane elementals around all 5 pylons to drop Immol'thar's barrier; Tendris drops Blueprint: Seed Hybridizer and Kalendris drops Mindtap Talisman!"
+      },
+      {
+        "id": "dmw-5-immolthar-tortheldrin",
+        "summary": "Kill Immol'thar & Prince Tortheldrin (Claim Shen'dralar Treasure) in Dire Maul West (Prison & Athenaeum), Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0",
+        "tip": "Turn in The Madness Within back at the Shen'dralar Ancient, then enter the Athenaeum Library to turn in Class Books to Lorekeeper Lydros!"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-dire-maul-north",
+    "title": "Dire Maul North Tribute Run & King Gordok Route (Lvl 58–60)",
+    "description": "Full Level 58–60 Dire Maul North Tribute run checklist: prep the Ogre Suit & Frost Oil trap materials, bypass all 4 Gordok Guards, defeat King Gordok, and collect Tribute loot + 3 World Buffs.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Feralas"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~40 mins",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "Knot Thimblejack (Inside DM North)",
+      "location": "Feralas — Dire Maul North (60.3, 30.2)",
+      "keyRewards": [
+        "Tarnished Elven Ring (+15 Agi, +1% Hit) & Barbarous Blade",
+        "Rod of the Ogre Magi, Counterattack Lodestone & Treant's Bane",
+        "3x 2-Hour World Buffs (Moxie, Ferocity & Savvy)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-dire-maul-north.zip",
+    "addonFileName": "prebis-dire-maul-north.zip",
+    "addonFolderName": "ForeverRoutes_prebis_dire_maul_north",
+    "tomtomWaypoints": "/way Feralas 60.3 30.2 Talk to Bring Tribute Mats: 1 Frost Oil, 1 Thorium Widget, 4 Bolt Runecloth, 8 Rugged Leather, 2 Rune Thread (Auction House / Crafter)\n/way Feralas 60.3 30.2 Complete Skip Guard Mol'dar, Stomper Kreeg & Guard Fengus (Loot Gordok Inner Door Key) (Gordok Courtyard Key Chest)\n/way Feralas 60.3 30.2 Complete Repair Broken Trap with Frost Oil + Thorium Widget to Freeze Guard Slip'kik\n/way Feralas 60.3 30.2 Complete Loot Ogre Tannin, Craft Gordok Ogre Suit at Knot Thimblejack & Dismiss Captain Kromcrush\n/way Feralas 60.3 30.2 Kill King Gordok (Leave Cho'Rush Alive!) & Claim Gordok Tribute + 3 World Buffs",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "dmn-1-prep-mats",
+        "summary": "Talk to Auction House / Crafter in Dire Maul North Entrance, Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2",
+        "tip": "Requires Crescent Key (or 300 Lockpicking / Seaforium Charge) to enter DM North."
+      },
+      {
+        "id": "dmn-2-skip-guards",
+        "summary": "Complete Skip Guard Mol'dar, Stomper Kreeg & Guard Fengus (Loot Gordok Inner Door Key) (Gordok Courtyard Key Chest) in Dire Maul North (Gordok Commons), Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2",
+        "tip": "NEVER kill any of the 4 named Ogre Guards or Captain Kromcrush — every surviving guard adds extra loot to the Gordok Tribute Chest!"
+      },
+      {
+        "id": "dmn-3-trap-slipkik",
+        "summary": "Complete Repair Broken Trap with Frost Oil + Thorium Widget to Freeze Guard Slip'kik (Guard Slip'kik) in Dire Maul North (Slip'kik Alcove), Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2"
+      },
+      {
+        "id": "dmn-4-ogre-suit-kromcrush",
+        "summary": "Complete Loot Ogre Tannin, Craft Gordok Ogre Suit at Knot Thimblejack & Dismiss Captain Kromcrush (Knot Thimblejack) in Dire Maul North (Upper Hallway), Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2",
+        "tip": "Put on the Gordok Ogre Suit and talk to Captain Kromcrush so he runs downstairs peacefully!"
+      },
+      {
+        "id": "dmn-5-king-gordok-tribute",
+        "summary": "Kill King Gordok (Leave Cho'Rush Alive!) & Claim Gordok Tribute + 3 World Buffs in Dire Maul North (Throne Room), Feralas (60.3, 30.2)",
+        "zone": "Feralas",
+        "coordinates": "60.3, 30.2",
+        "tip": "Talk to Mizzle the Crafty after King Gordok dies to spawn the Tribute Chest, then talk back to Slip'kik, Fengus, and Mol'dar for all 3 two-hour raid buffs!"
+      }
+    ]
+  },
+  {
+    "slug": "prebis-endgame-class-trinkets-relics",
+    "title": "Level 60 Class Quests, Relics & Key Pre-BiS Stops (Lvl 58–60)",
+    "description": "Master Level 60 Pre-BiS checklist hitting the highest-value trinkets, necks, and class relics across Azeroth: Blackhand's Breadth, Hand of Justice, Briarwood Reed, Mark of Fordring, Royal Seal, and Relics.",
+    "category": "Pre-BiS & Attunements",
+    "faction": "Both",
+    "levelRange": "58–60",
+    "zones": [
+      "Burning Steppes",
+      "Orgrimmar",
+      "Searing Gorge",
+      "Eastern Plaguelands",
+      "Western Plaguelands",
+      "Feralas",
+      "Swamp of Sorrows"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~3 hours across stops",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "58–60",
+      "faction": "Both",
+      "startingNpc": "UBRS / BRD / Tirion Fordring / Lorekeeper Lydros",
+      "location": "Blackrock Mountain, Plaguelands & Dire Maul",
+      "keyRewards": [
+        "Blackhand's Breadth / Mark of Tyranny & Hand of Justice",
+        "Briarwood Reed & Royal Seal of Eldre'Thalas",
+        "Mark of Fordring & Class Relics (Idols / Librams / Totems)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/prebis-endgame-class-trinkets-relics.zip",
+    "addonFileName": "prebis-endgame-class-trinkets-relics.zip",
+    "addonFolderName": "ForeverRoutes_prebis_endgame_class_trinkets_relics",
+    "tomtomWaypoints": "/way Burning Steppes 84.8 69.0 Complete General Drakkisath's Demise -> Blackhand's Breadth / Mark of Tyranny (Alliance) (Marshal Maxwell)\n/way Orgrimmar 31.8 37.8 Complete For The Horde! -> Blackhand's Breadth / Mark of Tyranny (Horde) (Thrall)\n/way Searing Gorge 35.0 84.5 Farm Hand of Justice (Angerforge) & Second Wind (Argelmach) in BRD (General Angerforge)\n/way Burning Steppes 29.2 37.5 Kill Rare Jed Runewatcher for Briarwood Reed (+29 Spell Power)\n/way Western Plaguelands 45.5 18.2 Complete In Dreams Escort at Hearthglen -> Mark of Fordring (+26 AP, +1% Crit Neck) (Highlord Taelan Fordring)\n/way Feralas 59.0 44.0 Turn in Dire Maul Class Book -> Royal Seal of Eldre'Thalas Class Trinket (Lorekeeper Lydros)\n/way Eastern Plaguelands 47.8 23.8 Farm Class Relics: Idol of Brutality (Strat), Libram of Hope/Truth (BRD) & Totems (Scholo) (Magistrate Barthilas)\n/way Swamp of Sorrows 70.5 49.8 Complete Level 50 Class Quest in Sunken Temple (Diamond Flask / Whisperwalk / Fire Ruby) (Sunken Temple Class Boss)",
+    "waypointCount": 8,
+    "steps": [
+      {
+        "id": "trink-1-blackhands-all",
+        "summary": "Complete General Drakkisath's Demise -> Blackhand's Breadth / Mark of Tyranny (Alliance) (Marshal Maxwell) in Morgan's Vigil, Burning Steppes (84.8, 69.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "84.8, 69.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "trink-2-blackhands-horde",
+        "summary": "Complete For The Horde! -> Blackhand's Breadth / Mark of Tyranny (Horde) (Thrall) in Valley of Wisdom, Orgrimmar (31.8, 37.8)",
+        "zone": "Orgrimmar",
+        "coordinates": "31.8, 37.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "trink-3-hoj-secondwind",
+        "summary": "Farm Hand of Justice (Angerforge) & Second Wind (Argelmach) in BRD from General Angerforge in Blackrock Depths, Searing Gorge (35.0, 84.5)",
+        "zone": "Searing Gorge",
+        "coordinates": "35.0, 84.5"
+      },
+      {
+        "id": "trink-4-briarwood-reed",
+        "summary": "Kill Rare Jed Runewatcher for Briarwood Reed (+29 Spell Power) in Upper Blackrock Spire, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5",
+        "tip": "Use `/target Jed` near the UBRS entrance balcony while resetting instances to confirm Jed spawned before forming your group!"
+      },
+      {
+        "id": "trink-5-mark-of-fordring",
+        "summary": "Complete In Dreams Escort at Hearthglen -> Mark of Fordring (+26 AP, +1% Crit Neck) (Highlord Taelan Fordring) in Hearthglen, Western Plaguelands (45.5, 18.2)",
+        "zone": "Western Plaguelands",
+        "coordinates": "45.5, 18.2",
+        "tip": "Starts at Tirion Fordring (Eastern Plaguelands 7.6, 43.6) after finishing Of Love and Family in Stratholme Live."
+      },
+      {
+        "id": "trink-6-royal-seal",
+        "summary": "Turn in Dire Maul Class Book -> Royal Seal of Eldre'Thalas Class Trinket to Lorekeeper Lydros in Dire Maul Athenaeum Library, Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0"
+      },
+      {
+        "id": "trink-7-class-relics",
+        "summary": "Farm Class Relics: Idol of Brutality (Strat), Libram of Hope/Truth (BRD) & Totems (Scholo) from Magistrate Barthilas in Stratholme Service Entrance, Eastern Plaguelands (47.8, 23.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "47.8, 23.8",
+        "tip": "Druids: Idol of Brutality (Barthilas) | Paladins: Libram of Hope (Isalien/BRD) | Shamans: Totem of Sustaining / Storm (Scholo/BRD)."
+      },
+      {
+        "id": "trink-8-sunken-temple-class",
+        "summary": "Complete Level 50 Class Quest in Sunken Temple (Diamond Flask / Whisperwalk / Fire Ruby) (Sunken Temple Class Boss) in The Temple of Atal'Hakkar, Swamp of Sorrows (70.5, 49.8)",
+        "zone": "Swamp of Sorrows",
+        "coordinates": "70.5, 49.8",
+        "tip": "Warriors: never skip Diamond Flask (+75 Str & huge healing set scaling) — stays BiS through Naxxramas!"
+      }
+    ]
   }
 ];
 
