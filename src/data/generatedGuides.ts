@@ -2260,6 +2260,665 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Warriors & Paladins: turn in Foror's Compendium to Lydros, plant the Unfired Blade during Onyxia's Flame Breath, then return to Lydros for Quel'Serrar!"
       }
     ]
+  },
+  {
+    "slug": "forever-dalaran-sewer-key-alliance",
+    "title": "City of Dalaran Attunement & Sewer Key Route (Lvl 28–33)",
+    "description": "Alliance WoW: Forever attunement route from Emissary Jacques in Southshore to Image of Archmage Modera to unlock the Dalaran Sewer Key and clear City of Dalaran.",
+    "category": "Custom Dungeons",
+    "faction": "Alliance",
+    "levelRange": "28–33",
+    "zones": [
+      "Hillsbrad Foothills",
+      "Alterac Mountains"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours (Attunement + Dungeon)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "28–33",
+      "faction": "Alliance",
+      "startingNpc": "Emissary Jacques (Southshore Town Hall)",
+      "location": "Hillsbrad Foothills — Southshore (48.0, 60.0)",
+      "keyRewards": [
+        "Dalaran Sewer Key (1 Key Unlocks for Full Party)",
+        "Arcane Remnant Leggings & Tattered Kirin Tor Cloak",
+        "City Guard's Tarnished Blade & Guardian's Emblem"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-dalaran-sewer-key-alliance.zip",
+    "addonFileName": "forever-dalaran-sewer-key-alliance.zip",
+    "addonFolderName": "ForeverRoutes_forever_dalaran_sewer_key_alliance",
+    "tomtomWaypoints": "/way Hillsbrad Foothills 48.0 60.0 Accept An Alarming Request (Emissary Jacques)\n/way Alterac Mountains 68.7 45.2 Turn in An Alarming Request & Accept Heart of Disruption (Image of Archmage Modera)\n/way Alterac Mountains 64.0 48.0 Complete Heart of Disruption around the Dalaran Crater Outskirts (Arcane Disruption Target)\n/way Alterac Mountains 68.7 45.2 Turn in Heart of Disruption (Claim Dalaran Sewer Key) (Image of Archmage Modera)\n/way Alterac Mountains 68.7 45.2 Clear City of Dalaran Dungeon Bosses & Arcane Constructs (City of Dalaran Bosses)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "dal-all-1-jacques",
+        "summary": "Accept An Alarming Request from Emissary Jacques in Southshore Town Hall, Hillsbrad Foothills (48.0, 60.0)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "48.0, 60.0"
+      },
+      {
+        "id": "dal-all-2-modera",
+        "summary": "Turn in An Alarming Request & Accept Heart of Disruption to Image of Archmage Modera in Dalaran Sewer Grate, Alterac Mountains (68.7, 45.2)",
+        "zone": "Alterac Mountains",
+        "coordinates": "68.7, 45.2"
+      },
+      {
+        "id": "dal-all-3-heart-disruption",
+        "summary": "Complete Heart of Disruption around the Dalaran Crater Outskirts (Arcane Disruption Target) in Dalaran Outskirts, Alterac Mountains (64.0, 48.0)",
+        "zone": "Alterac Mountains",
+        "coordinates": "64.0, 48.0",
+        "tip": "Watch for elite arcane anomalies and Dalaran patrols while completing the disruption objective."
+      },
+      {
+        "id": "dal-all-4-sewer-key",
+        "summary": "Turn in Heart of Disruption (Claim Dalaran Sewer Key) to Image of Archmage Modera in Dalaran Sewer Grate, Alterac Mountains (68.7, 45.2)",
+        "zone": "Alterac Mountains",
+        "coordinates": "68.7, 45.2",
+        "tip": "Only one party member needs the Dalaran Sewer Key to unlock the grate for the whole 5-man group."
+      },
+      {
+        "id": "dal-all-5-clear-dalaran",
+        "summary": "Clear City of Dalaran Dungeon Bosses & Arcane Constructs in City of Dalaran Entrance, Alterac Mountains (68.7, 45.2)",
+        "zone": "Alterac Mountains",
+        "coordinates": "68.7, 45.2",
+        "tip": "Interrupt arcane casters and watch for Arcane Remnant Leggings, Construct's Grips, and City Guard's Tarnished Blade."
+      }
+    ]
+  },
+  {
+    "slug": "forever-dalaran-sewer-key-horde",
+    "title": "City of Dalaran Attunement & Sewer Key Route (Lvl 28–33)",
+    "description": "Horde WoW: Forever attunement route from Magus Wordeen Voidglare in Tarren Mill through Lordamere Internment Camp to unlock the Dalaran Sewer Key and clear City of Dalaran.",
+    "category": "Custom Dungeons",
+    "faction": "Horde",
+    "levelRange": "28–33",
+    "zones": [
+      "Hillsbrad Foothills",
+      "Alterac Mountains"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours (Attunement + Dungeon)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "28–33",
+      "faction": "Horde",
+      "startingNpc": "Magus Wordeen Voidglare (Tarren Mill)",
+      "location": "Hillsbrad Foothills — Tarren Mill (61.6, 20.8)",
+      "keyRewards": [
+        "Dalaran Sewer Key (1 Key Unlocks for Full Party)",
+        "Arcane Remnant Leggings & Tattered Kirin Tor Cloak",
+        "City Guard's Tarnished Blade & Guardian's Emblem"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-dalaran-sewer-key-horde.zip",
+    "addonFileName": "forever-dalaran-sewer-key-horde.zip",
+    "addonFolderName": "ForeverRoutes_forever_dalaran_sewer_key_horde",
+    "tomtomWaypoints": "/way Hillsbrad Foothills 61.6 20.8 Accept Prison Break In & Key to the City (Magus Wordeen Voidglare)\n/way Alterac Mountains 20.0 84.0 Clear Prison Break In Targets at Lordamere Internment Camp (Internment Camp Guard)\n/way Alterac Mountains 68.7 45.2 Turn in Key to the City (Claim Dalaran Sewer Key) (Image of Archmage Modera)\n/way Alterac Mountains 68.7 45.2 Clear City of Dalaran Dungeon Bosses & Arcane Constructs (City of Dalaran Bosses)\n/way Hillsbrad Foothills 61.6 20.8 Turn in Completed City of Dalaran Quests (Magus Wordeen Voidglare)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "dal-horde-1-voidglare",
+        "summary": "Accept Prison Break In & Key to the City from Magus Wordeen Voidglare in Tarren Mill, Hillsbrad Foothills (61.6, 20.8)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "61.6, 20.8"
+      },
+      {
+        "id": "dal-horde-2-internment",
+        "summary": "Clear Prison Break In Targets at Lordamere Internment Camp in Lordamere Internment Camp, Alterac Mountains (20.0, 84.0)",
+        "zone": "Alterac Mountains",
+        "coordinates": "20.0, 84.0"
+      },
+      {
+        "id": "dal-horde-3-modera-key",
+        "summary": "Turn in Key to the City (Claim Dalaran Sewer Key) to Image of Archmage Modera in Dalaran Sewer Grate, Alterac Mountains (68.7, 45.2)",
+        "zone": "Alterac Mountains",
+        "coordinates": "68.7, 45.2",
+        "tip": "Only one player in your group needs the Dalaran Sewer Key to open the sewer grate."
+      },
+      {
+        "id": "dal-horde-4-clear-dalaran",
+        "summary": "Clear City of Dalaran Dungeon Bosses & Arcane Constructs in City of Dalaran Entrance, Alterac Mountains (68.7, 45.2)",
+        "zone": "Alterac Mountains",
+        "coordinates": "68.7, 45.2",
+        "tip": "Kick arcane spellcasters and watch for Roused Nature Footwraps, Suffused Bindings, and Tattered Kirin Tor Cloak."
+      },
+      {
+        "id": "dal-horde-5-turnin-tm",
+        "summary": "Turn in Completed City of Dalaran Quests to Magus Wordeen Voidglare in Tarren Mill, Hillsbrad Foothills (61.6, 20.8)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "61.6, 20.8"
+      }
+    ]
+  },
+  {
+    "slug": "forever-alcaz-prison-alliance",
+    "title": "Alcaz Prison Quests & Boss Route (Lvl 48–53)",
+    "description": "Alliance WoW: Forever Alcaz Prison route covering SI:7, Archmage Lan'dalock, Sully McCleary, all 5 dungeon bosses, and the critical boss order to unlock Mason Connery's hidden quest.",
+    "category": "Custom Dungeons",
+    "faction": "Alliance",
+    "levelRange": "48–53",
+    "zones": [
+      "Stormwind City",
+      "Alterac Mountains",
+      "Dustwallow Marsh"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "48–53",
+      "faction": "Alliance",
+      "startingNpc": "Master Mathias Shaw / Sully McCleary",
+      "location": "Dustwallow Marsh — Alcaz Island (75.5, 13.7)",
+      "keyRewards": [
+        "Katerina's Shanker & Cutthroat Chestguard",
+        "Defias Enforcer's Legguards & Shoulderpads",
+        "Sentimental Locket (+1% Hit Neck) & Alcaz Operative Insignia"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-alcaz-prison-alliance.zip",
+    "addonFileName": "forever-alcaz-prison-alliance.zip",
+    "addonFolderName": "ForeverRoutes_forever_alcaz_prison_alliance",
+    "tomtomWaypoints": "/way Stormwind City 75.8 59.8 Accept SI:7 Alcaz Prison Breadcrumb (Master Mathias Shaw)\n/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Zarla's Journal from Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 63.4 42.4 Accept A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 63.4 42.4 Turn in A Bit of Wet Work & The Secret Prison (Sully McCleary)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
+    "waypointCount": 7,
+    "steps": [
+      {
+        "id": "alcaz-all-1-shaw",
+        "summary": "Accept SI:7 Alcaz Prison Breadcrumb from Master Mathias Shaw in SI:7 Headquarters, Stormwind City (75.8, 59.8)",
+        "zone": "Stormwind City",
+        "coordinates": "75.8, 59.8"
+      },
+      {
+        "id": "alcaz-all-2-landalock",
+        "summary": "Accept The Dragon's Journal (Zarla's Journal from Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "zone": "Alterac Mountains",
+        "coordinates": "15.5, 73.7"
+      },
+      {
+        "id": "alcaz-all-3-sully",
+        "summary": "Accept A Bit of Wet Work & The Secret Prison from Sully McCleary in Theramore Graveyard, Dustwallow Marsh (63.4, 42.4)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "63.4, 42.4"
+      },
+      {
+        "id": "alcaz-all-4-bosses",
+        "summary": "Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!) in Alcaz Prison Basement, Dustwallow Marsh (75.5, 13.7)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "75.5, 13.7",
+        "tip": "CRITICAL: Do NOT kill The Questioner near the entrance first or Mason Connery will NOT offer the hidden quest! Loot Ca'zass's Head and Zarla's Journal."
+      },
+      {
+        "id": "alcaz-all-5-mason-questioner",
+        "summary": "Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains) in Alcaz Prison Entrance Wing, Dustwallow Marsh (75.5, 13.7)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "75.5, 13.7",
+        "tip": "Accept The Man in the Iron Chains from Mason Connery in his cell, backtrack to kill The Questioner for the key, then free Mason for More Valuable than Gold!"
+      },
+      {
+        "id": "alcaz-all-6-turnin-sully",
+        "summary": "Turn in A Bit of Wet Work & The Secret Prison to Sully McCleary in Theramore Graveyard, Dustwallow Marsh (63.4, 42.4)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "63.4, 42.4"
+      },
+      {
+        "id": "alcaz-all-7-turnin-landalock",
+        "summary": "Turn in The Dragon's Journal to Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "zone": "Alterac Mountains",
+        "coordinates": "15.5, 73.7"
+      }
+    ]
+  },
+  {
+    "slug": "forever-alcaz-prison-horde",
+    "title": "Alcaz Prison Quests & Boss Route (Lvl 48–53)",
+    "description": "Horde WoW: Forever Alcaz Prison route covering Archmage Lan'dalock, Brackenwall Village dungeon quests, all 5 bosses, and the exact kill order for Mason Connery's secret quest.",
+    "category": "Custom Dungeons",
+    "faction": "Horde",
+    "levelRange": "48–53",
+    "zones": [
+      "Alterac Mountains",
+      "Dustwallow Marsh"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.5 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "48–53",
+      "faction": "Horde",
+      "startingNpc": "Archmage Lan'dalock & Brackenwall Questgivers",
+      "location": "Dustwallow Marsh — Alcaz Island (75.5, 13.7)",
+      "keyRewards": [
+        "Katerina's Shanker & Cutthroat Chestguard",
+        "Defias Enforcer's Legguards & Shoulderpads",
+        "Zarla's Snack Pouch & Alcaz Operative Insignia"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-alcaz-prison-horde.zip",
+    "addonFileName": "forever-alcaz-prison-horde.zip",
+    "addonFolderName": "ForeverRoutes_forever_alcaz_prison_horde",
+    "tomtomWaypoints": "/way Alterac Mountains 15.5 73.7 Accept The Dragon's Journal (Zarla's Journal from Blazeroar) (Archmage Lan'dalock)\n/way Dustwallow Marsh 36.2 31.4 Accept Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Dustwallow Marsh 75.5 13.7 Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!)\n/way Dustwallow Marsh 75.5 13.7 Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains)\n/way Dustwallow Marsh 36.2 31.4 Turn in Horde Alcaz Prison Quests (Brackenwall Questgiver)\n/way Alterac Mountains 15.5 73.7 Turn in The Dragon's Journal (Archmage Lan'dalock)",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "alcaz-horde-1-landalock",
+        "summary": "Accept The Dragon's Journal (Zarla's Journal from Blazeroar) from Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "zone": "Alterac Mountains",
+        "coordinates": "15.5, 73.7"
+      },
+      {
+        "id": "alcaz-horde-2-brackenwall",
+        "summary": "Accept Horde Alcaz Prison Quests from Brackenwall Questgiver in Brackenwall Village, Dustwallow Marsh (36.2, 31.4)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "36.2, 31.4"
+      },
+      {
+        "id": "alcaz-horde-3-bosses",
+        "summary": "Kill Overseer Wrex, Tidemistress Ca'zass, Katerina & Blazeroar (SKIP The Questioner!) in Alcaz Prison Basement, Dustwallow Marsh (75.5, 13.7)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "75.5, 13.7",
+        "tip": "CRITICAL: Skip The Questioner near the entrance until after talking to prisoner Mason Connery! Loot Ca'zass's Head and Zarla's Journal."
+      },
+      {
+        "id": "alcaz-horde-4-mason-questioner",
+        "summary": "Kill The Questioner Last for Ornate Shackle Key (The Man in the Iron Chains) in Alcaz Prison Entrance Wing, Dustwallow Marsh (75.5, 13.7)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "75.5, 13.7",
+        "tip": "Talk to Mason Connery -> kill The Questioner -> free Mason to unlock the secret follow-up More Valuable than Gold."
+      },
+      {
+        "id": "alcaz-horde-5-turnin-brackenwall",
+        "summary": "Turn in Horde Alcaz Prison Quests to Brackenwall Questgiver in Brackenwall Village, Dustwallow Marsh (36.2, 31.4)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "36.2, 31.4"
+      },
+      {
+        "id": "alcaz-horde-6-turnin-landalock",
+        "summary": "Turn in The Dragon's Journal to Archmage Lan'dalock in Dalaran Crater, Alterac Mountains (15.5, 73.7)",
+        "zone": "Alterac Mountains",
+        "coordinates": "15.5, 73.7"
+      }
+    ]
+  },
+  {
+    "slug": "forever-hall-of-thanes",
+    "title": "Hall of Thanes Dungeon & Quest Route (Lvl 13–18)",
+    "description": "WoW: Forever early-game dungeon route into Hall of Thanes beneath Old Ironforge — exact passage coordinates, quest prep, and boss clearing guide.",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "13–18",
+    "zones": [
+      "Ironforge"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~45 mins",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "13–18",
+      "faction": "Both",
+      "startingNpc": "High Seat / Hall of Explorers Questgivers",
+      "location": "Ironforge — Old Ironforge Descent (43.6, 51.7)",
+      "keyRewards": [
+        "Early Rare Blue Dungeon Upgrades (Lvl 13–18)",
+        "Fast Low-Level Dungeon XP & Crafting Drops"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-hall-of-thanes.zip",
+    "addonFileName": "forever-hall-of-thanes.zip",
+    "addonFolderName": "ForeverRoutes_forever_hall_of_thanes",
+    "tomtomWaypoints": "/way Ironforge 43.6 51.7 Accept Hall of Thanes Dungeon Quests (Ironforge Questgiver)\n/way Ironforge 43.6 51.7 Travel Descend the Left Passage Beside the High Seat into Old Ironforge\n/way Ironforge 43.6 51.7 Clear Hall of Thanes Guardians & Ancient Thane Bosses (Hall of Thanes Bosses)\n/way Ironforge 43.6 51.7 Turn in Completed Hall of Thanes Quests (Ironforge Questgiver)",
+    "waypointCount": 4,
+    "steps": [
+      {
+        "id": "hot-1-pickup",
+        "summary": "Accept Hall of Thanes Dungeon Quests from Ironforge Questgiver in The High Seat, Ironforge (43.6, 51.7)",
+        "zone": "Ironforge",
+        "coordinates": "43.6, 51.7",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "hot-2-enter-old-if",
+        "summary": "Descend the Left Passage Beside the High Seat into Old Ironforge in Old Ironforge Passage, Ironforge (43.6, 51.7)",
+        "zone": "Ironforge",
+        "coordinates": "43.6, 51.7",
+        "tip": "Follow the winding stone ramp past the lava bridge straight to the Hall of Thanes instance portal."
+      },
+      {
+        "id": "hot-3-clear-bosses",
+        "summary": "Clear Hall of Thanes Guardians & Ancient Thane Bosses in Hall of Thanes, Ironforge (43.6, 51.7)",
+        "zone": "Ironforge",
+        "coordinates": "43.6, 51.7",
+        "tip": "Pull dwarven stone constructs cleanly around corners to line-of-sight casters."
+      },
+      {
+        "id": "hot-4-turnin",
+        "summary": "Turn in Completed Hall of Thanes Quests to Ironforge Questgiver in The High Seat, Ironforge (43.6, 51.7)",
+        "zone": "Ironforge",
+        "coordinates": "43.6, 51.7",
+        "factionOnly": "Alliance"
+      }
+    ]
+  },
+  {
+    "slug": "forever-ruins-of-lordaeron",
+    "title": "Ruins of Lordaeron Dungeon & Quest Route (Lvl 15–20)",
+    "description": "WoW: Forever Level 15–20 dungeon walkthrough for Ruins of Lordaeron on the ruined courtyard terrace above Undercity.",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "15–20",
+    "zones": [
+      "Tirisfal Glades"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~45 mins",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "15–20",
+      "faction": "Both",
+      "startingNpc": "Brill & Courtyard Questgivers",
+      "location": "Tirisfal Glades — Ruins of Lordaeron (61.2, 67.4)",
+      "keyRewards": [
+        "Early Level 15–20 Rare Dungeon Gear",
+        "High XP & Undercity-Area Quest Rewards"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-ruins-of-lordaeron.zip",
+    "addonFileName": "forever-ruins-of-lordaeron.zip",
+    "addonFolderName": "ForeverRoutes_forever_ruins_of_lordaeron",
+    "tomtomWaypoints": "/way Tirisfal Glades 60.8 52.0 Accept Ruins of Lordaeron Quests (Brill Questgiver)\n/way Tirisfal Glades 61.2 67.4 Travel Enter Ruins of Lordaeron Instance Portal on the Upper Terrace\n/way Tirisfal Glades 61.2 67.4 Clear Ruins of Lordaeron Wings & Undead Royal Bosses (Ruins of Lordaeron Bosses)\n/way Tirisfal Glades 60.8 52.0 Turn in Completed Ruins of Lordaeron Quests (Brill Questgiver)",
+    "waypointCount": 4,
+    "steps": [
+      {
+        "id": "rol-1-pickup",
+        "summary": "Accept Ruins of Lordaeron Quests from Brill Questgiver in Brill, Tirisfal Glades (60.8, 52.0)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "60.8, 52.0",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "rol-2-enter-portal",
+        "summary": "Enter Ruins of Lordaeron Instance Portal on the Upper Terrace in Ruins of Lordaeron Courtyard, Tirisfal Glades (61.2, 67.4)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "61.2, 67.4",
+        "tip": "Located on the ruined surface courtyards above Undercity — do not take the elevators down into Undercity."
+      },
+      {
+        "id": "rol-3-clear-dungeon",
+        "summary": "Clear Ruins of Lordaeron Wings & Undead Royal Bosses in Ruins of Lordaeron, Tirisfal Glades (61.2, 67.4)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "61.2, 67.4"
+      },
+      {
+        "id": "rol-4-turnin",
+        "summary": "Turn in Completed Ruins of Lordaeron Quests to Brill Questgiver in Brill, Tirisfal Glades (60.8, 52.0)",
+        "zone": "Tirisfal Glades",
+        "coordinates": "60.8, 52.0",
+        "factionOnly": "Horde"
+      }
+    ]
+  },
+  {
+    "slug": "forever-excavation-site-wetlands",
+    "title": "Excavation Site: Wetlands Route (Lvl 24–29)",
+    "description": "WoW: Forever Level 24–29 custom dungeon route for Excavation Site: Wetlands uphill near Thelgen Rock and Whelgar's Excavation Site.",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "24–29",
+    "zones": [
+      "Wetlands"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1 hour",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "24–29",
+      "faction": "Both",
+      "startingNpc": "Whelgar's Excavation Site Questgivers",
+      "location": "Wetlands — Excavation Site Entrance (47.7, 56.2)",
+      "keyRewards": [
+        "Unearthed Barrier & Ancient Cleaver",
+        "Excavated Dagger & Mark of the Marsh",
+        "Thicket Bindings & Abandoned Leggings"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-excavation-site-wetlands.zip",
+    "addonFileName": "forever-excavation-site-wetlands.zip",
+    "addonFolderName": "ForeverRoutes_forever_excavation_site_wetlands",
+    "tomtomWaypoints": "/way Wetlands 38.9 52.2 Accept Excavation Site: Wetlands Quests (Prospector Whelgar)\n/way Wetlands 47.7 56.2 Travel Head Uphill Near Thelgen Rock to Excavation Site: Wetlands Portal\n/way Wetlands 47.7 56.2 Clear Excavation Site: Wetlands Caverns & Dig Bosses (Excavation Site Bosses)\n/way Wetlands 38.9 52.2 Turn in Completed Excavation Site: Wetlands Quests (Prospector Whelgar)",
+    "waypointCount": 4,
+    "steps": [
+      {
+        "id": "esw-1-whelgar",
+        "summary": "Accept Excavation Site: Wetlands Quests from Prospector Whelgar in Whelgar's Excavation Site, Wetlands (38.9, 52.2)",
+        "zone": "Wetlands",
+        "coordinates": "38.9, 52.2",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "esw-2-enter-portal",
+        "summary": "Head Uphill Near Thelgen Rock to Excavation Site: Wetlands Portal in Thelgen Rock Ridge, Wetlands (47.7, 56.2)",
+        "zone": "Wetlands",
+        "coordinates": "47.7, 56.2"
+      },
+      {
+        "id": "esw-3-clear-dungeon",
+        "summary": "Clear Excavation Site: Wetlands Caverns & Dig Bosses in Excavation Site: Wetlands, Wetlands (47.7, 56.2)",
+        "zone": "Wetlands",
+        "coordinates": "47.7, 56.2",
+        "tip": "Watch for BoE/trash drops: Unearthed Barrier, Ancient Cleaver, Excavated Dagger, and Mark of the Marsh."
+      },
+      {
+        "id": "esw-4-turnin",
+        "summary": "Turn in Completed Excavation Site: Wetlands Quests to Prospector Whelgar in Whelgar's Excavation Site, Wetlands (38.9, 52.2)",
+        "zone": "Wetlands",
+        "coordinates": "38.9, 52.2",
+        "factionOnly": "Alliance"
+      }
+    ]
+  },
+  {
+    "slug": "forever-the-drowned-city",
+    "title": "The Drowned City Dungeon & Quest Route (Lvl 35–40)",
+    "description": "WoW: Forever Level 35–40 underwater dungeon route off the Stranglethorn Vale coast covering the Vile Reef cave portal and all 7 bosses.",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "35–40",
+    "zones": [
+      "Stranglethorn Vale"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.25 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "35–40",
+      "faction": "Both",
+      "startingNpc": "Booty Bay / Grom'gol Prep -> Vile Reef Cave",
+      "location": "Stranglethorn Vale — Underwater Cave (21.4, 27.9)",
+      "keyRewards": [
+        "Linken's Boots of Iron",
+        "Sword of Dismemberment & Resurged Axe",
+        "Touch of the Depths & Deathcrawler's Chest"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-the-drowned-city.zip",
+    "addonFileName": "forever-the-drowned-city.zip",
+    "addonFolderName": "ForeverRoutes_forever_the_drowned_city",
+    "tomtomWaypoints": "/way Stranglethorn Vale 27.4 76.8 Talk to Stock Water Breathing / Swim Speed Potions in Booty Bay (Booty Bay Vendors)\n/way Stranglethorn Vale 21.4 27.9 Travel Swim West Past the Vile Reef into the Underwater Cave Portal\n/way Stranglethorn Vale 21.4 27.9 Kill Zul'Alai, Var'Taka, Primeval Elemental & Captain Dreadrise\n/way Stranglethorn Vale 21.4 27.9 Kill Deathless Marrow, Min'loth the Serpent & Gill",
+    "waypointCount": 4,
+    "steps": [
+      {
+        "id": "tdc-1-prep-bootybay",
+        "summary": "Talk to Booty Bay Vendors in Booty Bay, Stranglethorn Vale (27.4, 76.8)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "27.4, 76.8",
+        "optional": true,
+        "tip": "Horde players can stage right out of Grom'gol Base Camp (32.2, 28.8) just east of the reef."
+      },
+      {
+        "id": "tdc-2-underwater-portal",
+        "summary": "Swim West Past the Vile Reef into the Underwater Cave Portal in Sunken Hollow / Vile Reef, Stranglethorn Vale (21.4, 27.9)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "21.4, 27.9",
+        "tip": "Bring a Warlock (Unending Breath), Shaman (Water Breathing), or Elixirs of Water Breathing for the dive."
+      },
+      {
+        "id": "tdc-3-clear-outer-bosses",
+        "summary": "Kill Zul'Alai, Var'Taka, Primeval Elemental & Captain Dreadrise in The Drowned City, Stranglethorn Vale (21.4, 27.9)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "21.4, 27.9"
+      },
+      {
+        "id": "tdc-4-clear-inner-bosses",
+        "summary": "Kill Deathless Marrow, Min'loth the Serpent & Gill in The Drowned City (Deep Sanctum), Stranglethorn Vale (21.4, 27.9)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "21.4, 27.9",
+        "tip": "Watch for Linken's Boots of Iron, Sword of Dismemberment, Resurged Axe, and Touch of the Depths!"
+      }
+    ]
+  },
+  {
+    "slug": "forever-kroldok-stronghold",
+    "title": "Krol'dok Stronghold Dungeon & Quest Route (Lvl 40–45)",
+    "description": "WoW: Forever Level 40–45 custom dungeon route inside the new Riverglades zone covering the fortress cave entrance and all Krol'dok ogre & Twilight's Hammer bosses.",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "40–45",
+    "zones": [
+      "Riverglades"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~1.25 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "40–45",
+      "faction": "Both",
+      "startingNpc": "Riverglades Outpost Questgivers",
+      "location": "Riverglades — Krol'dok Cave Entrance (37.5, 37.2)",
+      "keyRewards": [
+        "Kroog's Backscratcher & Black Horn Necklace",
+        "Supreme Smasher & Shadow-Seer Orb",
+        "Ogre Magi's Mantle & Twilight Enforcer's Legs"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-kroldok-stronghold.zip",
+    "addonFileName": "forever-kroldok-stronghold.zip",
+    "addonFolderName": "ForeverRoutes_forever_kroldok_stronghold",
+    "tomtomWaypoints": "/way Riverglades 37.5 37.2 Travel Enter Krol'dok Stronghold Cave West of the Fortress Gates\n/way Riverglades 37.5 37.2 Kill Slavecrusher Grox, Twilight Commander Zarmok & War Handler Ashka\n/way Riverglades 37.5 37.2 Kill Nar'gurk, Bossman Toof, Kroog & Overlord Mugg",
+    "waypointCount": 3,
+    "steps": [
+      {
+        "id": "kds-1-enter-cave",
+        "summary": "Enter Krol'dok Stronghold Cave West of the Fortress Gates in Krol'dok Stronghold Entrance, Riverglades (37.5, 37.2)",
+        "zone": "Riverglades",
+        "coordinates": "37.5, 37.2",
+        "tip": "Riverglades sits between Badlands, Redridge Mountains, and Swamp of Sorrows; pick up all quests at Level 40+."
+      },
+      {
+        "id": "kds-2-outer-bosses",
+        "summary": "Kill Slavecrusher Grox, Twilight Commander Zarmok & War Handler Ashka in Krol'dok Stronghold (Outer Yard), Riverglades (37.5, 37.2)",
+        "zone": "Riverglades",
+        "coordinates": "37.5, 37.2",
+        "tip": "Crowd-control Twilight casters and gnoll handlers in the open-air courtyard pulls."
+      },
+      {
+        "id": "kds-3-inner-bosses",
+        "summary": "Kill Nar'gurk, Bossman Toof, Kroog & Overlord Mugg in Krol'dok Stronghold (Inner Keep), Riverglades (37.5, 37.2)",
+        "zone": "Riverglades",
+        "coordinates": "37.5, 37.2",
+        "tip": "Watch for Kroog's Backscratcher, Black Horn Necklace, Supreme Smasher, and Shadow-Seer Orb!"
+      }
+    ]
+  },
+  {
+    "slug": "forever-blackmaw-hold-shapers-terrace",
+    "title": "Blackmaw Hold & Shaper's Terrace Endgame Route (Lvl 55–60)",
+    "description": "WoW: Forever Level 55–60 endgame custom dungeon route covering Blackmaw Hold in northern Azshara and Shaper's Terrace in Un'Goro Crater (including Power Crystal boss consoles & Blueprint drops).",
+    "category": "Custom Dungeons",
+    "faction": "Both",
+    "levelRange": "55–60",
+    "zones": [
+      "Azshara",
+      "Ironforge",
+      "Mulgore",
+      "Un'Goro Crater"
+    ],
+    "classes": [
+      "All"
+    ],
+    "estimatedTime": "~2.5 hours (Both Dungeons)",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "55–60",
+      "faction": "Both",
+      "startingNpc": "Curator Thorius (IF) / Mayena Earthseeker (Mulgore)",
+      "location": "Northern Azshara (42.5, 21.0) & Un'Goro Crater (56.5, 12.5)",
+      "keyRewards": [
+        "Flameslash Crescent, Bleak Eye Shoulderplates & Blackmaw Chain Belt",
+        "Heartflame Gauntlets (Cinder & Vitrix)",
+        "Blueprint: Arcane Forge (Nanaya)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/forever-blackmaw-hold-shapers-terrace.zip",
+    "addonFileName": "forever-blackmaw-hold-shapers-terrace.zip",
+    "addonFolderName": "ForeverRoutes_forever_blackmaw_hold_shapers_terrace",
+    "tomtomWaypoints": "/way Azshara 42.5 21.0 Kill Impaan the Imprisoner, Bonesnout the Unbroken & Elder Shaman Bloodmane\n/way Azshara 42.5 21.0 Kill Blackmaw Behemoth, Unbound Spirit & Varrox Bleakhoof\n/way Ironforge 71.6 16.0 Accept Shaper's Terrace Dungeon Quests (Alliance) (Curator Thorius)\n/way Mulgore 47.0 57.0 Accept Shaper's Terrace Dungeon Quests (Horde) (Mayena Earthseeker)\n/way Un'Goro Crater 56.5 12.5 Kill Cinder, Vitrix & Nanaya (Bring Un'Goro Power Crystals for Consoles)",
+    "waypointCount": 5,
+    "steps": [
+      {
+        "id": "bmst-1-blackmaw-outer",
+        "summary": "Kill Impaan the Imprisoner, Bonesnout the Unbroken & Elder Shaman Bloodmane in Blackmaw Hold (Northern Azshara), Azshara (42.5, 21.0)",
+        "zone": "Azshara",
+        "coordinates": "42.5, 21.0",
+        "tip": "Watch for Flameslash Crescent, Impish Chain Hood, and Veilpiercer Girdle."
+      },
+      {
+        "id": "bmst-2-blackmaw-final",
+        "summary": "Kill Blackmaw Behemoth, Unbound Spirit & Varrox Bleakhoof in Blackmaw Hold (Inner Sanctum), Azshara (42.5, 21.0)",
+        "zone": "Azshara",
+        "coordinates": "42.5, 21.0",
+        "tip": "Watch for Blackmaw Chain Belt, Burnished Pridescales, and Bleak Eye Shoulderplates."
+      },
+      {
+        "id": "bmst-3-shaper-alliance",
+        "summary": "Accept Shaper's Terrace Dungeon Quests (Alliance) from Curator Thorius in Hall of Explorers, Ironforge (71.6, 16.0)",
+        "zone": "Ironforge",
+        "coordinates": "71.6, 16.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "bmst-4-shaper-horde",
+        "summary": "Accept Shaper's Terrace Dungeon Quests (Horde) from Mayena Earthseeker in Skywatcher Plateau, Mulgore (47.0, 57.0)",
+        "zone": "Mulgore",
+        "coordinates": "47.0, 57.0",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "bmst-5-shaper-terrace",
+        "summary": "Kill Cinder, Vitrix & Nanaya (Bring Un'Goro Power Crystals for Consoles) in Shaper's Terrace (Northern Crystal Pylon), Un'Goro Crater (56.5, 12.5)",
+        "zone": "Un'Goro Crater",
+        "coordinates": "56.5, 12.5",
+        "tip": "Bring Red, Blue, Yellow, and Green Un'Goro Power Crystals to activate optional boss consoles; Nanaya drops Blueprint: Arcane Forge and Cinder/Vitrix drop Heartflame Gauntlets!"
+      }
+    ]
   }
 ];
 

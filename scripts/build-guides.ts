@@ -41,6 +41,7 @@ const ZONE_CONTINENT: Record<string, Continent> = {
   Ironforge: "EK",
   "Loch Modan": "EK",
   "Redridge Mountains": "EK",
+  Riverglades: "EK",
   "Searing Gorge": "EK",
   "Silverpine Forest": "EK",
   "Stormwind City": "EK",
