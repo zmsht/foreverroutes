@@ -490,6 +490,951 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Fastest pre-raid 16-slot quiver/ammo pouch shortcut inside BRD."
       }
     ]
+  },
+  {
+    "slug": "warrior-whirlwind-weapon",
+    "title": "Warrior: Whirlwind Weapon & Berserker Stance (Lvl 30–35)",
+    "description": "Complete Level 30–35 Warrior chain unlocking Berserker Stance on Fray Island and forging your iconic Whirlwind Axe, Sword, or Hammer from Cyclonian in Alterac Mountains.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "30–35",
+    "zones": [
+      "The Barrens",
+      "Alterac Mountains",
+      "Stranglethorn Vale",
+      "Arathi Highlands"
+    ],
+    "classes": [
+      "Warrior"
+    ],
+    "estimatedTime": "~2 hours",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "30–35",
+      "faction": "Both",
+      "startingNpc": "Klannoc Macleod (Fray Island)",
+      "location": "The Barrens — Fray Island (68.6, 49.2)",
+      "keyRewards": [
+        "Berserker Stance + Intercept",
+        "Whirlwind Axe (Recommended 2H)",
+        "Whirlwind Sword / Whirlwind Warhammer"
+      ]
+    },
+    "addonDownloadUrl": "/addons/warrior-whirlwind-weapon.zip",
+    "addonFileName": "warrior-whirlwind-weapon.zip",
+    "addonFolderName": "ForeverRoutes_warrior_whirlwind_weapon",
+    "tomtomWaypoints": "/way The Barrens 68.6 49.2 Accept The Affray (Klannoc Macleod)\n/way The Barrens 68.6 49.2 Kill Challengers & Big Will in the Ring\n/way The Barrens 68.6 49.2 Turn in The Affray (Unlocks Berserker Stance) / Accept The Windwatcher (Klannoc Macleod)\n/way Alterac Mountains 80.5 66.8 Turn in The Windwatcher / Accept Cyclonian (Bath'rah the Windwatcher)\n/way Stranglethorn Vale 32.5 16.5 Loot 30 Bloodscalp Tusks (Bloodscalp Troll)\n/way Arathi Highlands 52.0 50.8 Loot 8 Burning Charms (Burning Exile)\n/way Arathi Highlands 66.8 29.8 Loot 8 Thundering Charms (Thundering Exile)\n/way Arathi Highlands 25.5 30.2 Loot 8 Cresting Charms (Cresting Exile)\n/way Alterac Mountains 80.5 66.8 Turn in Cyclonian / Accept The Summoning (Bath'rah the Windwatcher)\n/way Alterac Mountains 80.6 62.6 Kill Cyclonian for Whirlwind Heart\n/way Alterac Mountains 80.5 66.8 Turn in The Summoning & Whirlwind Weapon (Bath'rah the Windwatcher)",
+    "waypointCount": 11,
+    "steps": [
+      {
+        "id": "war-1-islander",
+        "summary": "Accept The Affray from Klannoc Macleod in Fray Island, The Barrens (68.6, 49.2)",
+        "zone": "The Barrens",
+        "coordinates": "68.6, 49.2",
+        "tip": "Pick up The Islander (1718) from any capital Warrior Trainer first if you want the breadcrumb XP."
+      },
+      {
+        "id": "war-2-affray-ring",
+        "summary": "Kill Challengers & Big Will in the Ring in Fray Island, The Barrens (68.6, 49.2)",
+        "zone": "The Barrens",
+        "coordinates": "68.6, 49.2",
+        "tip": "Stay inside the ring circle and bandage between waves to avoid resetting the event."
+      },
+      {
+        "id": "war-3-berserker-turnin",
+        "summary": "Turn in The Affray (Unlocks Berserker Stance) & Accept The Windwatcher at Klannoc Macleod in Fray Island, The Barrens (68.6, 49.2)",
+        "zone": "The Barrens",
+        "coordinates": "68.6, 49.2"
+      },
+      {
+        "id": "war-4-windwatcher",
+        "summary": "Turn in The Windwatcher & Accept Cyclonian at Bath'rah the Windwatcher in Eastern Riverbank, Alterac Mountains (80.5, 66.8)",
+        "zone": "Alterac Mountains",
+        "coordinates": "80.5, 66.8",
+        "tip": "Buy 8x Liferoot from the Auction House beforehand to skip manual river herbalism."
+      },
+      {
+        "id": "war-5-bloodscalp-tusks",
+        "summary": "Loot 30 Bloodscalp Tusks from Bloodscalp Troll in Bal'lal Ruins, Stranglethorn Vale (32.5, 16.5)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "32.5, 16.5"
+      },
+      {
+        "id": "war-6-burning-charms",
+        "summary": "Loot 8 Burning Charms from Burning Exile in Circle of Outer Binding, Arathi Highlands (52.0, 50.8)",
+        "zone": "Arathi Highlands",
+        "coordinates": "52.0, 50.8",
+        "tip": "All three Elemental Charms are tradable on the Auction House if you want to skip farming Lv 38–39 elementals."
+      },
+      {
+        "id": "war-7-thundering-charms",
+        "summary": "Loot 8 Thundering Charms from Thundering Exile in Circle of Inner Binding, Arathi Highlands (66.8, 29.8)",
+        "zone": "Arathi Highlands",
+        "coordinates": "66.8, 29.8"
+      },
+      {
+        "id": "war-8-cresting-charms",
+        "summary": "Loot 8 Cresting Charms from Cresting Exile in Circle of West Binding, Arathi Highlands (25.5, 30.2)",
+        "zone": "Arathi Highlands",
+        "coordinates": "25.5, 30.2"
+      },
+      {
+        "id": "war-9-summon-cyclonian",
+        "summary": "Turn in Cyclonian & Accept The Summoning at Bath'rah the Windwatcher in Eastern Riverbank, Alterac Mountains (80.5, 66.8)",
+        "zone": "Alterac Mountains",
+        "coordinates": "80.5, 66.8"
+      },
+      {
+        "id": "war-10-kill-cyclonian",
+        "summary": "Kill Cyclonian for Whirlwind Heart in Summoning Circle, Alterac Mountains (80.6, 62.6)",
+        "zone": "Alterac Mountains",
+        "coordinates": "80.6, 62.6",
+        "tip": "Cyclonian is Lv 40 Elite — bring a healer/friend at Lv 30 or kite across the river with Hamstring + throwing weapons."
+      },
+      {
+        "id": "war-11-whirlwind-reward",
+        "summary": "Turn in The Summoning & Whirlwind Weapon to Bath'rah the Windwatcher in Eastern Riverbank, Alterac Mountains (80.5, 66.8)",
+        "zone": "Alterac Mountains",
+        "coordinates": "80.5, 66.8",
+        "tip": "Pick Whirlwind Axe (3.6 speed) for maximum Mortal Strike & Cleave scaling through Lv 50."
+      }
+    ]
+  },
+  {
+    "slug": "paladin-warhorse-mount",
+    "title": "Paladin: Summon Warhorse Mount Chain (Lvl 40)",
+    "description": "Fast Level 40 Alliance Paladin questline in Stormwind Cathedral of Light to unlock your free 60% Summon Warhorse mount spell.",
+    "category": "Class Quests",
+    "faction": "Alliance",
+    "levelRange": "40",
+    "zones": [
+      "Ironforge",
+      "Stormwind City"
+    ],
+    "classes": [
+      "Paladin"
+    ],
+    "estimatedTime": "~10 mins",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "40",
+      "faction": "Alliance",
+      "startingNpc": "Brandur Ironhammer / Duthorian Rall",
+      "location": "Stormwind City — Cathedral of Light (39.8, 29.9)",
+      "keyRewards": [
+        "Summon Warhorse (Free 60% Mount)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/paladin-warhorse-mount.zip",
+    "addonFileName": "paladin-warhorse-mount.zip",
+    "addonFolderName": "ForeverRoutes_paladin_warhorse_mount",
+    "tomtomWaypoints": "/way Ironforge 23.1 6.1 Accept The Tome of Nobility (Breadcrumb) (Brandur Ironhammer)\n/way Stormwind City 39.8 29.9 Accept The Tome of Nobility (Duthorian Rall)\n/way Stormwind City 37.2 33.0 Turn in The Tome of Nobility (Learn Summon Warhorse) (Lord Grayson Shadowbreaker)",
+    "waypointCount": 3,
+    "steps": [
+      {
+        "id": "pal40-1-ironforge-breadcrumb",
+        "summary": "Accept The Tome of Nobility (Breadcrumb) from Brandur Ironhammer in Hall of Mysteries, Ironforge (23.1, 6.1)",
+        "zone": "Ironforge",
+        "coordinates": "23.1, 6.1",
+        "optional": true,
+        "tip": "Skip straight to Duthorian Rall in Stormwind if you are already in Stormwind City."
+      },
+      {
+        "id": "pal40-2-duthorian-rall",
+        "summary": "Accept The Tome of Nobility from Duthorian Rall in Cathedral of Light, Stormwind City (39.8, 29.9)",
+        "zone": "Stormwind City",
+        "coordinates": "39.8, 29.9"
+      },
+      {
+        "id": "pal40-3-grayson-shadowbreaker",
+        "summary": "Turn in The Tome of Nobility (Learn Summon Warhorse) to Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
+        "zone": "Stormwind City",
+        "coordinates": "37.2, 33.0",
+        "tip": "Costs zero gold and grants Summon Warhorse immediately — no riding skill purchase needed."
+      }
+    ]
+  },
+  {
+    "slug": "paladin-charger-epic-mount",
+    "title": "Paladin: Charger Epic Mount Chain (Lvl 60)",
+    "description": "Full Level 60 Alliance Paladin epic mount route from Stormwind Cathedral through Terrordale, Stratholme, Dire Maul West, and Scholomance to summon Death Knight Darkreaver and unlock Summon Charger.",
+    "category": "Class Quests",
+    "faction": "Alliance",
+    "levelRange": "60",
+    "zones": [
+      "Stormwind City",
+      "Ironforge",
+      "Eastern Plaguelands",
+      "Western Plaguelands",
+      "Feralas",
+      "Hillsbrad Foothills"
+    ],
+    "classes": [
+      "Paladin"
+    ],
+    "estimatedTime": "~4 hours + Dungeons",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Alliance",
+      "startingNpc": "Lord Grayson Shadowbreaker",
+      "location": "Stormwind City — Cathedral of Light (37.2, 33.0)",
+      "keyRewards": [
+        "Summon Charger (100% Epic Mount)",
+        "Blessed Arcanite Barding Event"
+      ]
+    },
+    "addonDownloadUrl": "/addons/paladin-charger-epic-mount.zip",
+    "addonFileName": "paladin-charger-epic-mount.zip",
+    "addonFolderName": "ForeverRoutes_paladin_charger_epic_mount",
+    "tomtomWaypoints": "/way Stormwind City 37.2 33.0 Accept Emphasis on Sacrifice (Lord Grayson Shadowbreaker)\n/way Ironforge 25.0 9.6 Turn in Emphasis on Sacrifice (Buy Exorcism Censer - 150g) / Accept To Show Due Judgment (High Priest Rohan)\n/way Eastern Plaguelands 15.5 32.8 Kill 25 Terrordale Spirits with Exorcism Censer\n/way Eastern Plaguelands 30.8 14.4 Loot 5 Stratholme Holy Water (Stratholme Supply Crate)\n/way Stormwind City 51.8 12.1 Turn in Collection of Goods (6 Arcanite, 40 Runecloth, 10 Arthas' Tears, 5 Holy Water) (Grimand Elmore)\n/way Western Plaguelands 42.9 84.5 Loot 20 Enriched Manna Biscuit (Argent Dawn Quartermaster) (Quartermaster Miranda Breechlock)\n/way Hillsbrad Foothills 52.2 55.4 Accept Manna-Enriched Horse Feed (50g) (Merideth Carlson)\n/way Feralas 59.0 44.0 Complete The Ancient Equine Spirit (Bless Arcanite Barding)\n/way Stormwind City 37.2 33.0 Turn in The Divination Scryer (Azerothian + Pristine Black Diamond) / Accept Judgment and Redemption (Lord Grayson Shadowbreaker)\n/way Western Plaguelands 69.4 72.9 Kill Death Knight Darkreaver & Redeem Charger's Spirit",
+    "waypointCount": 10,
+    "steps": [
+      {
+        "id": "pal60-1-emphasis-sacrifice",
+        "summary": "Accept Emphasis on Sacrifice from Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
+        "zone": "Stormwind City",
+        "coordinates": "37.2, 33.0",
+        "tip": "Prep mats ahead: 350g cash, 6x Arcanite Bar, 40x Runecloth, 10x Arthas' Tears, 1x Azerothian Diamond, 1x Pristine Black Diamond."
+      },
+      {
+        "id": "pal60-2-high-priest-rohan",
+        "summary": "Turn in Emphasis on Sacrifice (Buy Exorcism Censer — 150g) & Accept To Show Due Judgment at High Priest Rohan in Hall of Mysteries, Ironforge (25.0, 9.6)",
+        "zone": "Ironforge",
+        "coordinates": "25.0, 9.6"
+      },
+      {
+        "id": "pal60-3-exorcising-terrordale",
+        "summary": "Kill 25 Terrordale Spirits with Exorcism Censer in Terrordale, Eastern Plaguelands (15.5, 32.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "15.5, 32.8",
+        "tip": "Turn in 7639 to Grayson first to receive Exorcising Terrordale (7640); use Exorcism & Holy Wrath on cooldown."
+      },
+      {
+        "id": "pal60-4-stratholme-holy-water",
+        "summary": "Loot 5 Stratholme Holy Water from Stratholme Supply Crate in Stratholme, Eastern Plaguelands (30.8, 14.4)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "30.8, 14.4"
+      },
+      {
+        "id": "pal60-5-grimand-elmore",
+        "summary": "Turn in Collection of Goods (6 Arcanite, 40 Runecloth, 10 Arthas' Tears, 5 Holy Water) to Grimand Elmore in Dwarven District, Stormwind City (51.8, 12.1)",
+        "zone": "Stormwind City",
+        "coordinates": "51.8, 12.1"
+      },
+      {
+        "id": "pal60-6-manna-biscuits",
+        "summary": "Loot 20 Enriched Manna Biscuit (Argent Dawn Quartermaster) from Quartermaster Miranda Breechlock in Chillwind Camp, Western Plaguelands (42.9, 84.5)",
+        "zone": "Western Plaguelands",
+        "coordinates": "42.9, 84.5",
+        "tip": "Requires Friendly with Argent Dawn (or buy Enriched Manna Biscuits from another player)."
+      },
+      {
+        "id": "pal60-7-manna-horse-feed",
+        "summary": "Accept Manna-Enriched Horse Feed (50g) from Merideth Carlson in Southshore, Hillsbrad Foothills (52.2, 55.4)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "52.2, 55.4"
+      },
+      {
+        "id": "pal60-8-dmw-equine-spirit",
+        "summary": "Complete The Ancient Equine Spirit (Bless Arcanite Barding) (Ancient Equine Spirit) in Dire Maul West, Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0",
+        "tip": "Defeat Tendris Warpwood to spawn the Ancient Equine Spirit and turn in your Arcanite Barding + Horse Feed."
+      },
+      {
+        "id": "pal60-9-divination-scryer",
+        "summary": "Turn in The Divination Scryer (Azerothian + Pristine Black Diamond) & Accept Judgment and Redemption at Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
+        "zone": "Stormwind City",
+        "coordinates": "37.2, 33.0"
+      },
+      {
+        "id": "pal60-10-scholomance-darkreaver",
+        "summary": "Kill Death Knight Darkreaver & Redeem Charger's Spirit in Scholomance (Rattlegore Room), Western Plaguelands (69.4, 72.9)",
+        "zone": "Western Plaguelands",
+        "coordinates": "69.4, 72.9",
+        "tip": "Judge Seal of Wisdom/Justice/Light/Righteousness matching each wave's Aspect to stun and burst them fast!"
+      }
+    ]
+  },
+  {
+    "slug": "warlock-felsteed-mount",
+    "title": "Warlock: Summon Felsteed Mount Chain (Lvl 40)",
+    "description": "Quick Level 40 Warlock route for both factions to speak with your capital trainer and Strahad Farsan in Ratchet to unlock the free 60% Summon Felsteed mount.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "40",
+    "zones": [
+      "Stormwind City",
+      "Orgrimmar",
+      "Undercity",
+      "The Barrens"
+    ],
+    "classes": [
+      "Warlock"
+    ],
+    "estimatedTime": "~15 mins",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "40",
+      "faction": "Both",
+      "startingNpc": "Capital Warlock Trainer -> Strahad Farsan",
+      "location": "The Barrens — Ratchet (62.6, 35.5)",
+      "keyRewards": [
+        "Summon Felsteed (Free 60% Mount)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/warlock-felsteed-mount.zip",
+    "addonFileName": "warlock-felsteed-mount.zip",
+    "addonFolderName": "ForeverRoutes_warlock_felsteed_mount",
+    "tomtomWaypoints": "/way Stormwind City 25.4 78.2 Accept Summon Felsteed (Breadcrumb) (Demisette Cloyce)\n/way Orgrimmar 48.5 45.3 Accept Summon Felsteed (Breadcrumb) (Zevrost)\n/way The Barrens 62.6 35.5 Turn in Summon Felsteed (Learn Free 60% Mount) (Strahad Farsan)",
+    "waypointCount": 3,
+    "steps": [
+      {
+        "id": "lock40-1-sw-trainer",
+        "summary": "Accept Summon Felsteed (Breadcrumb) from Demisette Cloyce in The Slaughtered Lamb, Stormwind City (25.4, 78.2)",
+        "zone": "Stormwind City",
+        "coordinates": "25.4, 78.2",
+        "optional": true,
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "lock40-2-org-trainer",
+        "summary": "Accept Summon Felsteed (Breadcrumb) from Zevrost in Cleft of Shadow, Orgrimmar (48.5, 45.3)",
+        "zone": "Orgrimmar",
+        "coordinates": "48.5, 45.3",
+        "optional": true,
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "lock40-3-strahad-farsan",
+        "summary": "Turn in Summon Felsteed (Learn Free 60% Mount) to Strahad Farsan in Ratchet, The Barrens (62.6, 35.5)",
+        "zone": "The Barrens",
+        "coordinates": "62.6, 35.5",
+        "tip": "Strahad grants Summon Felsteed immediately after speaking to him — no gold or riding skill required."
+      }
+    ]
+  },
+  {
+    "slug": "warlock-dreadsteed-epic-mount",
+    "title": "Warlock: Xorothian Dreadsteed Epic Mount Chain (Lvl 60)",
+    "description": "Complete Level 60 Warlock epic mount questline through Burning Steppes, Winterspring, Jaedenar, Scholomance, and Dire Maul West to defeat Lord Hel'nurath and unlock Summon Dreadsteed.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Burning Steppes",
+      "Winterspring",
+      "Felwood",
+      "Western Plaguelands",
+      "Feralas"
+    ],
+    "classes": [
+      "Warlock"
+    ],
+    "estimatedTime": "~4.5 hours + Dungeons",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Mor'zul Bloodbringer & Gorzeeki Wildeyes",
+      "location": "Burning Steppes — Altar of Storms (12.6, 31.6)",
+      "keyRewards": [
+        "Summon Dreadsteed (100% Epic Mount)",
+        "Reusable Ritual Items (Can Help Other Warlocks)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/warlock-dreadsteed-epic-mount.zip",
+    "addonFileName": "warlock-dreadsteed-epic-mount.zip",
+    "addonFolderName": "ForeverRoutes_warlock_dreadsteed_epic_mount",
+    "tomtomWaypoints": "/way Burning Steppes 12.6 31.6 Accept Rage of Blood (Mor'zul Bloodbringer)\n/way Winterspring 63.5 59.5 Loot 30 Raging Beast's Blood (Raging Owlbeast)\n/way Burning Steppes 12.5 31.6 Turn in Rage of Blood & Wildeyes (Buy Shadowy Potion - 6g) / Accept Lord Banehollow (Gorzeeki Wildeyes)\n/way Felwood 35.4 58.6 Turn in Lord Banehollow (Drink Shadowy Potion to stay neutral) / Accept Ulathek the Traitor\n/way Felwood 38.6 55.8 Kill Ulathek for Ulathek's Heart\n/way Felwood 36.4 57.6 Loot Xorothian Stardust (Buy for 150g after turning in 7624) (Ur'dan)\n/way Burning Steppes 12.5 31.6 Turn in Xorothian Stardust + Bell / Wheel / Candle / Arcanite Quests / Accept Imp Delivery (Gorzeeki Wildeyes)\n/way Western Plaguelands 69.4 72.9 Complete Imp Delivery (Release J'eevee in Alchemy Lab) (J'eevee's Jar)\n/way Burning Steppes 12.5 31.6 Turn in Imp Delivery & Buy Xorothian Glyphs (150g) + Black Lodestone (50g) / Accept Dreadsteed of Xoroth (Gorzeeki Wildeyes)\n/way Feralas 59.0 44.0 Kill Lord Hel'nurath & Speak to Dreadsteed Spirit",
+    "waypointCount": 10,
+    "steps": [
+      {
+        "id": "lock60-1-morzul-start",
+        "summary": "Accept Rage of Blood from Mor'zul Bloodbringer in Altar of Storms, Burning Steppes (12.6, 31.6)",
+        "zone": "Burning Steppes",
+        "coordinates": "12.6, 31.6",
+        "tip": "Prep mats ahead: ~406g cash, 3x Arcanite Bar, 6x Large Brilliant Shard, 25x Dark Iron Ore, 3x Black Dragonscale, 2x Elixir of Shadow Power."
+      },
+      {
+        "id": "lock60-2-raging-beasts",
+        "summary": "Loot 30 Raging Beast's Blood from Raging Owlbeast in Owl Wing Thicket, Winterspring (63.5, 59.5)",
+        "zone": "Winterspring",
+        "coordinates": "63.5, 59.5"
+      },
+      {
+        "id": "lock60-3-wildeyes-potion",
+        "summary": "Turn in Rage of Blood & Wildeyes (Buy Shadowy Potion — 6g) & Accept Lord Banehollow at Gorzeeki Wildeyes in Altar of Storms, Burning Steppes (12.5, 31.6)",
+        "zone": "Burning Steppes",
+        "coordinates": "12.5, 31.6"
+      },
+      {
+        "id": "lock60-4-lord-banehollow",
+        "summary": "Turn in Lord Banehollow (Drink Shadowy Potion to stay neutral) & Accept Ulathek the Traitor at Lord Banehollow in Shadow Hold, Jaedenar, Felwood (35.4, 58.6)",
+        "zone": "Felwood",
+        "coordinates": "35.4, 58.6"
+      },
+      {
+        "id": "lock60-5-ulathek",
+        "summary": "Kill Ulathek for Ulathek's Heart in Shadow Hold, Jaedenar, Felwood (38.6, 55.8)",
+        "zone": "Felwood",
+        "coordinates": "38.6, 55.8"
+      },
+      {
+        "id": "lock60-6-xorothian-stardust",
+        "summary": "Loot Xorothian Stardust (Buy for 150g after turning in 7624) from Ur'dan in Shadow Hold, Jaedenar, Felwood (36.4, 57.6)",
+        "zone": "Felwood",
+        "coordinates": "36.4, 57.6"
+      },
+      {
+        "id": "lock60-7-ritual-mats",
+        "summary": "Turn in Xorothian Stardust + Bell / Wheel / Candle / Arcanite Quests & Accept Imp Delivery at Gorzeeki Wildeyes in Altar of Storms, Burning Steppes (12.5, 31.6)",
+        "zone": "Burning Steppes",
+        "coordinates": "12.5, 31.6",
+        "tip": "Turn in Elixir of Shadow Power (x2), Large Brilliant Shards (x6), Dark Iron Ore (x25), Black Dragonscales (x3), and Arcanite Bars (x3)."
+      },
+      {
+        "id": "lock60-8-scholomance-imp",
+        "summary": "Complete Imp Delivery (Release J'eevee in Alchemy Lab) (J'eevee's Jar) in Scholomance (Ras Frostwhisper Room), Western Plaguelands (69.4, 72.9)",
+        "zone": "Western Plaguelands",
+        "coordinates": "69.4, 72.9"
+      },
+      {
+        "id": "lock60-9-buy-glyphs",
+        "summary": "Turn in Imp Delivery & Buy Xorothian Glyphs (150g) + Black Lodestone (50g) & Accept Dreadsteed of Xoroth at Gorzeeki Wildeyes in Altar of Storms, Burning Steppes (12.5, 31.6)",
+        "zone": "Burning Steppes",
+        "coordinates": "12.5, 31.6",
+        "tip": "Save 250g if another Warlock who already owns the Bell, Wheel, and Candle joins your Dire Maul West run."
+      },
+      {
+        "id": "lock60-10-dmw-helnurath",
+        "summary": "Kill Lord Hel'nurath & Speak to Dreadsteed Spirit in Dire Maul West (Immol'thar's Prison), Feralas (59.0, 44.0)",
+        "zone": "Feralas",
+        "coordinates": "59.0, 44.0",
+        "tip": "Banish/Enslave demon adds, keep Bell/Wheel/Candle repaired with Soul Shards, then burst Lord Hel'nurath!"
+      }
+    ]
+  },
+  {
+    "slug": "hunter-rhokdelar-quest",
+    "title": "Hunter: Ancient Sinew / Rhok'delar Quest Chain (Lvl 60)",
+    "description": "Complete Level 60 Hunter epic bow & staff walkthrough covering Molten Core's Ancient Petrified Leaf, all 4 solo Burning Legion demon duels, Onyxia's Mature Black Dragon Sinew, and the optional 18-slot quiver.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Burning Steppes",
+      "Felwood",
+      "Silithus",
+      "Winterspring",
+      "Un'Goro Crater",
+      "Dustwallow Marsh",
+      "Azshara"
+    ],
+    "classes": [
+      "Hunter"
+    ],
+    "estimatedTime": "~3 hours + Raid Drops",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Vartrus, Stoma & Hastat the Ancients",
+      "location": "Felwood — Irontree Woods (47.2, 24.4)",
+      "keyRewards": [
+        "Rhok'delar, Longbow of the Ancient Keepers",
+        "Lok'delar, Stave of the Ancient Keepers",
+        "Ancient Sinew Wrapped Lamina (18-Slot Quiver)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/hunter-rhokdelar-quest.zip",
+    "addonFileName": "hunter-rhokdelar-quest.zip",
+    "addonFolderName": "ForeverRoutes_hunter_rhokdelar_quest",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Loot Ancient Petrified Leaf (Cache of the Firelord)\n/way Felwood 47.2 24.4 Turn in The Ancient Leaf / Accept Stave of the Ancients (Vartrus the Ancient)\n/way Silithus 47.0 77.0 Kill Solenor the Slayer (Solo Demon 1/4)\n/way Winterspring 61.0 27.0 Kill Artorius the Doombringer (Solo Demon 2/4)\n/way Un'Goro Crater 45.0 79.0 Kill Simone the Seductress (Solo Demon 3/4)\n/way Burning Steppes 26.0 56.0 Kill Klinfran the Crazed (Solo Demon 4/4)\n/way Dustwallow Marsh 52.6 76.8 Loot Mature Black Dragon Sinew (Onyxia)\n/way Azshara 56.0 81.0 Loot Mature Blue Dragon Sinew (Optional 18-Slot Quiver) (Azuregos)\n/way Felwood 47.2 24.4 Turn in Stave of the Ancients & A Proper String (Rhok'delar + Lok'delar) (Stoma the Ancient)",
+    "waypointCount": 9,
+    "steps": [
+      {
+        "id": "hunt-1-mc-leaf",
+        "summary": "Loot Ancient Petrified Leaf from Cache of the Firelord in Molten Core, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "hunt-2-felwood-ancients",
+        "summary": "Turn in The Ancient Leaf & Accept Stave of the Ancients at Vartrus the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
+        "zone": "Felwood",
+        "coordinates": "47.2, 24.4",
+        "tip": "Also accept A Proper String (7635) from Stoma and Ancient Sinew Wrapped Lamina (7634) from Vartrus."
+      },
+      {
+        "id": "hunt-3-solenor",
+        "summary": "Kill Solenor the Slayer (Solo Demon 1/4) in Southwestern Dunes, Silithus (47.0, 77.0)",
+        "zone": "Silithus",
+        "coordinates": "47.0, 77.0",
+        "tip": "Must be solo with no pet/party interference; use Wing Clip to root him and Aspect of the Wild against beetle swarms."
+      },
+      {
+        "id": "hunt-4-artorius",
+        "summary": "Kill Artorius the Doombringer (Solo Demon 2/4) in Frostwhisper Gorge Road, Winterspring (61.0, 27.0)",
+        "zone": "Winterspring",
+        "coordinates": "61.0, 27.0",
+        "tip": "Pure max-range kiting (stay >30 yds to dodge Demonic Doom) using Serpent Sting & Concussive Shot."
+      },
+      {
+        "id": "hunt-5-simone",
+        "summary": "Kill Simone the Seductress (Solo Demon 3/4) in Southern Crater, Un'Goro Crater (45.0, 79.0)",
+        "zone": "Un'Goro Crater",
+        "coordinates": "45.0, 79.0",
+        "tip": "Chain Freezing Trap on Precious the Felhound and keep Viper Sting up on Simone to silence her lightning."
+      },
+      {
+        "id": "hunt-6-klinfran",
+        "summary": "Kill Klinfran the Crazed (Solo Demon 4/4) in Western Road, Burning Steppes (26.0, 56.0)",
+        "zone": "Burning Steppes",
+        "coordinates": "26.0, 56.0",
+        "tip": "Scorpid Sting immediately strips his Enrage; alternate melee Wing Clip and ranged shots."
+      },
+      {
+        "id": "hunt-7-onyxia-sinew",
+        "summary": "Loot Mature Black Dragon Sinew from Onyxia in Onyxia's Lair, Dustwallow Marsh (52.6, 76.8)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "52.6, 76.8"
+      },
+      {
+        "id": "hunt-8-blue-sinew",
+        "summary": "Loot Mature Blue Dragon Sinew (Optional 18-Slot Quiver) from Azuregos in Southern Coast, Azshara (56.0, 81.0)",
+        "zone": "Azshara",
+        "coordinates": "56.0, 81.0",
+        "optional": true,
+        "tip": "Alternatively farm elite blue dragonkin in Mazthoril, Winterspring (55.0, 51.0)."
+      },
+      {
+        "id": "hunt-9-turnin-rhokdelar",
+        "summary": "Turn in Stave of the Ancients & A Proper String (Rhok'delar + Lok'delar) to Stoma the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
+        "zone": "Felwood",
+        "coordinates": "47.2, 24.4"
+      }
+    ]
+  },
+  {
+    "slug": "priest-benediction-quest",
+    "title": "Priest: Eye of Divinity / Benediction Quest Chain (Lvl 60)",
+    "description": "Complete Level 60 Priest epic staff route from Molten Core's Eye of Divinity and Eye of Shadow through Eris Havenfire's solo Stratholme peasant healing event to forge Benediction / Anathema.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "60",
+    "zones": [
+      "Burning Steppes",
+      "Blasted Lands",
+      "Winterspring",
+      "Eastern Plaguelands"
+    ],
+    "classes": [
+      "Priest"
+    ],
+    "estimatedTime": "~1.5 hours + Raid Drop",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "60",
+      "faction": "Both",
+      "startingNpc": "Eris Havenfire (Visible with Eye of Divinity Equipped)",
+      "location": "Eastern Plaguelands — Northern Ridge (23.6, 18.8)",
+      "keyRewards": [
+        "Benediction (Iconic Epic Healing Staff)",
+        "Anathema (Shadow DPS Form)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/priest-benediction-quest.zip",
+    "addonFileName": "priest-benediction-quest.zip",
+    "addonFolderName": "ForeverRoutes_priest_benediction_quest",
+    "tomtomWaypoints": "/way Burning Steppes 29.2 37.5 Loot The Eye of Divinity (Cache of the Firelord)\n/way Blasted Lands 48.0 44.0 Loot The Eye of Shadow (Lord Kazzak / Tainted Scar Option)\n/way Winterspring 58.0 80.0 Loot The Eye of Shadow (Darkwhisper Gorge Farm Option) (Hederine Slayer)\n/way Eastern Plaguelands 23.6 18.8 Accept The Balance of Light and Shadow (Equip Eye of Divinity) (Eris Havenfire)\n/way Eastern Plaguelands 23.6 18.8 Complete Save 50 Spectral Peasants (Max 14 Deaths) (Eris Havenfire)\n/way Eastern Plaguelands 23.6 18.8 Turn in The Balance of Light and Shadow (Combine Splinter + Both Eyes) (Eris Havenfire)",
+    "waypointCount": 6,
+    "steps": [
+      {
+        "id": "pri-1-eye-of-divinity",
+        "summary": "Loot The Eye of Divinity from Cache of the Firelord in Molten Core, Burning Steppes (29.2, 37.5)",
+        "zone": "Burning Steppes",
+        "coordinates": "29.2, 37.5"
+      },
+      {
+        "id": "pri-2-eye-of-shadow-blasted",
+        "summary": "Loot The Eye of Shadow (Lord Kazzak / Tainted Scar Option) from Lord Kazzak in The Tainted Scar, Blasted Lands (48.0, 44.0)",
+        "zone": "Blasted Lands",
+        "coordinates": "48.0, 44.0",
+        "tip": "Also tradable on the Auction House or farmable from elite demons in Darkwhisper Gorge, Winterspring."
+      },
+      {
+        "id": "pri-3-eye-of-shadow-winterspring",
+        "summary": "Loot The Eye of Shadow (Darkwhisper Gorge Farm Option) from Hederine Slayer in Darkwhisper Gorge, Winterspring (58.0, 80.0)",
+        "zone": "Winterspring",
+        "coordinates": "58.0, 80.0",
+        "optional": true
+      },
+      {
+        "id": "pri-4-eris-accept",
+        "summary": "Accept The Balance of Light and Shadow (Equip Eye of Divinity) from Eris Havenfire in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "23.6, 18.8",
+        "tip": "You must equip The Eye of Divinity trinket to see Eris Havenfire."
+      },
+      {
+        "id": "pri-5-save-peasants",
+        "summary": "Complete Save 50 Spectral Peasants (Max 14 Deaths) (Eris Havenfire) in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "23.6, 18.8",
+        "tip": "Use downranked Renew + Flash Heal, Abolish Disease on green clouds, Holy Nova Rank 1 on skeletons, Oil of Immolation, and Major Mana/Dark Runes — no outside healing!"
+      },
+      {
+        "id": "pri-6-forge-benediction",
+        "summary": "Turn in The Balance of Light and Shadow (Combine Splinter + Both Eyes) to Eris Havenfire in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
+        "zone": "Eastern Plaguelands",
+        "coordinates": "23.6, 18.8",
+        "tip": "Right-click The Splinter of Nordrassil with both Eyes in your bags to forge Benediction / Anathema."
+      }
+    ]
+  },
+  {
+    "slug": "shaman-totem-chains",
+    "title": "Shaman: Earth, Fire, Water & Air Totem Chains (Lvl 10–30)",
+    "description": "Streamlined Horde Shaman route unlocking all four elemental totems (Earth, Fire, Water, and Air) with exact shrine, sapta, and water-vessel coordinates.",
+    "category": "Class Quests",
+    "faction": "Horde",
+    "levelRange": "10–30",
+    "zones": [
+      "Durotar",
+      "The Barrens",
+      "Hillsbrad Foothills",
+      "Ashenvale",
+      "Silverpine Forest",
+      "Orgrimmar",
+      "Thousand Needles"
+    ],
+    "classes": [
+      "Shaman"
+    ],
+    "estimatedTime": "~1.5 hours total",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "10–30",
+      "faction": "Horde",
+      "startingNpc": "Canaga Earthcaller / Kranal Fiss / Islen Waterseer",
+      "location": "Durotar & The Barrens (Shrine of the Dormant Flame)",
+      "keyRewards": [
+        "Earth Totem (Lvl 4)",
+        "Fire Totem (Lvl 10)",
+        "Water Totem (Lvl 20)",
+        "Air Totem (Lvl 30)"
+      ]
+    },
+    "addonDownloadUrl": "/addons/shaman-totem-chains.zip",
+    "addonFileName": "shaman-totem-chains.zip",
+    "addonFolderName": "ForeverRoutes_shaman_totem_chains",
+    "tomtomWaypoints": "/way Durotar 42.4 69.0 Accept Call of Earth (Lvl 4 Earth Totem) (Canaga Earthcaller)\n/way Durotar 44.0 76.2 Turn in Call of Earth (Drink Earth Sapta) (Minor Manifestation of Earth)\n/way The Barrens 55.8 20.0 Accept Call of Fire (Lvl 10 Fire Totem) (Kranal Fiss)\n/way Durotar 53.0 27.0 Loot Fire Tar & Reagent Pouch (Burning Blade Cultist)\n/way The Barrens 55.8 20.0 Kill Minor Manifestation of Fire (Drink Fire Sapta)\n/way The Barrens 65.8 43.8 Accept Call of Water (Lvl 20 Water Totem) (Islen Waterseer)\n/way The Barrens 43.4 77.4 Turn in Call of Water (Receive Waterskins) (Brine)\n/way Hillsbrad Foothills 62.2 20.6 Loot Brown Waterskin at Tarren Mill Well\n/way Ashenvale 53.5 46.3 Loot Blue Waterskin at Ashenvale Moonwell\n/way Silverpine Forest 38.0 44.6 Kill Corrupt Minor Manifestation of Water (Drink Water Sapta)\n/way Orgrimmar 38.8 36.4 Accept Call of Air (Lvl 30 Air Totem) (Sagorne Creststrider)\n/way Thousand Needles 54.4 44.4 Turn in Call of Air (Instant Air Totem) (Prate Cloudseer)",
+    "waypointCount": 12,
+    "steps": [
+      {
+        "id": "sha-1-earth-totem",
+        "summary": "Accept Call of Earth (Lvl 4 Earth Totem) from Canaga Earthcaller in Valley of Trials, Durotar (42.4, 69.0)",
+        "zone": "Durotar",
+        "coordinates": "42.4, 69.0",
+        "tip": "Tauren Shamans pick up Call of Earth from Seer Ravenfeather in Camp Narache, Mulgore (44.8, 76.2)."
+      },
+      {
+        "id": "sha-2-earth-spirit",
+        "summary": "Turn in Call of Earth (Drink Earth Sapta) to Minor Manifestation of Earth in Hidden Path Shrine, Durotar (44.0, 76.2)",
+        "zone": "Durotar",
+        "coordinates": "44.0, 76.2"
+      },
+      {
+        "id": "sha-3-fire-pickup",
+        "summary": "Accept Call of Fire (Lvl 10 Fire Totem) from Kranal Fiss in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
+        "zone": "The Barrens",
+        "coordinates": "55.8, 20.0"
+      },
+      {
+        "id": "sha-4-fire-reagents",
+        "summary": "Loot Fire Tar & Reagent Pouch from Burning Blade Cultist in Razor Wind Canyon / Skull Rock, Durotar (53.0, 27.0)",
+        "zone": "Durotar",
+        "coordinates": "53.0, 27.0"
+      },
+      {
+        "id": "sha-5-fire-manifestation",
+        "summary": "Kill Minor Manifestation of Fire (Drink Fire Sapta) in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
+        "zone": "The Barrens",
+        "coordinates": "55.8, 20.0"
+      },
+      {
+        "id": "sha-6-water-pickup",
+        "summary": "Accept Call of Water (Lvl 20 Water Totem) from Islen Waterseer in South of Ratchet, The Barrens (65.8, 43.8)",
+        "zone": "The Barrens",
+        "coordinates": "65.8, 43.8"
+      },
+      {
+        "id": "sha-7-brine-barrens",
+        "summary": "Turn in Call of Water (Receive Waterskins) to Brine in Southern Barrens, The Barrens (43.4, 77.4)",
+        "zone": "The Barrens",
+        "coordinates": "43.4, 77.4"
+      },
+      {
+        "id": "sha-8-tarren-mill-water",
+        "summary": "Loot Brown Waterskin at Tarren Mill Well from Tarren Mill Well in Tarren Mill, Hillsbrad Foothills (62.2, 20.6)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "62.2, 20.6"
+      },
+      {
+        "id": "sha-9-ashenvale-water",
+        "summary": "Loot Blue Waterskin at Ashenvale Moonwell from Ashenvale Moonwell in Central Ashenvale, Ashenvale (53.5, 46.3)",
+        "zone": "Ashenvale",
+        "coordinates": "53.5, 46.3"
+      },
+      {
+        "id": "sha-10-silverpine-water-boss",
+        "summary": "Kill Corrupt Minor Manifestation of Water (Drink Water Sapta) in Sepulcher Coast Shrine, Silverpine Forest (38.0, 44.6)",
+        "zone": "Silverpine Forest",
+        "coordinates": "38.0, 44.6",
+        "tip": "Fill the Red Waterskin at the Silverpine well (38.8, 44.3) first, then turn in to Islen Waterseer (65.8, 43.8) for Water Totem."
+      },
+      {
+        "id": "sha-11-air-totem-start",
+        "summary": "Accept Call of Air (Lvl 30 Air Totem) from Sagorne Creststrider in Valley of Wisdom, Orgrimmar (38.8, 36.4)",
+        "zone": "Orgrimmar",
+        "coordinates": "38.8, 36.4"
+      },
+      {
+        "id": "sha-12-air-totem-turnin",
+        "summary": "Turn in Call of Air (Instant Air Totem) to Prate Cloudseer in Freewind Post, Thousand Needles (54.4, 44.4)",
+        "zone": "Thousand Needles",
+        "coordinates": "54.4, 44.4"
+      }
+    ]
+  },
+  {
+    "slug": "mage-teleport-portal-chains",
+    "title": "Mage: Teleport & Portal Training/Quest Route (Lvl 20–50)",
+    "description": "All-in-one Level 20–50 Alliance & Horde Mage trainer checklist for every capital Teleport and Portal spell, plus Tabetha's Lv 30–40 class chain and Archmage Xylem's Lv 50 Sunken Temple quest.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "20–50",
+    "zones": [
+      "Stormwind City",
+      "Ironforge",
+      "Darnassus",
+      "Orgrimmar",
+      "Undercity",
+      "Thunder Bluff",
+      "Dustwallow Marsh",
+      "Azshara"
+    ],
+    "classes": [
+      "Mage"
+    ],
+    "estimatedTime": "~45 mins across milestones",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "20–50",
+      "faction": "Both",
+      "startingNpc": "Capital Portal Trainers (Stormwind / Orgrimmar)",
+      "location": "Mage Quarter (SW) / Cleft of Shadow (Org)",
+      "keyRewards": [
+        "All 3 Faction Capital Teleports (Lvl 20–30)",
+        "All 3 Faction Capital Portals (Lvl 40–50)",
+        "Tabetha & Archmage Xylem Class Gear"
+      ]
+    },
+    "addonDownloadUrl": "/addons/mage-teleport-portal-chains.zip",
+    "addonFileName": "mage-teleport-portal-chains.zip",
+    "addonFolderName": "ForeverRoutes_mage_teleport_portal_chains",
+    "tomtomWaypoints": "/way Stormwind City 39.6 79.6 Talk to Train Teleport: Stormwind (Lvl 20) & Portal: Stormwind (Lvl 40) (Larimaine Purdue)\n/way Ironforge 25.5 7.1 Talk to Train Teleport: Ironforge (Lvl 20) & Portal: Ironforge (Lvl 40) (Milstaff Stormeye)\n/way Darnassus 40.4 82.0 Talk to Train Teleport: Darnassus (Lvl 30) & Portal: Darnassus (Lvl 50) (Elissa Dumas)\n/way Orgrimmar 38.6 85.4 Talk to Train Teleport: Orgrimmar (Lvl 20) & Portal: Orgrimmar (Lvl 40) (Thuul)\n/way Undercity 84.2 15.6 Talk to Train Teleport: Undercity (Lvl 20) & Portal: Undercity (Lvl 40) (Lexington Mortaim)\n/way Thunder Bluff 22.2 16.8 Talk to Train Teleport: Thunder Bluff (Lvl 30) & Portal: Thunder Bluff (Lvl 50) (Birgitte Cranston)\n/way Dustwallow Marsh 46.0 57.0 Accept Tabetha's Task / Mana Surges (Lvl 30-40 Class Gear)\n/way Azshara 29.7 40.5 Accept Magic Dust / Destroy Morphaz (Lvl 50 Class Reward) (Archmage Xylem)",
+    "waypointCount": 8,
+    "steps": [
+      {
+        "id": "mage-1-sw-portals",
+        "summary": "Talk to Larimaine Purdue in Mage Quarter, Stormwind City (39.6, 79.6)",
+        "zone": "Stormwind City",
+        "coordinates": "39.6, 79.6",
+        "factionOnly": "Alliance",
+        "tip": "Stock Rune of Teleportation & Rune of Portals from the reagent vendor right inside the tower."
+      },
+      {
+        "id": "mage-2-if-portals",
+        "summary": "Talk to Milstaff Stormeye in Hall of Mysteries, Ironforge (25.5, 7.1)",
+        "zone": "Ironforge",
+        "coordinates": "25.5, 7.1",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "mage-3-darn-portals",
+        "summary": "Talk to Elissa Dumas in Temple of the Moon, Darnassus (40.4, 82.0)",
+        "zone": "Darnassus",
+        "coordinates": "40.4, 82.0",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "mage-4-org-portals",
+        "summary": "Talk to Thuul in Cleft of Shadow, Orgrimmar (38.6, 85.4)",
+        "zone": "Orgrimmar",
+        "coordinates": "38.6, 85.4",
+        "factionOnly": "Horde",
+        "tip": "Buy Rune of Teleportation & Rune of Portals from Horthus in the Cleft of Shadow."
+      },
+      {
+        "id": "mage-5-uc-portals",
+        "summary": "Talk to Lexington Mortaim in Magic Quarter, Undercity (84.2, 15.6)",
+        "zone": "Undercity",
+        "coordinates": "84.2, 15.6",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "mage-6-tb-portals",
+        "summary": "Talk to Birgitte Cranston in Spirit Rise, Thunder Bluff (22.2, 16.8)",
+        "zone": "Thunder Bluff",
+        "coordinates": "22.2, 16.8",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "mage-7-tabetha-class-chain",
+        "summary": "Accept Tabetha's Task / Mana Surges (Lvl 30–40 Class Gear) from Tabetha in Tabetha's Farm, Dustwallow Marsh (46.0, 57.0)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "46.0, 57.0",
+        "optional": true,
+        "tip": "Unlocks your Lv 30–40 Mage wand/robe quests alongside Scarlet Monastery & Dustwallow quests."
+      },
+      {
+        "id": "mage-8-xylem-lvl50",
+        "summary": "Accept Magic Dust / Destroy Morphaz (Lvl 50 Class Reward) from Archmage Xylem in Xylem's Tower, Azshara (29.7, 40.5)",
+        "zone": "Azshara",
+        "coordinates": "29.7, 40.5",
+        "optional": true,
+        "tip": "Speak to Sanath Lim-yo at (28.1, 50.1) to teleport up; rewards Glacial Spike, Arcane Crystal Pendant, or Fire Ruby."
+      }
+    ]
+  },
+  {
+    "slug": "rogue-poisons-lockpicking",
+    "title": "Rogue: Poisons, Lockpicking & Class Quest Route (Lvl 16–30)",
+    "description": "Essential Level 16–30 Rogue route for both Alliance and Horde unlocking Lockpicking (1–175+), Poisons (Klaven's Tower / Silixiz's Tower), and curing Touch of Zanzil.",
+    "category": "Class Quests",
+    "faction": "Both",
+    "levelRange": "16–30",
+    "zones": [
+      "Stormwind City",
+      "Redridge Mountains",
+      "Westfall",
+      "Orgrimmar",
+      "The Barrens",
+      "Hillsbrad Foothills",
+      "Wetlands"
+    ],
+    "classes": [
+      "Rogue"
+    ],
+    "estimatedTime": "~1.5 hours across Lvl 16–30",
+    "updatedAt": "2026-12-03",
+    "quickFacts": {
+      "levelRange": "16–30",
+      "faction": "Both",
+      "startingNpc": "Master Mathias Shaw (Alliance) / Shenthul (Horde)",
+      "location": "SI:7 Stormwind (75.8, 59.8) / Cleft of Shadow Org (43.0, 53.6)",
+      "keyRewards": [
+        "Lockpicking Skill (1 -> 175+)",
+        "Poisons Profession + Certificate of Thievery",
+        "Touch of Zanzil Cure"
+      ]
+    },
+    "addonDownloadUrl": "/addons/rogue-poisons-lockpicking.zip",
+    "addonFileName": "rogue-poisons-lockpicking.zip",
+    "addonFolderName": "ForeverRoutes_rogue_poisons_lockpicking",
+    "tomtomWaypoints": "/way Stormwind City 75.8 59.8 Accept Redridge Rendezvous (Lvl 16 Lockpicking) (Master Mathias Shaw)\n/way Redridge Mountains 52.0 44.8 Loot Lucius's Lockbox & Practice Lockboxes (1-100 Lockpicking)\n/way Orgrimmar 43.0 53.6 Accept The Shattered Salute (Lvl 16 Lockpicking) (Shenthul)\n/way The Barrens 65.0 45.4 Loot Buccaneer's Strongboxes (1-100 Lockpicking)\n/way Westfall 68.5 70.1 Accept Klaven's Tower (Lvl 20 Poisons) (Agent Kearnen)\n/way Westfall 70.4 73.8 Loot Defias Tower Key & Klaven's Tower Chest (Malformed Defias Drone)\n/way Redridge Mountains 26.8 46.2 Turn in Touch of Zanzil Cure (Unlocks Poisons) (Doc Mixilpixil)\n/way The Barrens 55.4 5.6 Accept Mission: Possible But Not Probable (Lvl 20 Poisons) (Taskmaster Fizzule)\n/way The Barrens 54.8 5.8 Kill Grand Foreman Puzik Gallywix & Loot Silixiz's Chest\n/way Hillsbrad Foothills 61.6 19.2 Turn in Hinott's Assistance (Cure Touch of Zanzil & Unlock Poisons) (Serge Hinott)\n/way Wetlands 14.0 29.0 Loot Waterlogged Footlockers (100-175 Lockpicking Power Route)",
+    "waypointCount": 11,
+    "steps": [
+      {
+        "id": "rog20-1-all-lockpick-start",
+        "summary": "Accept Redridge Rendezvous (Lvl 16 Lockpicking) from Master Mathias Shaw in SI:7 Headquarters, Stormwind City (75.8, 59.8)",
+        "zone": "Stormwind City",
+        "coordinates": "75.8, 59.8",
+        "factionOnly": "Alliance"
+      },
+      {
+        "id": "rog20-2-all-althers-mill",
+        "summary": "Loot Lucius's Lockbox & Practice Lockboxes (1–100 Lockpicking) from Lucius in Alther's Mill, Redridge Mountains (52.0, 44.8)",
+        "zone": "Redridge Mountains",
+        "coordinates": "52.0, 44.8",
+        "factionOnly": "Alliance",
+        "tip": "Talk to Lucius in Lakeshire (28.0, 52.0) first; stay at Alther's Mill until Lockpicking hits 80–100."
+      },
+      {
+        "id": "rog20-3-horde-lockpick-start",
+        "summary": "Accept The Shattered Salute (Lvl 16 Lockpicking) from Shenthul in Cleft of Shadow, Orgrimmar (43.0, 53.6)",
+        "zone": "Orgrimmar",
+        "coordinates": "43.0, 53.6",
+        "factionOnly": "Horde"
+      },
+      {
+        "id": "rog20-4-horde-ratchet-ship",
+        "summary": "Loot Buccaneer's Strongboxes (1–100 Lockpicking) from Buccaneer's Strongbox in Merchant Coast Ship, The Barrens (65.0, 45.4)",
+        "zone": "The Barrens",
+        "coordinates": "65.0, 45.4",
+        "factionOnly": "Horde",
+        "tip": "Pick the respawning strongboxes below deck until Lockpicking reaches 85–100."
+      },
+      {
+        "id": "rog20-5-all-poisons-start",
+        "summary": "Accept Klaven's Tower (Lvl 20 Poisons) from Agent Kearnen in Southeastern Tower, Westfall (68.5, 70.1)",
+        "zone": "Westfall",
+        "coordinates": "68.5, 70.1",
+        "factionOnly": "Alliance",
+        "tip": "Grab Mathias and the Defias (2360) from Mathias Shaw (75.8, 59.8) first."
+      },
+      {
+        "id": "rog20-6-all-klaven-tower",
+        "summary": "Loot Defias Tower Key & Klaven's Tower Chest from Malformed Defias Drone in Klaven's Tower, Westfall (70.4, 73.8)",
+        "zone": "Westfall",
+        "coordinates": "70.4, 73.8",
+        "factionOnly": "Alliance",
+        "tip": "Pick Pocket the Drone outside, Sap the elite guard on top, unlock the chest, and Sprint/Vanish out."
+      },
+      {
+        "id": "rog20-7-all-zanzil-cure",
+        "summary": "Turn in Touch of Zanzil Cure (Unlocks Poisons) to Doc Mixilpixil in Lakeshire, Redridge Mountains (26.8, 46.2)",
+        "zone": "Redridge Mountains",
+        "coordinates": "26.8, 46.2",
+        "factionOnly": "Alliance",
+        "tip": "Turn in Klaven's Tower (2359) to Mathias Shaw in Stormwind first, then visit Doc Mixilpixil to cure the 7-day stealth debuff."
+      },
+      {
+        "id": "rog20-8-horde-poisons-start",
+        "summary": "Accept Mission: Possible But Not Probable (Lvl 20 Poisons) from Taskmaster Fizzule in Northern Watch Tower, The Barrens (55.4, 5.6)",
+        "zone": "The Barrens",
+        "coordinates": "55.4, 5.6",
+        "factionOnly": "Horde",
+        "tip": "Grab Deep Cover (2458) from Shenthul in Orgrimmar first; fire the Flare Gun twice and /salute Fizzule."
+      },
+      {
+        "id": "rog20-9-horde-gallywix-tower",
+        "summary": "Kill Grand Foreman Puzik Gallywix & Loot Silixiz's Chest in Silixiz's Tower, The Barrens (54.8, 5.8)",
+        "zone": "The Barrens",
+        "coordinates": "54.8, 5.8",
+        "factionOnly": "Horde",
+        "tip": "Sap/Ambush the tower guards one by one, kill Gallywix at the top, and unlock his chest."
+      },
+      {
+        "id": "rog20-10-horde-zanzil-cure",
+        "summary": "Turn in Hinott's Assistance (Cure Touch of Zanzil & Unlock Poisons) to Serge Hinott in Tarren Mill, Hillsbrad Foothills (61.6, 19.2)",
+        "zone": "Hillsbrad Foothills",
+        "coordinates": "61.6, 19.2",
+        "factionOnly": "Horde",
+        "tip": "Turn in 2478 to Shenthul in Orgrimmar first to receive Poisons and Hinott's Assistance."
+      },
+      {
+        "id": "rog20-11-lockpick-175",
+        "summary": "Loot Waterlogged Footlockers (100–175 Lockpicking Power Route) from Waterlogged Footlocker in Menethil Bay Shipwrecks, Wetlands (14.0, 29.0)",
+        "zone": "Wetlands",
+        "coordinates": "14.0, 29.0",
+        "optional": true,
+        "tip": "Great fast skill-up route to 175 before Scarlet Monastery & Durnholde Keep (Hillsbrad 75.0, 45.0)."
+      }
+    ]
   }
 ];
 
