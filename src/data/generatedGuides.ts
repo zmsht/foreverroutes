@@ -15,7 +15,7 @@ export const generatedGuides: GeneratedGuide[] = [
   {
     "slug": "alliance-rogue-50-class-quest",
     "title": "Level 50 Alliance Rogue Class Quest (A Simple Request → The Azure Key)",
-    "description": "Direct Level 50–52 Alliance Rogue class quest route from Lord Tony Romano and Ravenholdt Manor to Archmage Xylem in Azshara and Morphaz in Sunken Temple — with Pick Pocket tips to preserve Timbermaw rep and double-dip Forest Oozes.",
+    "description": "Direct Level 50–52 Alliance Rogue Sunken Temple route from Lord Tony Romano and Ravenholdt Manor to Archmage Xylem and Morphaz — awards ALL 3 rewards in WoW: Forever (Horde Rogues also receive all 3 rewards via Orgrimmar/Undercity -> Ravenholdt).",
     "category": "Class Quests",
     "faction": "Alliance",
     "levelRange": "50–52",
@@ -106,33 +106,35 @@ export const generatedGuides: GeneratedGuide[] = [
   },
   {
     "slug": "journeyman-bag-run-alliance",
-    "title": "14–16 Slot Bag Route (Lvl 35–48)",
-    "description": "Efficient Alliance circuit unlocking three free 14–16 slot bags (Journeyman's Backpack, Demon Hide Sack, and Traveler's Knapsack, plus an optional Deviate Hide Pack alt bonus) while stacking overlapping zone quests.",
+    "title": "14–16 Slot Bag Route (Lvl 35–60)",
+    "description": "Verified Alliance free bag circuit — Cortello's Riddle (14-slot Explorer's Knapsack), Uldaman's The Platinum Discs (14-slot Thawpelt Sack), Fallen Hero's Demon Hide Sack (16-slot, Lvl 55–60 group), plus optional early Deviate Hide Pack.",
     "category": "Bag Quests",
     "faction": "Alliance",
-    "levelRange": "35–48",
+    "levelRange": "35–60",
     "zones": [
       "Stranglethorn Vale",
-      "Blasted Lands",
       "Swamp of Sorrows",
-      "Tanaris",
+      "Dustwallow Marsh",
+      "The Hinterlands",
+      "Badlands",
+      "Ironforge",
       "The Barrens"
     ],
     "classes": [
       "All"
     ],
-    "estimatedTime": "~2.5 hours",
-    "updatedAt": "2026-12-03",
+    "estimatedTime": "~2–3 hours across milestones",
+    "updatedAt": "2026-12-04",
     "quickFacts": {
-      "levelRange": "35–48",
+      "levelRange": "35–60",
       "faction": "Alliance",
-      "startingNpc": "Drizzlik (Booty Bay)",
-      "location": "Stranglethorn Vale — Booty Bay (28.3, 77.6)",
+      "startingNpc": "Cortello's Riddle Scroll (Bloodsail Ships, STV)",
+      "location": "Stranglethorn Vale — Bloodsail Shipwrecks (33.6, 88.3)",
       "keyRewards": [
-        "Journeyman's Backpack (14-Slot)",
-        "Demon Hide Sack (16-Slot)",
-        "Traveler's Knapsack (14-Slot)",
-        "Deviate Hide Pack (10-Slot Alt Bonus)"
+        "Explorer's Knapsack (14-Slot — Cortello's Riddle, Lvl 35+)",
+        "Thawpelt Sack (14-Slot — Uldaman Platinum Discs, Lvl 40+)",
+        "Demon Hide Sack (16-Slot — Blasted Lands Elite Chain, Lvl 55–60)",
+        "Deviate Hide Pack (10-Slot — Optional Lvl 18–22 WC Bonus)"
       ]
     },
     "addonDownloadUrl": "/addons/journeyman-bag-run-alliance.zip",
@@ -140,133 +142,109 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonFolderName": "ForeverRoutes_journeyman_bag_run_alliance",
     "steps": [
       {
-        "id": "all-1-drizzlik-pickup",
-        "summary": "Accept Supply and Demand from Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
+        "id": "all-bag-1-cortello-start",
+        "summary": "Loot Cortello's Riddle Scroll (Accept Cortello's Riddle) from Cortello's Riddle in Bloodsail Shipwrecks (South of Booty Bay), Stranglethorn Vale (33.6, 88.3)",
         "zone": "Stranglethorn Vale",
-        "coordinates": "28.3, 77.6"
+        "coordinates": "33.6, 88.3",
+        "tip": "Requires Level 35+. Check the lower decks of the 3 Bloodsail pirate ships south of Booty Bay (around 29–34, 88–91) for the glowing scroll."
       },
       {
-        "id": "all-2-river-crocolisks",
-        "summary": "Loot Large River Crocolisk Skins from River Crocolisk in Southern Riverbanks, Stranglethorn Vale (35.0, 64.0)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "35.0, 64.0",
-        "tip": "Skinners can double-dip Thick and Heavy Leather along both banks."
+        "id": "all-bag-2-cortello-swamp",
+        "summary": "Turn in Cortello's Riddle (Part 1) & Accept Part 2 to A Soggy Scroll in Under the Western Road Bridge, Swamp of Sorrows (22.8, 48.1)",
+        "zone": "Swamp of Sorrows",
+        "coordinates": "22.8, 48.1",
+        "tip": "Look directly underneath the stone bridge near the Duskwood border for the Soggy Scroll."
       },
       {
-        "id": "all-3-some-assembly-accept",
-        "summary": "Turn in Supply and Demand & Accept Some Assembly Required at Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "28.3, 77.6"
+        "id": "all-bag-3-cortello-dustwallow",
+        "summary": "Turn in Cortello's Riddle (Part 2) & Accept Part 3 to A Musty Scroll in Bloodfen Cave (Southwest Dustwallow), Dustwallow Marsh (31.1, 66.1)",
+        "zone": "Dustwallow Marsh",
+        "coordinates": "31.1, 66.1",
+        "tip": "Watch for elite dragonkin outside the cave entrance; the Musty Scroll rests inside on the cave floor."
       },
       {
-        "id": "all-4-snapjaw-crocolisks",
-        "summary": "Loot Snapjaw Crocolisk Skins from Snapjaw Crocolisk in Western River Basin, Stranglethorn Vale (32.0, 41.0)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "32.0, 41.0"
+        "id": "all-bag-4-cortello-treasure",
+        "summary": "Turn in Cortello's Riddle Finale (14-Slot Explorer's Knapsack) to Cortello's Treasure in Underwater Waterfall Basin, The Hinterlands (80.8, 46.8)",
+        "zone": "The Hinterlands",
+        "coordinates": "80.8, 46.8",
+        "tip": "Dive underwater at the base of the eastern waterfall to open Cortello's Treasure chest for your free 14-slot Explorer's Knapsack."
       },
       {
-        "id": "all-5-some-assembly-turnin",
-        "summary": "Turn in Some Assembly Required & Accept Excelsior at Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "28.3, 77.6"
+        "id": "all-bag-5-uldaman-discs",
+        "summary": "Accept The Platinum Discs (Inside Uldaman — Lvl 40–47 Group) from The Platinum Discs in Uldaman Entrance (Final Vault), Badlands (42.8, 13.4)",
+        "zone": "Badlands",
+        "coordinates": "42.8, 13.4",
+        "tip": "After defeating Archaedas inside Uldaman, click The Platinum Discs and speak with the Stone Watcher of Norgannon to receive the follow-up to Ironforge."
       },
       {
-        "id": "all-5b-excelsior-croc",
-        "summary": "Kill Elder Saltwater Crocolisk for Excelsior Skin in Northwestern Coast, Stranglethorn Vale (30.0, 22.0)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "30.0, 22.0"
+        "id": "all-bag-6-thawpelt-ironforge",
+        "summary": "Turn in The Platinum Discs (14-Slot Thawpelt Sack) to High Explorer Magellas in Hall of Explorers, Ironforge (69.8, 18.4)",
+        "zone": "Ironforge",
+        "coordinates": "69.8, 18.4",
+        "tip": "Awards the free 14-slot Thawpelt Sack plus bonus XP."
       },
       {
-        "id": "all-5c-journeymans-backpack",
-        "summary": "Turn in Excelsior (14-Slot Journeyman's Backpack) to Drizzlik in Booty Bay, Stranglethorn Vale (28.3, 77.6)",
-        "zone": "Stranglethorn Vale",
-        "coordinates": "28.3, 77.6"
-      },
-      {
-        "id": "all-6-fallen-hero-start",
-        "summary": "Accept The Disgraced One & Fallen Hero Chain from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "id": "all-bag-7-fallen-hero-start",
+        "summary": "Accept The Disgraced One -> Fallen Hero Chain (Lvl 55–60 Group) from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Speak to Thadius Grimshade in Nethergarde Keep (67.0, 19.4) for the optional lore breadcrumb; progress through The Disgraced One (2621) and The Missing Orders (2622) to unlock The Swamp Talker (2623)."
+        "tip": "High-level milestone (Lvl 55–60 group required for the Blasted Lands finale). Progress through 2621 -> 2622 -> The Swamp Talker (2623)."
       },
       {
-        "id": "all-8-swamp-talker",
+        "id": "all-bag-8-swamp-talker",
         "summary": "Kill Swamp Talker for Warchief's Orders in Lost One Camp, Swamp of Sorrows (65.0, 78.0)",
         "zone": "Swamp of Sorrows",
         "coordinates": "65.0, 78.0",
-        "tip": "Pull the surrounding Lost One guards one at a time before engaging Swamp Talker."
+        "tip": "Pull surrounding Lost One guards carefully before engaging Swamp Talker."
       },
       {
-        "id": "all-9-demon-hide-sack",
-        "summary": "Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "id": "all-bag-9-demon-hide-sack",
+        "summary": "Turn in The Swamp Talker & Continue to You Are Rakh'likh, Demon (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Continuing the Fallen Hero chain through You Are Rakh'likh, Demon (3628) in Blasted Lands rewards the 16-slot Demon Hide Sack!"
+        "tip": "Finishing the Fallen Hero Blasted Lands chain through You Are Rakh'likh, Demon (3628, 5-man group at Lvl 55–60) awards the 16-slot Demon Hide Sack."
       },
       {
-        "id": "all-10-gadgetzan-pickup",
-        "summary": "Accept Wastewander Justice & Water Pouch Bounty from Chief Engineer Bilgewhizzle in Gadgetzan, Tanaris (52.5, 28.5)",
-        "zone": "Tanaris",
-        "coordinates": "52.5, 28.5",
-        "tip": "Grab Scarab Shells in Gadgetzan too for easy bonus XP."
-      },
-      {
-        "id": "all-11-noonshade-ruins",
-        "summary": "Kill Wastewander Bandits & Thieves in Noonshade Ruins, Tanaris (60.0, 24.0)",
-        "zone": "Tanaris",
-        "coordinates": "60.0, 24.0"
-      },
-      {
-        "id": "all-12-waterspring-field",
-        "summary": "Loot Wastewander Water Pouches from Wastewander Thief in Waterspring Field, Tanaris (62.0, 33.0)",
-        "zone": "Tanaris",
-        "coordinates": "62.0, 33.0"
-      },
-      {
-        "id": "all-13-travelers-knapsack",
-        "summary": "Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) to Chief Engineer Bilgewhizzle in Gadgetzan, Tanaris (52.5, 28.5)",
-        "zone": "Tanaris",
-        "coordinates": "52.5, 28.5"
-      },
-      {
-        "id": "all-14-wailing-caverns-alt",
-        "summary": "Complete Deviate Eradication (10-Slot Deviate Hide Pack) (Ebru) in Wailing Caverns, The Barrens (46.0, 36.4)",
+        "id": "all-bag-10-wailing-caverns-alt",
+        "summary": "Complete Deviate Eradication (10-Slot Deviate Hide Pack — Early Bonus) (Ebru) in Wailing Caverns Cavern Ledge, The Barrens (46.0, 36.4)",
         "zone": "The Barrens",
         "coordinates": "46.0, 36.4",
         "optional": true,
-        "tip": "Early alt bonus around levels 18–22 before starting the Stranglethorn circuit."
+        "tip": "Great early bag bonus around Levels 18–22 before hitting the Level 35+ circuit."
       }
     ]
   },
   {
     "slug": "journeyman-bag-run-horde",
-    "title": "14–16 Slot Bag Route (Lvl 35–48)",
-    "description": "Fast Horde circuit for free 14–16 slot bags (Ogre Pocket, Thawpelt Sack, Demon Hide Sack, and Traveler's Knapsack) with zero wasted backtracking.",
+    "title": "14–16 Slot Bag Route (Lvl 35–60)",
+    "description": "Verified Horde free bag circuit — Cortello's Riddle (14-slot Explorer's Knapsack), Uldaman's The Platinum Discs (14-slot Thawpelt Sack), Fallen Hero's Demon Hide Sack (16-slot, Lvl 55–60 group), plus optional early Deviate Hide Pack.",
     "category": "Bag Quests",
     "faction": "Horde",
-    "levelRange": "35–48",
+    "levelRange": "35–60",
     "zones": [
-      "Dustwallow Marsh",
-      "Feralas",
+      "Stranglethorn Vale",
       "Swamp of Sorrows",
-      "Blasted Lands",
-      "Tanaris"
+      "Dustwallow Marsh",
+      "The Hinterlands",
+      "Badlands",
+      "Thunder Bluff",
+      "The Barrens"
     ],
     "classes": [
       "All"
     ],
-    "estimatedTime": "~2.5 hours",
-    "updatedAt": "2026-12-03",
+    "estimatedTime": "~2–3 hours across milestones",
+    "updatedAt": "2026-12-04",
     "quickFacts": {
-      "levelRange": "35–48",
+      "levelRange": "35–60",
       "faction": "Horde",
-      "startingNpc": "Overlord Mok'Morokk & Draz'Zilb (Brackenwall Village)",
-      "location": "Dustwallow Marsh — Brackenwall Village (36.2, 31.4)",
+      "startingNpc": "Cortello's Riddle Scroll (Bloodsail Ships, STV)",
+      "location": "Stranglethorn Vale — Bloodsail Shipwrecks (33.6, 88.3)",
       "keyRewards": [
-        "Ogre Pocket (14-Slot)",
-        "Thawpelt Sack (14-Slot)",
-        "Demon Hide Sack (16-Slot)",
-        "Traveler's Knapsack (14-Slot)"
+        "Explorer's Knapsack (14-Slot — Cortello's Riddle, Lvl 35+)",
+        "Thawpelt Sack (14-Slot — Uldaman Platinum Discs, Lvl 40+)",
+        "Demon Hide Sack (16-Slot — Blasted Lands Elite Chain, Lvl 55–60)",
+        "Deviate Hide Pack (10-Slot — Optional Lvl 18–22 WC Bonus)"
       ]
     },
     "addonDownloadUrl": "/addons/journeyman-bag-run-horde.zip",
@@ -274,139 +252,109 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonFolderName": "ForeverRoutes_journeyman_bag_run_horde",
     "steps": [
       {
-        "id": "horde-1-mokmorokk-pickup",
-        "summary": "Accept The Brood of Onyxia / Army of the Black Dragon from Overlord Mok'Morokk in Brackenwall Village, Dustwallow Marsh (36.2, 31.4)",
+        "id": "hor-bag-1-cortello-start",
+        "summary": "Loot Cortello's Riddle Scroll (Accept Cortello's Riddle) from Cortello's Riddle in Bloodsail Shipwrecks (South of Booty Bay), Stranglethorn Vale (33.6, 88.3)",
+        "zone": "Stranglethorn Vale",
+        "coordinates": "33.6, 88.3",
+        "tip": "Requires Level 35+. Check the lower decks of the 3 Bloodsail pirate ships south of Booty Bay (around 29–34, 88–91) for the glowing scroll."
+      },
+      {
+        "id": "hor-bag-2-cortello-swamp",
+        "summary": "Turn in Cortello's Riddle (Part 1) & Accept Part 2 to A Soggy Scroll in Under the Western Road Bridge, Swamp of Sorrows (22.8, 48.1)",
+        "zone": "Swamp of Sorrows",
+        "coordinates": "22.8, 48.1",
+        "tip": "Look directly underneath the stone bridge near the Duskwood border for the Soggy Scroll."
+      },
+      {
+        "id": "hor-bag-3-cortello-dustwallow",
+        "summary": "Turn in Cortello's Riddle (Part 2) & Accept Part 3 to A Musty Scroll in Bloodfen Cave (Southwest Dustwallow), Dustwallow Marsh (31.1, 66.1)",
         "zone": "Dustwallow Marsh",
-        "coordinates": "36.2, 31.4"
+        "coordinates": "31.1, 66.1",
+        "tip": "Watch for elite dragonkin outside the cave entrance; the Musty Scroll rests inside on the cave floor."
       },
       {
-        "id": "horde-2-drazzilb-pickup",
-        "summary": "Accept Identifying the Brood from Draz'Zilb in Brackenwall Village, Dustwallow Marsh (37.1, 33.1)",
-        "zone": "Dustwallow Marsh",
-        "coordinates": "37.1, 33.1"
+        "id": "hor-bag-4-cortello-treasure",
+        "summary": "Turn in Cortello's Riddle Finale (14-Slot Explorer's Knapsack) to Cortello's Treasure in Underwater Waterfall Basin, The Hinterlands (80.8, 46.8)",
+        "zone": "The Hinterlands",
+        "coordinates": "80.8, 46.8",
+        "tip": "Dive underwater at the base of the eastern waterfall (near Revantusk Village) to open Cortello's Treasure chest for your 14-slot Explorer's Knapsack."
       },
       {
-        "id": "horde-3-wyrmbog-clear",
-        "summary": "Kill Black Dragonspawn & Searing Whelps in Wyrmbog, Dustwallow Marsh (53.0, 72.0)",
-        "zone": "Dustwallow Marsh",
-        "coordinates": "53.0, 72.0",
-        "tip": "Stick to the outer slopes to avoid pulling elite drakes outside Onyxia's Lair."
+        "id": "hor-bag-5-uldaman-discs",
+        "summary": "Accept The Platinum Discs (Inside Uldaman — Lvl 40–47 Group) from The Platinum Discs in Uldaman Entrance (Final Vault), Badlands (42.8, 13.4)",
+        "zone": "Badlands",
+        "coordinates": "42.8, 13.4",
+        "tip": "After defeating Archaedas inside Uldaman, click The Platinum Discs and speak with the Stone Watcher of Norgannon to receive the follow-up to Thunder Bluff."
       },
       {
-        "id": "horde-4-ogre-pocket",
-        "summary": "Turn in Identifying the Brood (and Mok'Morokk Chain for 14-Slot Ogre Pocket) to Draz'Zilb in Brackenwall Village, Dustwallow Marsh (37.1, 33.1)",
-        "zone": "Dustwallow Marsh",
-        "coordinates": "37.1, 33.1",
-        "tip": "Turn in Identifying the Brood (1169) to Draz'Zilb, then finish Overlord Mok'Morokk's follow-up right next door (36.2, 31.4)."
+        "id": "hor-bag-6-thawpelt-tb",
+        "summary": "Turn in The Platinum Discs (14-Slot Thawpelt Sack) to Sage Truthseeker in Lower Rise, Thunder Bluff (34.6, 47.2)",
+        "zone": "Thunder Bluff",
+        "coordinates": "34.6, 47.2",
+        "tip": "Awards the free 14-slot Thawpelt Sack plus bonus XP."
       },
       {
-        "id": "horde-5-camp-mojache-pickup",
-        "summary": "Accept The Ogres of Feralas & Gordunni Cobalt from Rok Orhan in Camp Mojache, Feralas (74.2, 44.6)",
-        "zone": "Feralas",
-        "coordinates": "74.2, 44.6"
-      },
-      {
-        "id": "horde-6-gordunni-outpost",
-        "summary": "Clear Gordunni Ogres & Gordunni Cobalt in Gordunni Outpost, Feralas (75.0, 35.0)",
-        "zone": "Feralas",
-        "coordinates": "75.0, 35.0"
-      },
-      {
-        "id": "horde-7-gordunni-scroll",
-        "summary": "Loot The Gordunni Scroll from Gordunni Scroll in Upper Gordunni Ruins, Feralas (75.2, 28.8)",
-        "zone": "Feralas",
-        "coordinates": "75.2, 28.8"
-      },
-      {
-        "id": "horde-8-dark-ceremony",
-        "summary": "Kill Gordunni Warlord for Dark Ceremony in Upper Gordunni Ruins, Feralas (74.0, 30.2)",
-        "zone": "Feralas",
-        "coordinates": "74.0, 30.2",
-        "tip": "Interrupt Ogre Mages before they cast Bloodlust on the Warlord."
-      },
-      {
-        "id": "horde-9-thawpelt-sack",
-        "summary": "Turn in Gordunni Ogre Chain (14-Slot Thawpelt Sack) to Rok Orhan in Camp Mojache, Feralas (74.2, 44.6)",
-        "zone": "Feralas",
-        "coordinates": "74.2, 44.6"
-      },
-      {
-        "id": "horde-10-fallen-hero-chain",
-        "summary": "Accept Fall From Grace (Fallen Hero Chain) from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "id": "hor-bag-7-fallen-hero-start",
+        "summary": "Accept Fall From Grace -> Fallen Hero Chain (Lvl 55–60 Group) from Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Listen through Fall From Grace (2784), The Disgraced One (2621), and The Missing Orders (2622) until he offers The Swamp Talker (2623)."
+        "tip": "High-level milestone (Lvl 55–60 group required for the Blasted Lands finale). Progress through 2784 -> 2621 -> 2622 -> The Swamp Talker (2623)."
       },
       {
-        "id": "horde-11-swamp-talker",
+        "id": "hor-bag-8-swamp-talker",
         "summary": "Kill Swamp Talker for Warchief's Orders in Lost One Camp, Swamp of Sorrows (65.0, 78.0)",
         "zone": "Swamp of Sorrows",
         "coordinates": "65.0, 78.0"
       },
       {
-        "id": "horde-12-demon-hide-sack",
-        "summary": "Turn in The Swamp Talker & Finish Fallen Hero Chain (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
+        "id": "hor-bag-9-demon-hide-sack",
+        "summary": "Turn in The Swamp Talker & Continue to You Are Rakh'likh, Demon (16-Slot Demon Hide Sack) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "Finishing the Fallen Hero chain through You Are Rakh'likh, Demon (3628) in Blasted Lands awards the 16-slot Demon Hide Sack!"
+        "tip": "Finishing the Fallen Hero Blasted Lands chain through You Are Rakh'likh, Demon (3628, 5-man group at Lvl 55–60) awards the 16-slot Demon Hide Sack."
       },
       {
-        "id": "horde-13-gadgetzan-pickup",
-        "summary": "Accept Wastewander Justice & Water Pouch Bounty from Chief Engineer Bilgewhizzle in Gadgetzan, Tanaris (52.5, 28.5)",
-        "zone": "Tanaris",
-        "coordinates": "52.5, 28.5"
-      },
-      {
-        "id": "horde-14-wastewander-camps",
-        "summary": "Clear Wastewander Bandits & Water Pouches in Noonshade Ruins, Tanaris (60.0, 24.0)",
-        "zone": "Tanaris",
-        "coordinates": "60.0, 24.0"
-      },
-      {
-        "id": "horde-15-travelers-knapsack",
-        "summary": "Turn in Wastewander Justice & Water Pouch Bounty (14-Slot Traveler's Knapsack) to Chief Engineer Bilgewhizzle in Gadgetzan, Tanaris (52.5, 28.5)",
-        "zone": "Tanaris",
-        "coordinates": "52.5, 28.5"
+        "id": "hor-bag-10-wailing-caverns-alt",
+        "summary": "Complete Deviate Eradication (10-Slot Deviate Hide Pack — Early Bonus) (Ebru) in Wailing Caverns Cavern Ledge, The Barrens (46.0, 36.4)",
+        "zone": "The Barrens",
+        "coordinates": "46.0, 36.4",
+        "optional": true,
+        "tip": "Great early bag bonus around Levels 18–22 before hitting the Level 35+ circuit."
       }
     ]
   },
   {
     "slug": "endgame-18-slot-bags",
     "title": "Endgame 18-Slot Bag & Quiver Prep (Lvl 58–60)",
-    "description": "Complete endgame checklist and farming route for 18-slot bags (Onyxia Hide Backpack, Bottomless Bag) and 16–18 slot class pouches & quivers (Ancient Sinew Wrapped Lamina, Ribbly's Quiver, and Core Felcloth Bag).",
+    "description": "WoW: Forever Patch 1.60.1 endgame bag & quiver roadmap — 18-slot Hyjal Postal Satchel, 18-slot Onyxia Hide Backpack (Onyxia opens Dec 9, 2026), 16-slot Mooncloth Bag farming, 18-slot Hunter quiver, and Ribbly's Quiver/Bandolier.",
     "category": "Bag Quests",
     "faction": "Both",
     "levelRange": "58–60",
     "zones": [
+      "Mount Hyjal",
       "Dustwallow Marsh",
-      "Stormwind City",
-      "Orgrimmar",
       "Eastern Plaguelands",
       "Feralas",
-      "Silithus",
-      "Felwood",
-      "Azshara",
       "Winterspring",
+      "Felwood",
       "Searing Gorge"
     ],
     "classes": [
       "All",
-      "Hunter",
-      "Warlock"
+      "Hunter"
     ],
-    "estimatedTime": "~3 hours + Raid Drop",
-    "updatedAt": "2026-12-03",
+    "estimatedTime": "~2–3 hours + Onyxia Raid",
+    "updatedAt": "2026-12-04",
     "quickFacts": {
       "levelRange": "58–60",
       "faction": "Both",
-      "startingNpc": "Onyxia's Lair / Bolvar Fordragon / Overlord Runthak",
-      "location": "Dustwallow Marsh — Onyxia's Lair (52.6, 76.8)",
+      "startingNpc": "Sebelia (Mount Hyjal) / Onyxia's Lair (Drakefire Amulet)",
+      "location": "Mount Hyjal (70.8, 51.4) & Onyxia's Lair (52.6, 76.8)",
       "keyRewards": [
-        "Onyxia Hide Backpack (18-Slot)",
-        "Bottomless Bag (18-Slot Tailoring Prep)",
-        "Ancient Sinew Wrapped Lamina (18-Slot +15% Quiver)",
-        "Ribbly's Quiver / Bandolier (16-Slot)",
-        "Core Felcloth Bag (28-Slot Warlock Prep)"
+        "Hyjal Postal Satchel (Guaranteed Solo 18-Slot Bag — Lvl 56+)",
+        "Onyxia Hide Backpack (18-Slot Direct Boss Drop — Opens Dec 9, 2026)",
+        "Ancient Sinew Wrapped Lamina (18-Slot +15% Hunter Quiver)",
+        "Ribbly's Quiver / Bandolier (16-Slot Pre-Raid Shortcut)"
       ]
     },
     "addonDownloadUrl": "/addons/endgame-18-slot-bags.zip",
@@ -414,88 +362,63 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonFolderName": "ForeverRoutes_endgame_18_slot_bags",
     "steps": [
       {
-        "id": "end-1-onyxia-lair",
-        "summary": "Loot Head of Onyxia (or Onyxia Hide Backpack) from Onyxia in Onyxia's Lair, Dustwallow Marsh (52.6, 76.8)",
+        "id": "end-1-hyjal-satchel",
+        "summary": "Accept Mending Communications -> Hyjal Postal Satchel (Guaranteed 18-Slot Bag) from Sebelia in Summit of Eternity, Mount Hyjal (70.8, 51.4)",
+        "zone": "Mount Hyjal",
+        "coordinates": "70.8, 51.4",
+        "tip": "Best solo 18-slot bag in WoW: Forever Patch 1.60.1! See our dedicated 18-Slot Hyjal Mailbag guide for the full 5-step Everlook Yeti delivery loop."
+      },
+      {
+        "id": "end-2-onyxia-lair",
+        "summary": "Loot Onyxia Hide Backpack (Direct Drop from Onyxia — Opens Dec 9, 2026) from Onyxia in Onyxia's Lair (Requires Drakefire Amulet), Dustwallow Marsh (52.6, 76.8)",
         "zone": "Dustwallow Marsh",
         "coordinates": "52.6, 76.8",
-        "tip": "Winning the Head guarantees an 18-slot Onyxia Hide Backpack upon capital turn-in."
+        "tip": "Onyxia Hide Backpack (18-slot) drops directly off Onyxia's corpse (note: turning in Head of Onyxia awards the epic neck/ring/trinket, not the bag). Molten Core bags (Core Felcloth Bag / MC-pattern Bottomless Bag) are not yet available in Patch 1.60.1."
       },
       {
-        "id": "end-2-onyxia-turnin-alliance",
-        "summary": "Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) to Highlord Bolvar Fordragon in Stormwind Keep, Stormwind City (78.2, 18.2)",
-        "zone": "Stormwind City",
-        "coordinates": "78.2, 18.2",
-        "factionOnly": "Alliance"
-      },
-      {
-        "id": "end-3-onyxia-turnin-horde",
-        "summary": "Turn in Head of Onyxia (18-Slot Onyxia Hide Backpack) to Overlord Runthak in Valley of Strength, Orgrimmar (51.4, 83.2)",
-        "zone": "Orgrimmar",
-        "coordinates": "51.4, 83.2",
-        "factionOnly": "Horde"
-      },
-      {
-        "id": "end-4-tyrs-hand-cloth-leather",
-        "summary": "Farm Runecloth & Rugged Leather from Scarlet Crusade Elites in Tyr's Hand, Eastern Plaguelands (75.0, 76.0)",
+        "id": "end-3-tyrs-hand-cloth-leather",
+        "summary": "Farm Runecloth & Felcloth (16-Slot Mooncloth Bag Prep) from Scarlet Crusade Elites in Tyr's Hand, Eastern Plaguelands (75.0, 76.0)",
         "zone": "Eastern Plaguelands",
         "coordinates": "75.0, 76.0",
-        "tip": "Combine with Black Lotus & Core Leather for Bottomless Bag, or sell surplus to fund 16-slot Mooncloth Bags."
+        "tip": "Farm Runecloth to pair with Mooncloth cooldowns (converted from Felcloth in Felwood/Azshara) for 16-slot Mooncloth Bags across your remaining slots."
       },
       {
-        "id": "end-5-dme-shards",
-        "summary": "Farm Large Brilliant Shards from Dire Maul East Bosses in Dire Maul East, Feralas (59.0, 45.0)",
+        "id": "end-4-dme-shards",
+        "summary": "Farm Felcloth & Large Brilliant Shards (Dire Maul East Jump Runs) from Dire Maul East Satyrs & Bosses in Dire Maul East, Feralas (59.0, 45.0)",
         "zone": "Feralas",
         "coordinates": "59.0, 45.0",
-        "tip": "Run quick jump/boss clears with an Enchanter (and Miner/Herbalist for thorium & herbs)."
+        "tip": "Satyrs inside Dire Maul East drop Felcloth for Mooncloth Bags while bosses fund bag purchases and enchants."
       },
       {
-        "id": "end-6-silithus-essences",
-        "summary": "Farm Essence of Air, Fire & Earth from Twilight's Hammer & Elementals in Twilight Base Camp, Silithus (28.0, 34.0)",
-        "zone": "Silithus",
-        "coordinates": "28.0, 34.0"
-      },
-      {
-        "id": "end-7-felwood-essence-water",
-        "summary": "Farm Essence of Water (Bottomless Bag / Core Felcloth Bag Prep) from Toxic Horror in Irontree Woods, Felwood (41.0, 42.0)",
-        "zone": "Felwood",
-        "coordinates": "41.0, 42.0"
-      },
-      {
-        "id": "end-8-azuregos-sinew",
-        "summary": "Loot Mature Blue Dragon Sinew (World Boss Option) from Azuregos in Southern Coast, Azshara (56.0, 81.0)",
-        "zone": "Azshara",
-        "coordinates": "56.0, 81.0",
-        "optional": true
-      },
-      {
-        "id": "end-9-mazthoril-sinew",
-        "summary": "Loot Mature Blue Dragon Sinew (Solo/Group Farm) from Cobalt Wyrmkin in Mazthoril, Winterspring (55.0, 51.0)",
+        "id": "end-5-mazthoril-sinew",
+        "summary": "Loot Mature Blue Dragon Sinew (Hunter 18-Slot Quiver Farm) from Cobalt Wyrmkin in Mazthoril, Winterspring (55.0, 51.0)",
         "zone": "Winterspring",
         "coordinates": "55.0, 51.0",
-        "optional": true
+        "optional": true,
+        "tip": "Hunters only: Cobalt Wyrmkin and Spellbinders in Mazthoril drop Mature Blue Dragon Sinew for the 18-slot +15% speed quiver."
       },
       {
-        "id": "end-10-vartrus-quiver",
+        "id": "end-6-vartrus-quiver",
         "summary": "Deliver Mature Blue Dragon Sinew (18-Slot Ancient Sinew Wrapped Lamina) to Vartrus the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
         "zone": "Felwood",
         "coordinates": "47.2, 24.4",
         "optional": true,
-        "tip": "Rewards the 18-slot +15% Attack Speed Hunter quiver."
+        "tip": "Hunters only: Rewards the 18-slot +15% Attack Speed Hunter quiver."
       },
       {
-        "id": "end-11-brd-ribbly-shortcut",
+        "id": "end-7-brd-ribbly-shortcut",
         "summary": "Kill Ribbly Screwspigot (16-Slot Ribbly's Quiver / Bandolier) in Blackrock Depths (Grim Guzzler), Searing Gorge (35.0, 84.0)",
         "zone": "Searing Gorge",
         "coordinates": "35.0, 84.0",
         "optional": true,
-        "tip": "Fastest pre-raid 16-slot quiver/ammo pouch shortcut inside BRD."
+        "tip": "Hunters only: Fastest pre-raid 16-slot quiver/ammo pouch shortcut inside BRD."
       }
     ]
   },
   {
     "slug": "paladin-warhorse-mount",
     "title": "Paladin: Summon Warhorse (Alliance) & Forsaken Warhorse (Undead, Lvl 40)",
-    "description": "Level 40 Paladin class mount guide for both Alliance (Stormwind Cathedral) and Horde Undead Paladins (Bandarion Keep) — unlocks your 60% class mount and Journeyman Riding.",
+    "description": "Level 40 Paladin class mount guide for both Alliance (Stormwind Cathedral) and Horde Undead Paladins (Bandarion Keep) — unlocks your 60% class mount and Apprentice Riding (saving 100g).",
     "category": "Class Quests",
     "faction": "Both",
     "levelRange": "40",
@@ -516,7 +439,7 @@ export const generatedGuides: GeneratedGuide[] = [
       "location": "Stormwind Cathedral (39.8, 29.9) / Bandarion Keep (22.1, 44.7)",
       "keyRewards": [
         "Summon Warhorse / Forsaken Warhorse (60% Mount)",
-        "Grants Journeyman Riding on Completion in WoW: Forever"
+        "Grants Apprentice Riding (Saves 100g at Level 40)"
       ]
     },
     "addonDownloadUrl": "/addons/paladin-warhorse-mount.zip",
@@ -541,11 +464,11 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "pal40-3-grayson-shadowbreaker",
-        "summary": "Turn in The Tome of Nobility (Learn Summon Warhorse & Riding) to Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
+        "summary": "Turn in The Tome of Nobility (Learn Summon Warhorse & Apprentice Riding) to Lord Grayson Shadowbreaker in Cathedral of Light, Stormwind City (37.2, 33.0)",
         "zone": "Stormwind City",
         "coordinates": "37.2, 33.0",
         "factionOnly": "Alliance",
-        "tip": "Grants Summon Warhorse and Journeyman Riding immediately on completion."
+        "tip": "Grants Summon Warhorse (60%) and saves you the 100g Level 40 Apprentice Riding fee (Journeyman Riding 100% is granted later by the Level 60 Charger chain)."
       },
       {
         "id": "pal40-4-undead-mount",
@@ -553,7 +476,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "zone": "Tirisfal Glades",
         "coordinates": "22.1, 44.7",
         "factionOnly": "Horde",
-        "tip": "WoW: Forever Undead Paladins: Speak to Danitha Morr inside Bandarion Keep at Level 40 to complete your Forsaken Warhorse mount quest and receive Journeyman Riding."
+        "tip": "WoW: Forever Undead Paladins: Speak to Danitha Morr inside Bandarion Keep at Level 40 to complete your 60% Forsaken Warhorse mount quest (Journeyman Riding 100% comes at Level 60 via Justice and Retribution)."
       }
     ]
   },
@@ -736,10 +659,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "lock40-3-strahad-farsan",
-        "summary": "Turn in Summon Felsteed (Learn Free 60% Mount) to Strahad Farsan in Ratchet, The Barrens (62.6, 35.5)",
+        "summary": "Turn in Summon Felsteed (Learn Free 60% Mount & Apprentice Riding) to Strahad Farsan in Ratchet, The Barrens (62.6, 35.5)",
         "zone": "The Barrens",
         "coordinates": "62.6, 35.5",
-        "tip": "Strahad grants Summon Felsteed immediately after speaking to him — no gold or riding skill required."
+        "tip": "Do NOT spend 100g on standard riding training first — WoW: Forever hotfixes grant Apprentice Riding (75/75) automatically with Summon Felsteed (cast Summon Felsteed once if your riding skill hasn't updated retroactively)."
       },
       {
         "id": "lock50-4-niby-inferno",
@@ -864,180 +787,6 @@ export const generatedGuides: GeneratedGuide[] = [
     ]
   },
   {
-    "slug": "hunter-rhokdelar-quest",
-    "title": "Hunter: Ancient Sinew / Rhok'delar Quest Chain (Lvl 60)",
-    "description": "Complete Level 60 Hunter epic bow & staff walkthrough covering Molten Core's Ancient Petrified Leaf, all 4 solo Burning Legion demon duels, Onyxia's Mature Black Dragon Sinew, and the optional 18-slot quiver.",
-    "category": "Class Quests",
-    "faction": "Both",
-    "levelRange": "60",
-    "zones": [
-      "Burning Steppes",
-      "Felwood",
-      "Silithus",
-      "Winterspring",
-      "Un'Goro Crater",
-      "Dustwallow Marsh",
-      "Azshara"
-    ],
-    "classes": [
-      "Hunter"
-    ],
-    "estimatedTime": "~3 hours + Raid Drops",
-    "updatedAt": "2026-12-03",
-    "quickFacts": {
-      "levelRange": "60",
-      "faction": "Both",
-      "startingNpc": "Vartrus, Stoma & Hastat the Ancients",
-      "location": "Felwood — Irontree Woods (47.2, 24.4)",
-      "keyRewards": [
-        "Rhok'delar, Longbow of the Ancient Keepers",
-        "Lok'delar, Stave of the Ancient Keepers",
-        "Ancient Sinew Wrapped Lamina (18-Slot Quiver)"
-      ]
-    },
-    "addonDownloadUrl": "/addons/hunter-rhokdelar-quest.zip",
-    "addonFileName": "hunter-rhokdelar-quest.zip",
-    "addonFolderName": "ForeverRoutes_hunter_rhokdelar_quest",
-    "steps": [
-      {
-        "id": "hunt-1-mc-leaf",
-        "summary": "Loot Ancient Petrified Leaf from Cache of the Firelord in Molten Core, Burning Steppes (29.2, 37.5)",
-        "zone": "Burning Steppes",
-        "coordinates": "29.2, 37.5"
-      },
-      {
-        "id": "hunt-2-felwood-ancients",
-        "summary": "Turn in The Ancient Leaf & Accept Stave of the Ancients at Vartrus the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
-        "zone": "Felwood",
-        "coordinates": "47.2, 24.4",
-        "tip": "Also accept A Proper String (7635) from Stoma and Ancient Sinew Wrapped Lamina (7634) from Vartrus."
-      },
-      {
-        "id": "hunt-3-solenor",
-        "summary": "Kill Solenor the Slayer (Solo Demon 1/4) in Southwestern Dunes, Silithus (47.0, 77.0)",
-        "zone": "Silithus",
-        "coordinates": "47.0, 77.0",
-        "tip": "Must be solo with no pet/party interference; use Wing Clip to root him and Aspect of the Wild against beetle swarms."
-      },
-      {
-        "id": "hunt-4-artorius",
-        "summary": "Kill Artorius the Doombringer (Solo Demon 2/4) in Frostwhisper Gorge Road, Winterspring (61.0, 27.0)",
-        "zone": "Winterspring",
-        "coordinates": "61.0, 27.0",
-        "tip": "Pure max-range kiting (stay >30 yds to dodge Demonic Doom) using Serpent Sting & Concussive Shot."
-      },
-      {
-        "id": "hunt-5-simone",
-        "summary": "Kill Simone the Seductress (Solo Demon 3/4) in Southern Crater, Un'Goro Crater (45.0, 79.0)",
-        "zone": "Un'Goro Crater",
-        "coordinates": "45.0, 79.0",
-        "tip": "Chain Freezing Trap on Precious the Felhound and keep Viper Sting up on Simone to silence her lightning."
-      },
-      {
-        "id": "hunt-6-klinfran",
-        "summary": "Kill Klinfran the Crazed (Solo Demon 4/4) in Western Road, Burning Steppes (26.0, 56.0)",
-        "zone": "Burning Steppes",
-        "coordinates": "26.0, 56.0",
-        "tip": "Scorpid Sting immediately strips his Enrage; alternate melee Wing Clip and ranged shots."
-      },
-      {
-        "id": "hunt-7-onyxia-sinew",
-        "summary": "Loot Mature Black Dragon Sinew from Onyxia in Onyxia's Lair, Dustwallow Marsh (52.6, 76.8)",
-        "zone": "Dustwallow Marsh",
-        "coordinates": "52.6, 76.8"
-      },
-      {
-        "id": "hunt-8-blue-sinew",
-        "summary": "Loot Mature Blue Dragon Sinew (Optional 18-Slot Quiver) from Azuregos in Southern Coast, Azshara (56.0, 81.0)",
-        "zone": "Azshara",
-        "coordinates": "56.0, 81.0",
-        "optional": true,
-        "tip": "Alternatively farm elite blue dragonkin in Mazthoril, Winterspring (55.0, 51.0)."
-      },
-      {
-        "id": "hunt-9-turnin-rhokdelar",
-        "summary": "Turn in Stave of the Ancients & A Proper String (Rhok'delar + Lok'delar) to Stoma the Ancient in Irontree Woods, Felwood (47.2, 24.4)",
-        "zone": "Felwood",
-        "coordinates": "47.2, 24.4"
-      }
-    ]
-  },
-  {
-    "slug": "priest-benediction-quest",
-    "title": "Priest: Eye of Divinity / Benediction Quest Chain (Lvl 60)",
-    "description": "Complete Level 60 Priest epic staff route from Molten Core's Eye of Divinity and Eye of Shadow through Eris Havenfire's solo Stratholme peasant healing event to forge Benediction / Anathema.",
-    "category": "Class Quests",
-    "faction": "Both",
-    "levelRange": "60",
-    "zones": [
-      "Burning Steppes",
-      "Blasted Lands",
-      "Winterspring",
-      "Eastern Plaguelands"
-    ],
-    "classes": [
-      "Priest"
-    ],
-    "estimatedTime": "~1.5 hours + Raid Drop",
-    "updatedAt": "2026-12-03",
-    "quickFacts": {
-      "levelRange": "60",
-      "faction": "Both",
-      "startingNpc": "Eris Havenfire (Visible with Eye of Divinity Equipped)",
-      "location": "Eastern Plaguelands — Northern Ridge (23.6, 18.8)",
-      "keyRewards": [
-        "Benediction (Iconic Epic Healing Staff)",
-        "Anathema (Shadow DPS Form)"
-      ]
-    },
-    "addonDownloadUrl": "/addons/priest-benediction-quest.zip",
-    "addonFileName": "priest-benediction-quest.zip",
-    "addonFolderName": "ForeverRoutes_priest_benediction_quest",
-    "steps": [
-      {
-        "id": "pri-1-eye-of-divinity",
-        "summary": "Loot The Eye of Divinity from Cache of the Firelord in Molten Core, Burning Steppes (29.2, 37.5)",
-        "zone": "Burning Steppes",
-        "coordinates": "29.2, 37.5"
-      },
-      {
-        "id": "pri-2-eye-of-shadow-blasted",
-        "summary": "Loot The Eye of Shadow (Lord Kazzak / Tainted Scar Option) from Lord Kazzak in The Tainted Scar, Blasted Lands (48.0, 44.0)",
-        "zone": "Blasted Lands",
-        "coordinates": "48.0, 44.0",
-        "tip": "Also tradable on the Auction House or farmable from elite demons in Darkwhisper Gorge, Winterspring."
-      },
-      {
-        "id": "pri-3-eye-of-shadow-winterspring",
-        "summary": "Loot The Eye of Shadow (Darkwhisper Gorge Farm Option) from Hederine Slayer in Darkwhisper Gorge, Winterspring (58.0, 80.0)",
-        "zone": "Winterspring",
-        "coordinates": "58.0, 80.0",
-        "optional": true
-      },
-      {
-        "id": "pri-4-eris-accept",
-        "summary": "Accept The Balance of Light and Shadow (Equip Eye of Divinity) from Eris Havenfire in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
-        "zone": "Eastern Plaguelands",
-        "coordinates": "23.6, 18.8",
-        "tip": "You must equip The Eye of Divinity trinket to see Eris Havenfire."
-      },
-      {
-        "id": "pri-5-save-peasants",
-        "summary": "Complete Save 50 Spectral Peasants (Max 14 Deaths) (Eris Havenfire) in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
-        "zone": "Eastern Plaguelands",
-        "coordinates": "23.6, 18.8",
-        "tip": "Use downranked Renew + Flash Heal, Abolish Disease on green clouds, Holy Nova Rank 1 on skeletons, Oil of Immolation, and Major Mana/Dark Runes — no outside healing!"
-      },
-      {
-        "id": "pri-6-forge-benediction",
-        "summary": "Turn in The Balance of Light and Shadow (Combine Splinter + Both Eyes) to Eris Havenfire in Northern Stratholme Ridge, Eastern Plaguelands (23.6, 18.8)",
-        "zone": "Eastern Plaguelands",
-        "coordinates": "23.6, 18.8",
-        "tip": "Right-click The Splinter of Nordrassil with both Eyes in your bags to forge Benediction / Anathema."
-      }
-    ]
-  },
-  {
     "slug": "shaman-totem-chains",
     "title": "Shaman (Horde): Earth, Fire, Water & Air Totem Chains (Lvl 4–30)",
     "description": "Streamlined Horde Shaman route unlocking all four elemental totems (Lvl 4 Earth, Lvl 10 Fire, Lvl 20 Water, and Lvl 30 Air) across Durotar, Mulgore, The Barrens, Hillsbrad, Silverpine, and Thousand Needles.",
@@ -1093,7 +842,8 @@ export const generatedGuides: GeneratedGuide[] = [
         "id": "sha-3-fire-pickup",
         "summary": "Accept Call of Fire (Lvl 10 Fire Totem) from Kranal Fiss in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
         "zone": "The Barrens",
-        "coordinates": "55.8, 20.0"
+        "coordinates": "55.8, 20.0",
+        "tip": "Grab the Call of Fire breadcrumb (1524) from your Durotar/Mulgore Shaman trainer first. WoW: Forever grants Totemic Projection & Totemic Recall baseline, but you still must keep all 4 elemental totems in your bags."
       },
       {
         "id": "sha-4-fire-reagents",
@@ -1102,10 +852,17 @@ export const generatedGuides: GeneratedGuide[] = [
         "coordinates": "53.0, 27.0"
       },
       {
-        "id": "sha-5-fire-manifestation",
-        "summary": "Kill Minor Manifestation of Fire (Drink Fire Sapta) in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
+        "id": "sha-4b-fire-handoff",
+        "summary": "Turn in Call of Fire (Receive Fire Sapta) & Accept Call of Fire at Kranal Fiss in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
         "zone": "The Barrens",
         "coordinates": "55.8, 20.0"
+      },
+      {
+        "id": "sha-5-fire-manifestation",
+        "summary": "Kill Minor Manifestation of Fire (Drink Fire Sapta & Claim Fire Totem) in Shrine of the Dormant Flame, The Barrens (55.8, 20.0)",
+        "zone": "The Barrens",
+        "coordinates": "55.8, 20.0",
+        "tip": "Drink Fire Sapta, defeat the Minor Manifestation of Fire, click the Brazier, and turn in back to Kranal Fiss for your Fire Totem."
       },
       {
         "id": "sha-6-water-pickup",
@@ -1199,22 +956,31 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Accept Redridge Rendezvous (Lvl 16 Lockpicking) from Master Mathias Shaw in SI:7 Headquarters, Stormwind City (75.8, 59.8)",
         "zone": "Stormwind City",
         "coordinates": "75.8, 59.8",
+        "factionOnly": "Alliance",
+        "tip": "Mandatory in WoW: Forever — late-2026 hotfixes flagged Rogue Poisons and Blinding Powder as BoP, so every Rogue must unlock Poisons themselves."
+      },
+      {
+        "id": "rog20-1b-all-lucius",
+        "summary": "Turn in Redridge Rendezvous & Accept Alther's Mill at Lucius in Lakeshire, Redridge Mountains (28.0, 52.0)",
+        "zone": "Redridge Mountains",
+        "coordinates": "28.0, 52.0",
         "factionOnly": "Alliance"
       },
       {
         "id": "rog20-2-all-althers-mill",
-        "summary": "Loot Lucius's Lockbox & Practice Lockboxes (1–100 Lockpicking) from Lucius in Alther's Mill, Redridge Mountains (52.0, 44.8)",
+        "summary": "Loot Lucius's Lockbox & Practice Lockboxes (1–100 Lockpicking) from Lucius's Lockbox in Alther's Mill, Redridge Mountains (52.0, 44.8)",
         "zone": "Redridge Mountains",
         "coordinates": "52.0, 44.8",
         "factionOnly": "Alliance",
-        "tip": "Talk to Lucius in Lakeshire (28.0, 52.0) first; stay at Alther's Mill until Lockpicking hits 80–100."
+        "tip": "Stay at Alther's Mill picking practice lockboxes until Lockpicking reaches 80–100, then turn in 2282 to Lucius in Lakeshire (28.0, 52.0)."
       },
       {
         "id": "rog20-3-horde-lockpick-start",
         "summary": "Accept The Shattered Salute (Lvl 16 Lockpicking) from Shenthul in Cleft of Shadow, Orgrimmar (43.0, 53.6)",
         "zone": "Orgrimmar",
         "coordinates": "43.0, 53.6",
-        "factionOnly": "Horde"
+        "factionOnly": "Horde",
+        "tip": "Mandatory in WoW: Forever — Rogue Poisons and Blinding Powder are BoP after late-2026 hotfixes."
       },
       {
         "id": "rog20-4-horde-ratchet-ship",
@@ -1225,12 +991,18 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Pick the respawning strongboxes below deck until Lockpicking reaches 85–100."
       },
       {
+        "id": "rog20-4b-all-mathias-defias",
+        "summary": "Accept Mathias and the Defias (Lvl 20 Poisons Start) from Master Mathias Shaw in SI:7 Headquarters, Stormwind City (75.8, 59.8)",
+        "zone": "Stormwind City",
+        "coordinates": "75.8, 59.8",
+        "factionOnly": "Alliance"
+      },
+      {
         "id": "rog20-5-all-poisons-start",
-        "summary": "Accept Klaven's Tower (Lvl 20 Poisons) from Agent Kearnen in Southeastern Tower, Westfall (68.5, 70.1)",
+        "summary": "Turn in Mathias and the Defias & Accept Klaven's Tower at Agent Kearnen in Southeastern Tower, Westfall (68.5, 70.1)",
         "zone": "Westfall",
         "coordinates": "68.5, 70.1",
-        "factionOnly": "Alliance",
-        "tip": "Grab Mathias and the Defias (2360) from Mathias Shaw (75.8, 59.8) first."
+        "factionOnly": "Alliance"
       },
       {
         "id": "rog20-6-all-klaven-tower",
@@ -1249,12 +1021,18 @@ export const generatedGuides: GeneratedGuide[] = [
         "tip": "Turn in Klaven's Tower (2359) to Mathias Shaw in Stormwind first, then visit Doc Mixilpixil to cure the 7-day stealth debuff."
       },
       {
+        "id": "rog20-7b-horde-deep-cover",
+        "summary": "Accept Deep Cover (Lvl 20 Poisons Start) from Shenthul in Cleft of Shadow, Orgrimmar (43.0, 53.6)",
+        "zone": "Orgrimmar",
+        "coordinates": "43.0, 53.6",
+        "factionOnly": "Horde"
+      },
+      {
         "id": "rog20-8-horde-poisons-start",
-        "summary": "Accept Mission: Possible But Not Probable (Lvl 20 Poisons) from Taskmaster Fizzule in Northern Watch Tower, The Barrens (55.4, 5.6)",
+        "summary": "Turn in Deep Cover (Fire Flare Gun Twice & /salute Fizzule) & Accept Mission: Possible But Not Probable at Taskmaster Fizzule in Northern Watch Tower, The Barrens (55.4, 5.6)",
         "zone": "The Barrens",
         "coordinates": "55.4, 5.6",
-        "factionOnly": "Horde",
-        "tip": "Grab Deep Cover (2458) from Shenthul in Orgrimmar first; fire the Flare Gun twice and /salute Fizzule."
+        "factionOnly": "Horde"
       },
       {
         "id": "rog20-9-horde-gallywix-tower",
@@ -2028,11 +1806,13 @@ export const generatedGuides: GeneratedGuide[] = [
   {
     "slug": "hunter-tame-beast",
     "title": "Hunter: Tame Beast & Pet Training (Lvl 10)",
-    "description": "Complete Level 10 Hunter Tame Beast route for all races (Dwarf, Night Elf, Orc, Troll, and Tauren) — unlock Tame Beast, Call Pet, Feed Pet, Dismiss Pet, and Revive Pet.",
+    "description": "Complete Level 10 Hunter Tame Beast route for all WoW: Forever Hunter races (Human, Dwarf, Night Elf, Orc, Troll, and Tauren) — unlock Tame Beast, Call Pet, Feed Pet, Dismiss Pet, and Revive Pet.",
     "category": "Class Quests",
     "faction": "Both",
     "levelRange": "10",
     "zones": [
+      "Elwynn Forest",
+      "Stormwind City",
       "Dun Morogh",
       "Ironforge",
       "Teldrassil",
@@ -2050,7 +1830,7 @@ export const generatedGuides: GeneratedGuide[] = [
     "quickFacts": {
       "levelRange": "10",
       "faction": "Both",
-      "startingNpc": "Race Hunter Trainer (Kharanos / Dolanaar / Razor Hill / Bloodhoof)",
+      "startingNpc": "Race Hunter Trainer (Goldshire / Kharanos / Dolanaar / Razor Hill / Bloodhoof)",
       "location": "Level 10 Starting Town -> Capital City Hunter Trainer",
       "keyRewards": [
         "Tame Beast & Beast Training",
@@ -2061,6 +1841,14 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonFileName": "hunter-tame-beast.zip",
     "addonFolderName": "ForeverRoutes_hunter_tame_beast",
     "steps": [
+      {
+        "id": "hun10-all-0-human-start",
+        "summary": "Accept Taming the Beast (Human Hunter Route — Goldshire, Elwynn Forest) from Josephine Carson in Goldshire (Near the Forge), Elwynn Forest (41.1, 66.3)",
+        "zone": "Elwynn Forest",
+        "coordinates": "41.1, 66.3",
+        "factionOnly": "Alliance",
+        "tip": "WoW: Forever Human Hunters: You MUST start Taming the Beast at Josephine Carson in Goldshire (Stormwind City trainers do not offer the Human taming chain). Tame the 3 local Elwynn beasts sequentially, then complete the final turn-in in Stormwind to unlock Tame Beast & Beast Training."
+      },
       {
         "id": "hun10-all-1-dwarf-start",
         "summary": "Accept Taming the Beast (Dwarf Route — 3 Trial Beasts) from Grif Wildheart in Kharanos, Dun Morogh (45.8, 53.0)",
@@ -2264,8 +2052,8 @@ export const generatedGuides: GeneratedGuide[] = [
   },
   {
     "slug": "priest-racial-spells",
-    "title": "Priest: Racial Class Spells (Lvl 10 & Lvl 20)",
-    "description": "Complete Level 10 and Level 20 Priest racial spell unlock locations for Human, Dwarf, Night Elf, Undead, and Troll Priests — including Desperate Prayer, Fear Ward, Elune's Grace, Devouring Plague, and Shadowguard.",
+    "title": "Priest: Racial Class Spells (Lvl 10 & Lvl 20 — All 6 Races)",
+    "description": "Complete WoW: Forever Level 10 and Level 20 Priest racial spell unlock locations for Human, Dwarf, Night Elf, Gnome, Undead, and Troll Priests (Fear Ward & Devouring Plague are baseline for all Priests at Lvl 20).",
     "category": "Class Quests",
     "faction": "Both",
     "levelRange": "10–20",
@@ -2284,14 +2072,13 @@ export const generatedGuides: GeneratedGuide[] = [
     "quickFacts": {
       "levelRange": "10 & 20",
       "faction": "Both",
-      "startingNpc": "Capital City High Priest Trainer",
+      "startingNpc": "Capital City High Priest Trainer (incl. High Priestess Mims for Gnomes)",
       "location": "Stormwind / Ironforge / Darnassus / Undercity / Orgrimmar",
       "keyRewards": [
-        "Human: Desperate Prayer (10) & Feedback (20)",
-        "Dwarf: Desperate Prayer (10) & Fear Ward (20)",
-        "Night Elf: Starshards (10) & Elune's Grace (20)",
-        "Undead: Touch of Weakness (10) & Devouring Plague (20)",
-        "Troll: Hex of Weakness (10) & Shadowguard (20)"
+        "All Races Baseline at Lvl 20: Fear Ward & Devouring Plague",
+        "Human: Divine Grace (10) & Feedback (20) | Dwarf: Desperate Prayer (10) & Chastise (20)",
+        "Gnome: Confounding Flash (10) & Contingency Plan (20) | Night Elf: Starshards (10) & Elune's Grace (20)",
+        "Undead: Touch of Weakness (10) & Dark Sacrifice (20) | Troll: Hex of Weakness (10) & Shadowguard (20)"
       ]
     },
     "addonDownloadUrl": "/addons/priest-racial-spells.zip",
@@ -2300,19 +2087,27 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "pri-1-human",
-        "summary": "Talk to High Priestess Laurena — Unlock Desperate Prayer (Lvl 10) & Feedback (Lvl 20) — Human in Cathedral of Light, Stormwind City (38.6, 26.8)",
+        "summary": "Talk to High Priestess Laurena — Unlock Divine Grace (Lvl 10) & Feedback (Lvl 20) — Human in Cathedral of Light, Stormwind City (38.6, 26.8)",
         "zone": "Stormwind City",
         "coordinates": "38.6, 26.8",
         "factionOnly": "Alliance",
-        "tip": "Human Priests: Pick up the breadcrumb from Priestess Josetta in Goldshire at Level 10 and visit High Priestess Laurena at Levels 10 and 20."
+        "tip": "Human Priests: Trainers do not sell racial spells directly. Grab the Goldshire breadcrumb from Priestess Josetta at Level 10 and visit High Priestess Laurena at Levels 10 (Divine Grace) and 20 (Feedback). Fear Ward & Devouring Plague are baseline at Level 20."
       },
       {
         "id": "pri-2-dwarf",
-        "summary": "Talk to High Priest Rohan — Unlock Desperate Prayer (Lvl 10) & Fear Ward (Lvl 20) — Dwarf in Hall of Mysteries, Ironforge (25.0, 5.6)",
+        "summary": "Talk to High Priest Rohan — Unlock Desperate Prayer (Lvl 10) & Chastise (Lvl 20) — Dwarf in Hall of Mysteries, Ironforge (25.0, 5.6)",
         "zone": "Ironforge",
         "coordinates": "25.0, 5.6",
         "factionOnly": "Alliance",
-        "tip": "Dwarf Priests: Pick up the Kharanos breadcrumb at Level 10 and return to High Priest Rohan at Level 20 for Fear Ward (mandatory for raid tanking support)."
+        "tip": "Dwarf Priests: Pick up the Kharanos breadcrumb at Level 10 (Desperate Prayer) and return to High Priest Rohan at Level 20 for Chastise (2s Humanoid root). Fear Ward is baseline for all Priests at Level 20 in WoW: Forever."
+      },
+      {
+        "id": "pri-2b-gnome",
+        "summary": "Talk to High Priestess Mims — Unlock Confounding Flash (Lvl 10) & Contingency Plan (Lvl 20) — Gnome in The Mystic Ward, Ironforge (24.8, 10.0)",
+        "zone": "Ironforge",
+        "coordinates": "24.8, 10.0",
+        "factionOnly": "Alliance",
+        "tip": "WoW: Forever Gnome Priests: Visit High Priestess Mims in Ironforge's Mystic Ward at Level 10 for Confounding Flash (usable in Shadowform!) and Level 20 for Contingency Plan (auto-shield/heal ward below 35% HP)."
       },
       {
         "id": "pri-3-nightelf",
@@ -2324,11 +2119,11 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "pri-4-undead",
-        "summary": "Talk to Aelthalyste — Unlock Touch of Weakness (Lvl 10) & Devouring Plague (Lvl 20) — Undead in War Quarter, Undercity (49.0, 18.2)",
+        "summary": "Talk to Aelthalyste — Unlock Touch of Weakness (Lvl 10) & Dark Sacrifice (Lvl 20) — Undead in War Quarter, Undercity (49.0, 18.2)",
         "zone": "Undercity",
         "coordinates": "49.0, 18.2",
         "factionOnly": "Horde",
-        "tip": "Undead Priests: Grab the Brill breadcrumb from Dark Cleric Beryl at Level 10 and visit Aelthalyste in Undercity at Levels 10 and 20."
+        "tip": "Undead Priests: Grab the Brill breadcrumb from Dark Cleric Beryl at Level 10 (Touch of Weakness) and return to Aelthalyste at Level 20 for Dark Sacrifice (converts health to mana over 15s). Devouring Plague is baseline for all Priests at Level 20."
       },
       {
         "id": "pri-5-troll",
@@ -2336,7 +2131,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "zone": "Orgrimmar",
         "coordinates": "35.6, 87.8",
         "factionOnly": "Horde",
-        "tip": "Troll Priests: Grab the Razor Hill breadcrumb from Tai'jin at Level 10 and visit Ur'kyo in Orgrimmar at Levels 10 and 20."
+        "tip": "Troll Priests: Grab the Razor Hill breadcrumb from Tai'jin at Level 10 (Hex of Weakness) and visit Ur'kyo in Orgrimmar at Level 20 (Shadowguard)."
       }
     ]
   },
@@ -2401,10 +2196,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "sha-all-4-fire-start",
-        "summary": "Accept Call of Fire (Lvl 10 Fire Totem) from Eldrun Stormbreaker in Ironforge, Ironforge (55.0, 58.0)",
+        "summary": "Accept Call of Fire (Lvl 10 Fire Totem) from Eldrun Stormbreaker in Forlorn Cavern, Ironforge (55.0, 58.0)",
         "zone": "Ironforge",
         "coordinates": "55.0, 58.0",
-        "tip": "Available at Level 10 from Eldrun Stormbreaker in Ironforge or Ingrid Dunwald in Kharanos (47.2, 52.6)."
+        "tip": "Available at Level 10 from Eldrun Stormbreaker in Ironforge's Forlorn Cavern or Ingrid Dunwald in Kharanos (47.2, 52.6)."
       },
       {
         "id": "sha-all-5-fire-bruegs",
@@ -2443,10 +2238,10 @@ export const generatedGuides: GeneratedGuide[] = [
       },
       {
         "id": "sha-all-10-air-start",
-        "summary": "Accept Call of Air (Lvl 30 Air Totem) from Eldrun Stormbreaker in Ironforge, Ironforge (55.0, 58.0)",
+        "summary": "Accept Call of Air (Lvl 30 Air Totem) from Eldrun Stormbreaker in Forlorn Cavern, Ironforge (55.0, 58.0)",
         "zone": "Ironforge",
         "coordinates": "55.0, 58.0",
-        "tip": "Available at Level 30 from your Ironforge Shaman trainer."
+        "tip": "Available at Level 30 from Eldrun Stormbreaker in Ironforge's Forlorn Cavern."
       },
       {
         "id": "sha-all-11-air-turnin",
@@ -3160,10 +2955,10 @@ export const generatedGuides: GeneratedGuide[] = [
   },
   {
     "slug": "paladin-divine-storm-armor-chains",
-    "title": "Paladin: A Strange Artifact -> Cloak of the Divine Storm & SoD Armor Chains (Lvl 22–50+)",
-    "description": "WoW: Forever-exclusive Paladin progression chain adapted from Season of Discovery — loot the Strange Orb in Darkshore to unlock Cloak of the Divine Storm and follow-up Lv 40–55+ plate armor and mace chains.",
+    "title": "Paladin (Alliance): A Strange Artifact -> Cloak of the Divine Storm & Armor Chains (Lvl 22–50+)",
+    "description": "WoW: Forever-exclusive Alliance Paladin progression chain adapted from Season of Discovery — loot the Strange Orb in Darkshore to unlock Cloak of the Divine Storm (Alliance-only in Patch 1.60.1) plus Lv 35+ armor milestones like Pauldrons of Vindication.",
     "category": "Class Quests",
-    "faction": "Both",
+    "faction": "Alliance",
     "levelRange": "22–55+",
     "zones": [
       "Darkshore",
@@ -3178,12 +2973,12 @@ export const generatedGuides: GeneratedGuide[] = [
     "updatedAt": "2026-12-04",
     "quickFacts": {
       "levelRange": "22–55+",
-      "faction": "Both",
+      "faction": "Alliance",
       "startingNpc": "Strange Orb -> Delgren the Purifier",
       "location": "Tower of Althalaxx, Darkshore (56.2, 26.5)",
       "keyRewards": [
-        "Cloak of the Divine Storm (Rare Back, +5 Str/Sta, +8 Holy Spell Dmg)",
-        "Leads into Lv 40 Plate Shoulders, Low-50s 2H Mace & High-50s 1H Spell Mace"
+        "Cloak of the Divine Storm (Rare ilvl 35 Back, +5 Str/Sta, +8 Holy Spell Dmg)",
+        "Alliance-Only in Patch 1.60.1 (Leads into Lv 35 Pauldrons of Vindication & Lv 50+ Chains)"
       ]
     },
     "addonDownloadUrl": "/addons/paladin-divine-storm-armor-chains.zip",
@@ -3361,11 +3156,11 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "rots-1-all-start",
-        "summary": "Accept The Tempest's Weapons (Prereq: Call of Air) from Eldrun Stormbreaker in Ironforge, Ironforge (55.0, 58.0)",
+        "summary": "Accept The Tempest's Weapons (Prereq: Call of Air) from Eldrun Stormbreaker in Forlorn Cavern, Ironforge (55.0, 58.0)",
         "zone": "Ironforge",
         "coordinates": "55.0, 58.0",
         "factionOnly": "Alliance",
-        "tip": "Requires Level 30 and completed Call of Air (Air Totem). Enemies later in the chain reach Level 38–42."
+        "tip": "Requires Level 30 and completed Call of Air (Air Totem). Speak to Eldrun Stormbreaker in Ironforge's Forlorn Cavern; enemies later in the chain reach Level 38–42."
       },
       {
         "id": "rots-1-hor-start",
@@ -3425,8 +3220,8 @@ export const generatedGuides: GeneratedGuide[] = [
   },
   {
     "slug": "shaman-darkreaver-menace",
-    "title": "Shaman: The Darkreaver Menace (Skyfury Helm & Gauntlets, Lvl 60)",
-    "description": "Level 60 Shaman Scholomance spirit event route — summon and defeat Death Knight Darkreaver in the Great Ossuary to earn Skyfury Helm and Skyfury Gauntlets.",
+    "title": "Shaman: The Darkreaver Menace (Skyfury Helm / Gauntlets, Lvl 60)",
+    "description": "Level 60 Shaman Scholomance spirit event route for both Horde and Alliance Dwarf Shamans — bring 1x Azerothian Diamond & 1x Pristine Black Diamond, defeat Death Knight Darkreaver, and choose Skyfury Helm or Skyfury Gauntlets.",
     "category": "Class Quests",
     "faction": "Both",
     "levelRange": "60",
@@ -3441,13 +3236,13 @@ export const generatedGuides: GeneratedGuide[] = [
     "estimatedTime": "~1 hour (5-man Scholomance run)",
     "updatedAt": "2026-12-04",
     "quickFacts": {
-      "levelRange": "60",
+      "levelRange": "58–60",
       "faction": "Both",
       "startingNpc": "Sagorne Creststrider (Horde) / Eldrun Stormbreaker (Alliance)",
-      "location": "Orgrimmar (38.8, 36.4) / Scholomance (69.4, 72.9)",
+      "location": "Orgrimmar (38.8, 36.4) / Forlorn Cavern, Ironforge (55.0, 58.0)",
       "keyRewards": [
-        "Skyfury Helm (Pre-BiS Shaman Helm)",
-        "Skyfury Gauntlets"
+        "Choice: Skyfury Helm (Enhancement/Hybrid) or Skyfury Gauntlets (Spell/Elemental)",
+        "Prep Materials: 1x Azerothian Diamond & 1x Pristine Black Diamond"
       ]
     },
     "addonDownloadUrl": "/addons/shaman-darkreaver-menace.zip",
@@ -3456,42 +3251,42 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "sdm-1-hor-start",
-        "summary": "Accept The Darkreaver Menace (Prereq: Material Assistance) from Sagorne Creststrider in Valley of Wisdom, Orgrimmar (38.8, 36.4)",
+        "summary": "Accept The Darkreaver Menace (Bring 1 Azerothian Diamond + 1 Pristine Black Diamond) from Sagorne Creststrider in Valley of Wisdom, Orgrimmar (38.8, 36.4)",
         "zone": "Orgrimmar",
         "coordinates": "38.8, 36.4",
         "factionOnly": "Horde",
-        "tip": "Complete Material Assistance first to receive the Divination Scryer before heading to Scholomance."
+        "tip": "Requires Level 58+ and 1x Azerothian Diamond + 1x Pristine Black Diamond upfront (via Material Assistance) to craft the Divination Scryer before heading to Scholomance."
       },
       {
         "id": "sdm-1-all-start",
-        "summary": "Accept The Darkreaver Menace (Alliance Dwarf Shaman Start) from Eldrun Stormbreaker in Ironforge, Ironforge (55.0, 58.0)",
+        "summary": "Accept The Darkreaver Menace (Alliance Dwarf Shaman — Bring Both Diamonds) from Eldrun Stormbreaker in Forlorn Cavern, Ironforge (55.0, 58.0)",
         "zone": "Ironforge",
         "coordinates": "55.0, 58.0",
         "factionOnly": "Alliance",
-        "tip": "WoW: Forever Dwarf Shamans: Pick up Material Assistance / The Darkreaver Menace and the Divination Scryer from your Ironforge Shaman trainer."
+        "tip": "WoW: Forever Dwarf Shamans: Visit Eldrun Stormbreaker in Ironforge's Forlorn Cavern with 1x Azerothian Diamond + 1x Pristine Black Diamond to assemble your Divination Scryer."
       },
       {
         "id": "sdm-2-scholo-darkreaver",
         "summary": "Kill Death Knight Darkreaver & Loot Darkreaver's Head (Scholomance) in Scholomance Entrance (Great Ossuary Basement), Western Plaguelands (69.4, 72.9)",
         "zone": "Western Plaguelands",
         "coordinates": "69.4, 72.9",
-        "tip": "Clear the Great Ossuary (Rattlegore room) inside Scholomance, use the Divination Scryer in the center of the room, defeat the spirit waves and Death Knight Darkreaver, and loot Darkreaver's Head."
+        "tip": "Clear the Great Ossuary (Rattlegore room) inside Scholomance, use the Divination Scryer in the center of the room, defeat 4 waves of spirit minions plus Level 62 Elite Death Knight Darkreaver, and loot Darkreaver's Head."
       },
       {
         "id": "sdm-3-hor-turnin",
-        "summary": "Turn in The Darkreaver Menace (Skyfury Helm & Gauntlets) to Sagorne Creststrider in Valley of Wisdom, Orgrimmar (38.8, 36.4)",
+        "summary": "Turn in The Darkreaver Menace (Choose Skyfury Helm or Skyfury Gauntlets) to Sagorne Creststrider in Valley of Wisdom, Orgrimmar (38.8, 36.4)",
         "zone": "Orgrimmar",
         "coordinates": "38.8, 36.4",
         "factionOnly": "Horde",
-        "tip": "Awards Skyfury Helm and Skyfury Gauntlets."
+        "tip": "Choose between Skyfury Helm (Enhancement/Hybrid) or Skyfury Gauntlets (Elemental/Spell Power)."
       },
       {
         "id": "sdm-3-all-turnin",
-        "summary": "Turn in The Darkreaver Menace (Skyfury Helm & Gauntlets) to Eldrun Stormbreaker in Ironforge, Ironforge (55.0, 58.0)",
+        "summary": "Turn in The Darkreaver Menace (Choose Skyfury Helm or Skyfury Gauntlets) to Eldrun Stormbreaker in Forlorn Cavern, Ironforge (55.0, 58.0)",
         "zone": "Ironforge",
         "coordinates": "55.0, 58.0",
         "factionOnly": "Alliance",
-        "tip": "Awards Skyfury Helm and Skyfury Gauntlets."
+        "tip": "Choose between Skyfury Helm (Enhancement/Hybrid) or Skyfury Gauntlets (Elemental/Spell Power)."
       }
     ]
   },
@@ -3615,7 +3410,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Enter Wailing Caverns (5-Man Group Recommended, Lvl 17–22) in Lushwater Oasis Skull Cavern, The Barrens (46.0, 36.4)",
         "zone": "The Barrens",
         "coordinates": "46.0, 36.4",
-        "tip": "WoW: Forever secret: You must wear all 5 Embrace of the Viper pieces at the same time to activate Snake Form (removing any piece reverts to normal Cat Form). Alliance Druids can run down from Ratchet."
+        "tip": "WoW: Forever secret: You MUST physically wear all 5 Embrace of the Viper pieces at the same time to activate Snake Form & the 5pc Dream Venom (1-sec stun proc) — transmogging does not trigger it and removing any piece reverts to normal Cat Form."
       },
       {
         "id": "snake-2-belt",
@@ -3851,7 +3646,7 @@ export const generatedGuides: GeneratedGuide[] = [
   {
     "slug": "sunken-temple-paladin",
     "title": "Paladin (Alliance): Level 52 Sunken Temple Class Chain (Forging the Mightstone)",
-    "description": "High-priority WoW: Forever Level 50–52 Alliance Paladin Sunken Temple chain from Commander Ashlam Valorfist at Chillwind Camp — awards ALL 3 rewards (Lightforged Blade, Sanctified Orb, and Chivalrous Signet) in Forever.",
+    "description": "High-priority WoW: Forever Level 50–52 Alliance Paladin Sunken Temple chain from Commander Ashlam Valorfist at Chillwind Camp — awards ALL 3 rewards (Lightforged Blade, Sanctified Orb, and Chivalrous Signet). Note: Alliance-only in Patch 1.60.1 (Undead Paladins do not receive this quest).",
     "category": "Class Quests",
     "faction": "Alliance",
     "levelRange": "50–52",
@@ -3870,7 +3665,7 @@ export const generatedGuides: GeneratedGuide[] = [
       "startingNpc": "Commander Ashlam Valorfist",
       "location": "Chillwind Camp, Western Plaguelands (42.7, 84.0)",
       "keyRewards": [
-        "WoW: Forever Bonus — Awards ALL 3 Rewards!",
+        "WoW: Forever Bonus — Awards ALL 3 Rewards (Alliance Only)!",
         "Lightforged Blade (2H Sword)",
         "Sanctified Orb (Healing Trinket) & Chivalrous Signet"
       ]
@@ -3881,10 +3676,10 @@ export const generatedGuides: GeneratedGuide[] = [
     "steps": [
       {
         "id": "st-pal-1-ashlam",
-        "summary": "Accept Chillwind Point -> Dispelling Evil (Lvl 50+) from Commander Ashlam Valorfist in Chillwind Camp, Western Plaguelands (42.7, 84.0)",
+        "summary": "Accept Chillwind Point -> Dispelling Evil (Lvl 50+ — Alliance Only) from Commander Ashlam Valorfist in Chillwind Camp, Western Plaguelands (42.7, 84.0)",
         "zone": "Western Plaguelands",
         "coordinates": "42.7, 84.0",
-        "tip": "Optional Level 50 breadcrumb starts at Lord Grayson Shadowbreaker in Stormwind Cathedral. Complete Dispelling Evil (20 Corrupt Scourgestones / undead kills in WPL) to unlock Forging the Mightstone (8418)."
+        "tip": "Alliance Paladins only (Undead/Horde Paladins are routed to The Reliquary of Tyr instead in Patch 1.60.1). Complete Dispelling Evil in WPL to unlock Forging the Mightstone (8418)."
       },
       {
         "id": "st-pal-2-wpl-scourge",
@@ -3949,18 +3744,24 @@ export const generatedGuides: GeneratedGuide[] = [
     "addonFolderName": "ForeverRoutes_sunken_temple_priest",
     "steps": [
       {
-        "id": "st-pri-1-greta",
-        "summary": "Accept Cenarion Aid -> Of Coursers We Know & Ichor of Undeath from Greta Mosshoof in Emerald Sanctuary, Felwood (51.2, 82.2)",
-        "zone": "Felwood",
-        "coordinates": "51.2, 82.2",
-        "tip": "Optional Level 50 breadcrumb starts at your capital Priest trainer (Cenarion Aid -> Ogtinc in Azshara 42.4, 42.6 -> Greta Mosshoof in Felwood). Complete Of Coursers We Know and The Ichor of Undeath (WPL undead) to unlock Blood of Morphaz."
+        "id": "st-pri-0-ogtinc",
+        "summary": "Talk to Ogtinc — Cenarion Aid -> Of Coursers We Know (Azshara Intro) in Cliff Northeast of Ruins of Eldarath, Azshara (42.4, 42.6)",
+        "zone": "Azshara",
+        "coordinates": "42.4, 42.6",
+        "tip": "Available to all 6 Priest races (including Gnome Priests). Grab Cenarion Aid from your capital Priest trainer, visit Ogtinc in Azshara for 4 Healthy Courser Glands, then report to Greta Mosshoof in Felwood."
       },
       {
-        "id": "st-pri-2-ichor",
-        "summary": "Loot 4 Healthy Courser Glands (Azshara) & 4 Ichor of Undeath (WPL) from Mosshoof Courser & Scourge Undead in Sorrow Hill, Western Plaguelands (52.0, 81.0)",
-        "zone": "Western Plaguelands",
-        "coordinates": "52.0, 81.0",
-        "tip": "Complete Greta's Felwood/Azshara/WPL pre-steps, then return to Greta Mosshoof (51.2, 82.2) to accept Blood of Morphaz."
+        "id": "st-pri-1-greta",
+        "summary": "Accept The Ichor of Undeath -> Blood of Morphaz (Lvl 50+) from Greta Mosshoof in Emerald Sanctuary, Felwood (51.2, 82.2)",
+        "zone": "Felwood",
+        "coordinates": "51.2, 82.2",
+        "tip": "Complete The Ichor of Undeath (4 Ichor of Undeath from Western Plaguelands undead at Sorrow Hill 52.0, 81.0), then accept Blood of Morphaz (8413) from Greta."
+      },
+      {
+        "id": "st-pri-2-accept-8413",
+        "summary": "Accept Blood of Morphaz from Greta Mosshoof in Emerald Sanctuary, Felwood (51.2, 82.2)",
+        "zone": "Felwood",
+        "coordinates": "51.2, 82.2"
       },
       {
         "id": "st-pri-3-morphaz",
@@ -4015,7 +3816,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Accept Elemental Mastery -> Spirit Totem (Lvl 50+) from Bath'rah the Windwatcher in Eastern Riverbank, Alterac Mountains (80.5, 66.8)",
         "zone": "Alterac Mountains",
         "coordinates": "80.5, 66.8",
-        "tip": "Optional Level 50 breadcrumb starts at Sagorne Creststrider in Orgrimmar (38.8, 36.4). Complete Bath'rah's Spirit Totem step in Western Plaguelands to unlock Da Voodoo."
+        "tip": "Horde Shamans: optional breadcrumb from Sagorne Creststrider in Orgrimmar (38.8, 36.4). WoW: Forever Dwarf (Alliance) Shamans: you CAN complete Da Voodoo for all 3 rewards, but skip looking for an Ironforge breadcrumb and travel straight to Bath'rah the Windwatcher here to start manually!"
       },
       {
         "id": "st-sha-2-spirit-totem",
@@ -4170,7 +3971,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Turn in Voodoo Feathers (Claim Diamond Flask + All 3 Warrior Rewards) to Fallen Hero of the Horde in Blasted Lands Border, Swamp of Sorrows (34.3, 66.2)",
         "zone": "Swamp of Sorrows",
         "coordinates": "34.3, 66.2",
-        "tip": "In WoW: Forever you receive ALL 3 rewards: Diamond Flask (endgame BiS through Naxxramas), Fury Visor, and Razorsteel Shoulders."
+        "tip": "In WoW: Forever you receive ALL 3 rewards: Diamond Flask (+75 Strength 1-minute burst + HoT), Fury Visor, and Razorsteel Shoulders."
       }
     ]
   },
@@ -4200,7 +4001,7 @@ export const generatedGuides: GeneratedGuide[] = [
       "startingNpc": "Burned-Out Remains (Westfall / The Barrens)",
       "location": "Westfall (37.1, 50.1) / Southern Barrens (46.1, 74.3)",
       "keyRewards": [
-        "Cozy Sleeping Bag (+3% Stacking XP for 1 Hour + Instant Rested State)",
+        "Cozy Sleeping Bag (+1% XP/min Resting up to +3% + Instant Rested State)",
         "Old Toolbox (12-Slot Bag Mid-Chain)",
         "8x Student Fodder (Instant Rested XP)"
       ]
@@ -4274,7 +4075,7 @@ export const generatedGuides: GeneratedGuide[] = [
         "summary": "Turn in This Must Be The Place (Claim Cozy Sleeping Bag) to Hastily Rolled-Up Satchel in Thoradin's Wall (Below Messenger Bag), Arathi Highlands (22.5, 24.2)",
         "zone": "Arathi Highlands",
         "coordinates": "22.5, 24.2",
-        "tip": "Click the Hastily Rolled-Up Satchel directly below the Messenger Bag to claim your Cozy Sleeping Bag (+3% XP buff + instant Rested state anywhere in the world)."
+        "tip": "Click the Hastily Rolled-Up Satchel directly below the Messenger Bag to claim your Cozy Sleeping Bag (sit in it for 3 minutes for +3% XP + instant Rested state anywhere)."
       }
     ]
   },
