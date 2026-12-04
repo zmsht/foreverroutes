@@ -7,8 +7,7 @@ import {
   Download,
   FolderTree,
   HelpCircle,
-  MapPin,
-  Terminal,
+  ListChecks,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/site";
 import { CopyPathBox } from "@/components/CopyPathBox";
@@ -16,7 +15,7 @@ import { CopyPathBox } from "@/components/CopyPathBox";
 export const metadata: Metadata = {
   title: "How to Install the Guides",
   description:
-    "How to install ForeverRoutes custom World of Warcraft: Forever guides using either Download Addon (.zip) or Copy TomTom Waypoints (/way).",
+    "How to install ForeverRoutes custom World of Warcraft: Forever addon (.zip) guides or follow interactive browser checklists.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/how-to-install`,
   },
@@ -32,7 +31,7 @@ export default function HowToInstallPage() {
           className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent"
         />
         <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-amber-400">
-          Setup Guide • Two Easy Methods
+          Setup Guide • Two Easy Ways to Play
         </p>
         <h1 className="font-fantasy mt-2 text-3xl font-bold text-slate-50 sm:text-4xl">
           How to Install the Guides
@@ -42,16 +41,13 @@ export default function HowToInstallPage() {
           <strong className="font-semibold text-amber-300">
             100% original route
           </strong>{" "}
-          built for World of Warcraft: Forever that you can load in-game in two
-          ways — either as a plug-and-play addon{" "}
+          built for World of Warcraft: Forever. Use any route as a plug-and-play
+          in-game addon{" "}
           <code className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-xs text-amber-300">
             .zip
           </code>{" "}
-          or via 1-click TomTom{" "}
-          <code className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-xs text-amber-300">
-            /way
-          </code>{" "}
-          waypoints alongside our interactive browser checklists.
+          or follow the interactive step-by-step checklist right in your
+          browser.
         </p>
       </section>
 
@@ -140,14 +136,14 @@ export default function HowToInstallPage() {
           </div>
         </section>
 
-        {/* Method 2: Copy TomTom Waypoints (/way) */}
+        {/* Method 2: Interactive Browser Checklist */}
         <section
           aria-labelledby="method-2-heading"
           className="card-surface rounded-2xl p-6 sm:p-7"
         >
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-amber-500/40 bg-amber-500/15 text-amber-400">
-              <MapPin className="h-5 w-5" />
+              <ListChecks className="h-5 w-5" />
             </div>
 
             <div className="min-w-0 flex-1 space-y-4">
@@ -159,35 +155,16 @@ export default function HowToInstallPage() {
                   id="method-2-heading"
                   className="font-fantasy mt-1 text-xl font-bold text-slate-100 sm:text-2xl"
                 >
-                  Copy TomTom Waypoints (
-                  <code className="font-mono text-amber-300">/way</code>)
+                  Interactive Browser Checklist
                 </h2>
               </div>
 
               <p className="text-sm leading-relaxed text-slate-300">
-                Prefer keeping things lightweight? Click{" "}
-                <strong className="font-semibold text-slate-100">
-                  Copy TomTom Waypoints
-                </strong>{" "}
-                on any guide page and paste the{" "}
-                <code className="rounded bg-slate-800 px-1.5 py-0.5 font-mono text-xs text-amber-300">
-                  /way
-                </code>{" "}
-                lines straight into in-game chat to plot every map pin and
-                follow the TomTom arrow while checking off steps in your
-                browser.
+                Prefer keeping your client clean or playing with a second
+                monitor? Open any guide page on ForeverRoutes and follow the
+                concise one-line steps with exact zones, subzones, NPC names,
+                and coordinates — no downloads required.
               </p>
-
-              <div className="rounded-xl border border-slate-800 bg-[#090d14] p-4">
-                <p className="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-400">
-                  <Terminal className="h-4 w-4 text-amber-400" />
-                  Example Copied Waypoints
-                </p>
-                <pre className="overflow-x-auto font-mono text-xs leading-6 text-amber-200/90">
-{`/way Eastern Plaguelands 81.4 59.8 Pick up starting quest at Light's Hope Chapel
-/way Stratholme 31.2 13.0 Enter the dungeon and clear objective`}
-                </pre>
-              </div>
 
               <div className="flex items-start gap-2.5 rounded-xl border border-slate-800 bg-[#0d121d] p-3.5 text-xs leading-relaxed text-slate-300">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />

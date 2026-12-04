@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   name: "ForeverRoutes",
   tagline: "Free Custom Quest & Dungeon Guides for WoW: Forever",
   description:
-    "Free custom quest & dungeon routes for World of Warcraft: Forever. Download plug-and-play .zip addon routes or use 1-click Copy Route, TomTom waypoints, and interactive checklists in your browser.",
+    "Free custom quest & dungeon routes for World of Warcraft: Forever. Download plug-and-play .zip addon routes or follow interactive step-by-step checklists in your browser.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://foreverroutes.live",
   wowInterfaceVersion: "16001",
   addonInstallPath: "World of Warcraft\\_forever_\\Interface\\AddOns\\",

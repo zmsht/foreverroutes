@@ -66,6 +66,7 @@ const ZONE_CONTINENT: Record<string, Continent> = {
   Felwood: "Kalimdor",
   Feralas: "Kalimdor",
   Moonglade: "Kalimdor",
+  "Mount Hyjal": "Kalimdor",
   Mulgore: "Kalimdor",
   Orgrimmar: "Kalimdor",
   Silithus: "Kalimdor",
@@ -106,12 +107,14 @@ const NORTHERN_EK_ZONES = new Set([
 
 /**
  * Zones registered in RXPGuides/DB/forever/db.lua `addon.mapId`.
- * Custom zones not yet registered there (e.g. Riverglades) still render with full
- * coordinates on Web & TomTom, while Lua safely emits a text location line instead
+ * Custom zones not yet registered there (e.g. Riverglades, Mount Hyjal) still render with full
+ * coordinates on Web, while Lua safely emits a text location line instead
  * of an invalid `.goto` that would trigger an RXP parser error.
  */
 const RXP_SUPPORTED_ZONES = new Set(
-  Object.keys(ZONE_CONTINENT).filter((z) => z !== "Riverglades")
+  Object.keys(ZONE_CONTINENT).filter(
+    (z) => z !== "Riverglades" && z !== "Mount Hyjal"
+  )
 );
 
 function toAscii(text: string): string {
@@ -207,31 +210,7 @@ function formatCompactWebSummary(step: RawGuideStep): string {
 }
 
 /**
- * Format 2: TomTom `/way` line (never emits rxpOnly travel steps).
- */
-function formatTomTomLine(step: RawGuideStep): string {
-  const xStr = formatCoord(step.x);
-  const yStr = formatCoord(step.y);
-
-  let label = step.tomtomLabel;
-  if (!label) {
-    if (step.action === "Turn in" && step.alsoAcceptName) {
-      label = `Turn in ${step.name} / Accept ${step.alsoAcceptName}`;
-    } else if (step.action === "Accept" && step.alsoAcceptName) {
-      label = `Accept ${step.name} & ${step.alsoAcceptName}`;
-    } else {
-      label = `${step.action} ${step.name}`;
-    }
-    if (step.target && !label.includes(step.target)) {
-      label = `${label} (${step.target})`;
-    }
-  }
-
-  return `/way ${step.zone} ${xStr} ${yStr} ${toAscii(label)}`;
-}
-
-/**
- * Generates faction-aware boat/zeppelin bridge step(s) for Format 3 (RXPGuides Lua)
+ * Generates faction-aware boat/zeppelin bridge step(s) for Format 2 (RXPGuides Lua)
  * whenever consecutive steps cross between Eastern Kingdoms and Kalimdor without
  * an explicit `rxpOnly` crossing step.
  */
@@ -392,7 +371,7 @@ function renderLuaStep(step: RawGuideStep): string {
 }
 
 /**
- * Format 3: RXPGuides Lua script compiled from structured RawGuide steps.
+ * Format 2: RXPGuides Lua script compiled from structured RawGuide steps.
  * Includes explicit `rxpOnly` steps AND auto-injects continent crossing bridges
  * so in-game arrows stay active across Eastern Kingdoms <-> Kalimdor transitions.
  */
@@ -545,36 +524,81 @@ function buildToc(guide: RawGuide, folderName: string): string {
   ].join("\n");
 }
 
+const COMPLETE_ACTIONS = new Set([
+  "Kill",
+  "Loot",
+  "Pick Pocket",
+  "Farm",
+  "Clear",
+  "Complete",
+]);
+
+/**
+ * Enforces ForeverRoutes Guide Rulebook (Website Rule + Lua/RXP Rule) at build time.
+ * Any violation aborts the build before broken guides can ship.
+ */
 function validateRawGuides(rawGuides: RawGuide[]): void {
   const seenSlugs = new Set<string>();
+  const errors: string[] = [];
 
   for (const guide of rawGuides) {
+    const gPrefix = `[${guide.slug}]`;
+
     if (!/^[a-z0-9-]+$/.test(guide.slug)) {
-      throw new Error(
-        `Invalid slug "${guide.slug}". Use lowercase letters, digits, and hyphens.`
+      errors.push(
+        `${gPrefix} Invalid slug. Use lowercase letters, digits, and hyphens.`
       );
     }
     if (seenSlugs.has(guide.slug)) {
-      throw new Error(`Duplicate guide slug detected: "${guide.slug}".`);
+      errors.push(`${gPrefix} Duplicate guide slug detected.`);
     }
     seenSlugs.add(guide.slug);
 
+    // Branding check (Website Rule)
+    if (/\b(RestedXP|RXP)\b/i.test(guide.title) || /\b(RestedXP|RXP)\b/i.test(guide.description)) {
+      errors.push(
+        `${gPrefix} Title/description must use ForeverRoutes branding only (no RestedXP/RXP references).`
+      );
+    }
+
+    // Quick Facts completeness (Website Rule)
+    if (
+      !guide.quickFacts.levelRange.trim() ||
+      !guide.quickFacts.startingNpc.trim() ||
+      !guide.quickFacts.location.trim() ||
+      guide.quickFacts.keyRewards.length === 0
+    ) {
+      errors.push(
+        `${gPrefix} Quick Facts must include levelRange, startingNpc, location, and at least one keyReward.`
+      );
+    }
+
     const visibleSteps = guide.steps.filter((s) => !s.rxpOnly);
     if (visibleSteps.length === 0) {
-      throw new Error(
-        `Guide "${guide.slug}" must contain at least one non-rxpOnly web step.`
+      errors.push(
+        `${gPrefix} Must contain at least one non-rxpOnly web step.`
       );
     }
 
     const seenStepIds = new Set<string>();
-    for (const step of guide.steps) {
+    const acceptedQuestIndex = new Map<number, number>();
+    const usedQuestIndex = new Map<number, number>();
+
+    guide.steps.forEach((step, idx) => {
+      const sPrefix = `${gPrefix} step #${idx + 1} ("${step.id}")`;
+
       if (seenStepIds.has(step.id)) {
-        throw new Error(`Duplicate step id "${step.id}" in guide "${guide.slug}".`);
+        errors.push(`${sPrefix} Duplicate step id.`);
       }
       seenStepIds.add(step.id);
 
+      // Zone & coordinates check
+      if (!ZONE_CONTINENT[step.zone]) {
+        errors.push(
+          `${sPrefix} Unknown zone "${step.zone}" (not registered in ZONE_CONTINENT).`
+        );
+      }
       if (
-        !step.zone ||
         Number.isNaN(step.x) ||
         Number.isNaN(step.y) ||
         step.x < 0 ||
@@ -582,11 +606,181 @@ function validateRawGuides(rawGuides: RawGuide[]): void {
         step.y < 0 ||
         step.y > 100
       ) {
-        throw new Error(
-          `Invalid zone or coordinates on step "${step.id}" in guide "${guide.slug}".`
+        errors.push(`${sPrefix} Invalid coordinates (${step.x}, ${step.y}).`);
+      }
+
+      if (step.extraWaypoints) {
+        for (const wp of step.extraWaypoints) {
+          if (!ZONE_CONTINENT[wp.zone]) {
+            errors.push(`${sPrefix} Unknown extraWaypoint zone "${wp.zone}".`);
+          }
+          if (
+            Number.isNaN(wp.x) ||
+            Number.isNaN(wp.y) ||
+            wp.x < 0 ||
+            wp.x > 100 ||
+            wp.y < 0 ||
+            wp.y > 100
+          ) {
+            errors.push(
+              `${sPrefix} Invalid extraWaypoint coords (${wp.x}, ${wp.y}).`
+            );
+          }
+        }
+      }
+
+      // Faction consistency check
+      if (step.factionOnly && guide.faction !== "Both" && step.factionOnly !== guide.faction) {
+        errors.push(
+          `${sPrefix} factionOnly "${step.factionOnly}" conflicts with guide faction "${guide.faction}".`
+        );
+      }
+
+      // Travel directives belong in Lua only (rxpOnly: true)
+      if ((step.flyTo || step.zoneTarget) && !step.rxpOnly) {
+        errors.push(
+          `${sPrefix} Flight/boat travel step (flyTo/zoneTarget) must set rxpOnly: true.`
+        );
+      }
+
+      // zoneskip validation
+      if (step.zoneskip) {
+        for (const z of step.zoneskip) {
+          if (!ZONE_CONTINENT[z]) {
+            errors.push(`${sPrefix} Unknown zoneskip zone "${z}".`);
+          }
+        }
+      }
+
+      // Lua questId rules
+      if (
+        typeof step.questId === "number" &&
+        COMPLETE_ACTIONS.has(step.action) &&
+        typeof step.completeObjective !== "number"
+      ) {
+        errors.push(
+          `${sPrefix} Action "${step.action}" has questId ${step.questId} without completeObjective. Omit questId for manual steps or set completeObjective.`
+        );
+      }
+
+      if (typeof step.alsoAcceptQuestId === "number" && !step.alsoAcceptName) {
+        errors.push(
+          `${sPrefix} alsoAcceptQuestId ${step.alsoAcceptQuestId} requires alsoAcceptName.`
+        );
+      }
+
+      if (
+        typeof step.collectItemId === "number" &&
+        (typeof step.questId !== "number" ||
+          typeof step.completeObjective !== "number")
+      ) {
+        errors.push(
+          `${sPrefix} collectItemId ${step.collectItemId} requires questId and completeObjective.`
+        );
+      }
+
+      // Track quest chain ordering within the same guide
+      if (typeof step.questId === "number") {
+        if (step.action === "Accept") {
+          if (!acceptedQuestIndex.has(step.questId)) {
+            acceptedQuestIndex.set(step.questId, idx);
+          }
+        } else if (
+          step.action === "Turn in" ||
+          step.action === "Deliver" ||
+          typeof step.completeObjective === "number"
+        ) {
+          if (!usedQuestIndex.has(step.questId)) {
+            usedQuestIndex.set(step.questId, idx);
+          }
+        }
+      }
+      if (typeof step.alsoAcceptQuestId === "number") {
+        if (!acceptedQuestIndex.has(step.alsoAcceptQuestId)) {
+          acceptedQuestIndex.set(step.alsoAcceptQuestId, idx);
+        }
+      }
+
+      // Website summary grammar & coordinate check
+      if (!step.rxpOnly) {
+        const summary = formatCompactWebSummary(step);
+        if (!/\(\d+(\.\d+)?,\s*\d+(\.\d+)?\)\s*$/.test(summary)) {
+          errors.push(
+            `${sPrefix} Web summary must end with coordinates "(X, Y)": "${summary}".`
+          );
+        }
+        if (/\bKill Clear\b/i.test(summary)) {
+          errors.push(`${sPrefix} Malformed double verb in summary: "${summary}".`);
+        }
+        if (/\bfrom\s+([^,()]+?)\s+from\s+\1\b/i.test(summary)) {
+          errors.push(`${sPrefix} Repeated target in summary: "${summary}".`);
+        }
+        if (/\bto\s+([^,()]+?)\s+to\s+\1\b/i.test(summary)) {
+          errors.push(`${sPrefix} Repeated target in summary: "${summary}".`);
+        }
+      }
+    });
+
+    // Verify no questId is completed/turned in earlier than it is accepted in the same guide
+    for (const [qid, accIdx] of acceptedQuestIndex.entries()) {
+      const firstUse = usedQuestIndex.get(qid);
+      if (firstUse !== undefined && firstUse < accIdx) {
+        errors.push(
+          `${gPrefix} Quest ID ${qid} is completed/turned in at step #${firstUse + 1} before it is accepted at step #${accIdx + 1}.`
         );
       }
     }
+  }
+
+  if (errors.length > 0) {
+    throw new Error(
+      `Guide validation failed with ${errors.length} issue(s):\n- ${errors.join("\n- ")}`
+    );
+  }
+}
+
+function validateCompiledLuaAndToc(
+  slug: string,
+  tocSource: string,
+  luaSource: string
+): void {
+  const errors: string[] = [];
+
+  if (!tocSource.includes(`## Interface: ${WOW_INTERFACE_VERSION}`)) {
+    errors.push(`[${slug}] .toc missing "## Interface: ${WOW_INTERFACE_VERSION}".`);
+  }
+  if (!tocSource.includes("## Dependencies: RXPGuides")) {
+    errors.push(`[${slug}] .toc missing "## Dependencies: RXPGuides".`);
+  }
+  if (/[^\x00-\x7F]/.test(tocSource)) {
+    errors.push(`[${slug}] .toc contains non-ASCII characters.`);
+  }
+  if (/[^\x00-\x7F]/.test(luaSource)) {
+    errors.push(`[${slug}] .lua contains non-ASCII characters.`);
+  }
+
+  const luaSteps = luaSource.split(/\r?\nstep\r?\n/).slice(1);
+  luaSteps.forEach((block, idx) => {
+    const gotos = [...block.matchAll(/^\s*\.goto\s+([^,]+),/gm)];
+    const hasCustomZoneNote = block.includes("Custom Zone Location:");
+    if (gotos.length === 0 && !hasCustomZoneNote) {
+      errors.push(`[${slug}] Lua step #${idx + 1} has no .goto or Custom Zone Location.`);
+    }
+    for (const gm of gotos) {
+      const zname = gm[1].trim();
+      if (!RXP_SUPPORTED_ZONES.has(zname)) {
+        errors.push(`[${slug}] Lua step #${idx + 1} uses unsupported RXP zone "${zname}".`);
+      }
+    }
+    if (!/^\s*(\.accept|\.turnin|\.complete|\.fly|\.zone|\+)/m.test(block)) {
+      errors.push(`[${slug}] Lua step #${idx + 1} has no completion directive.`);
+    }
+  });
+
+  if (errors.length > 0) {
+    throw new Error(
+      `Compiled addon validation failed:\n- ${errors.join("\n- ")}`
+    );
   }
 }
 
@@ -604,10 +798,10 @@ async function buildAllGuides(): Promise<void> {
     const zipOutPath = path.join(ADDONS_OUT_DIR, zipFileName);
     expectedZipFiles.add(zipFileName);
 
-    const webAndTomTomSteps = raw.steps.filter((step) => !step.rxpOnly);
+    const webOnlySteps = raw.steps.filter((step) => !step.rxpOnly);
 
     // Format 1: Compact one-line web steps (rxpOnly travel steps excluded)
-    const webSteps: GeneratedGuideStep[] = webAndTomTomSteps.map((step) => ({
+    const webSteps: GeneratedGuideStep[] = webOnlySteps.map((step) => ({
       id: step.id,
       summary: formatCompactWebSummary(step),
       zone: step.zone,
@@ -617,13 +811,10 @@ async function buildAllGuides(): Promise<void> {
       ...(step.tip ? { tip: step.tip } : {}),
     }));
 
-    // Format 2: Pre-formatted TomTom /way commands (rxpOnly travel steps excluded)
-    const tomtomLines = webAndTomTomSteps.map((step) => formatTomTomLine(step));
-    const tomtomWaypoints = tomtomLines.join("\n");
-
-    // Format 3: Pre-built standalone RXPGuides .zip addon (includes rxpOnly + auto continent bridges)
+    // Format 2: Pre-built standalone RXPGuides .zip addon (includes rxpOnly + auto continent bridges)
     const { lua: luaSource, luaStepCount } = buildRxpLua(raw);
     const tocSource = buildToc(raw, folderName);
+    validateCompiledLuaAndToc(raw.slug, tocSource, luaSource);
 
     const zip = new JSZip();
     const folder = zip.folder(folderName);
@@ -655,13 +846,11 @@ async function buildAllGuides(): Promise<void> {
       addonDownloadUrl: `/addons/${zipFileName}`,
       addonFileName: zipFileName,
       addonFolderName: folderName,
-      tomtomWaypoints,
-      waypointCount: tomtomLines.length,
       steps: webSteps,
     });
 
     console.log(
-      `[build-guides] Built public/addons/${zipFileName} (Web/TomTom: ${webSteps.length} steps | RXP Lua: ${luaStepCount} steps | ${zipBuffer.length} bytes)`
+      `[build-guides] Built public/addons/${zipFileName} (Web: ${webSteps.length} steps | RXP Lua: ${luaStepCount} steps | ${zipBuffer.length} bytes)`
     );
   }
 

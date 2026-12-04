@@ -208,9 +208,8 @@ export function GuidesExplorer({ guides }: GuidesExplorerProps) {
                 <span className="font-mono text-slate-300">
                   {SITE_CONFIG.wowInterfaceVersion}
                 </span>
-                ) complete with downloadable addon bundles, TomTom waypoints,
-                and interactive browser checklists. Want to decide what ships
-                first?
+                ) complete with downloadable addon bundles and interactive
+                browser checklists. Want to decide what ships first?
               </p>
 
               <div className="mt-7 flex flex-wrap items-center justify-center gap-3">

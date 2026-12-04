@@ -58,13 +58,12 @@ export default function AboutPage() {
             <Compass className="h-5 w-5" />
           </span>
           <h2 className="font-fantasy mt-4 text-lg font-bold text-slate-100">
-            Browser &amp; Waypoint Parity
+            Interactive Browser Checklists
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-400">
             Prefer following along on a second monitor? Every route page pairs
-            1-click Copy Route &amp; TomTom{" "}
-            <code className="font-mono text-amber-300">/way</code> waypoints
-            with interactive browser checklists.
+            concise one-line steps, exact coordinates, and interactive
+            checklists that save your progress locally.
           </p>
         </div>
 

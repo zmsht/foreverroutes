@@ -42,9 +42,8 @@ export default function HomePage() {
             <code className="rounded bg-slate-800/90 px-1.5 py-0.5 font-mono text-xs text-amber-300">
               .zip
             </code>{" "}
-            addon routes compatible with the free RestedXP addon, or use our
-            1-click Copy Route / Waypoints &amp; interactive step-by-step
-            checklists right in your browser.
+            addon bundles for in-game arrow tracking, or follow our interactive
+            step-by-step checklists right in your browser.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-slate-400">
@@ -58,7 +57,7 @@ export default function HomePage() {
             </span>
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="h-4 w-4 text-amber-400" />
-              1-Click TomTom Waypoints &amp; Browser Checklists
+              Interactive Browser Checklists with Saved Progress
             </span>
           </div>
         </div>

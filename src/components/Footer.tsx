@@ -28,7 +28,7 @@ export function Footer() {
               <code className="rounded bg-slate-800/90 px-1.5 py-0.5 font-mono text-xs text-amber-300">
                 .zip
               </code>{" "}
-              bundles, TomTom waypoints, and interactive browser checklists.
+              bundles and interactive browser checklists.
             </p>
           </div>
 

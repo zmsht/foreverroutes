@@ -86,7 +86,7 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
     tool: [
       {
         "@type": "HowToTool",
-        name: "ForeverRoutes Addon Bundle or TomTom Waypoints (World of Warcraft: Forever)",
+        name: "ForeverRoutes Addon Bundle (World of Warcraft: Forever)",
       },
     ],
     step: guide.steps.map((step, index) => ({
@@ -216,7 +216,7 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
       </section>
 
       {/* Primary Action Buttons below Quick Facts */}
-      <section aria-label="Guide download and waypoints">
+      <section aria-label="Guide download and install instructions">
         <GuideActions guide={guide} />
       </section>
 

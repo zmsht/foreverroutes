@@ -47,8 +47,8 @@ export default function TermsPage() {
         </h2>
         <p>
           All custom Lua route files, addon{" "}
-          <code className="font-mono text-amber-300">.zip</code> bundles, TomTom
-          waypoints, and text walkthroughs on ForeverRoutes are provided free of
+          <code className="font-mono text-amber-300">.zip</code> bundles, and
+          interactive text walkthroughs on ForeverRoutes are provided free of
           charge for personal, non-commercial gameplay use. You may share links
           to ForeverRoutes guides with your guild or community, but you may not
           repackage or resell ForeverRoutes guides as paid products.

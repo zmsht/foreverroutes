@@ -50,7 +50,7 @@ export interface RawGuideStep {
   target?: string;
   /** Optional subzone name (e.g. "Old Town", "Booty Bay", "Tyr's Hand"). */
   subzone?: string;
-  /** Exact Vanilla / WoW: Forever zone name matching TomTom and RXPGuides map IDs. */
+  /** Exact Vanilla / WoW: Forever zone name matching RXPGuides map IDs. */
   zone: string;
   /** Map X coordinate (0–100). */
   x: number;
@@ -72,7 +72,7 @@ export interface RawGuideStep {
   factionOnly?: "Alliance" | "Horde";
   /** Marks an optional step (`#optional` in Lua and subtle tag on web). */
   optional?: boolean;
-  /** When true, included ONLY in Format 3 (RXPGuides .lua inside .zip) for flight/boat arrow pathing — skipped on Web and TomTom. */
+  /** When true, included ONLY in the RXPGuides `.lua` inside `.zip` for flight/boat arrow pathing — skipped on Web. */
   rxpOnly?: boolean;
   /** Optional RXPGuides `.fly <Destination>` directive (used on flight steps). */
   flyTo?: string;
@@ -84,8 +84,6 @@ export interface RawGuideStep {
   tip?: string;
   /** Optional explicit one-line web summary override; auto-generated if omitted. */
   webSummary?: string;
-  /** Optional explicit TomTom waypoint label; auto-generated if omitted. */
-  tomtomLabel?: string;
 }
 
 export interface RawGuide {
@@ -146,10 +144,6 @@ export interface GeneratedGuide {
   addonFileName: string;
   /** Addon folder name inside the zip: ForeverRoutes_[Slug]. */
   addonFolderName: string;
-  /** Pre-formatted newline-separated TomTom /way commands. */
-  tomtomWaypoints: string;
-  /** Number of generated /way commands. */
-  waypointCount: number;
   /** Compact one-line web checklist steps. */
   steps: GeneratedGuideStep[];
 }

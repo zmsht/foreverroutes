@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "custom quest routes",
     "custom dungeon guides",
     "ForeverRoutes",
-    "TomTom waypoints",
+    "in-game addon routes",
     "Pre-BiS guides",
   ],
   openGraph: {
